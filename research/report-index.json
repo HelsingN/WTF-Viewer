@@ -455,6 +455,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261018-12B8F5F2ABCE_20261129T023039Z_457060c8.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-01",
+      "title": "Challenger 2.1 BACKFILL — WhiteFiber Nscale NC-1 billable capacity",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-01_091807Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-01_091807Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-01T09:18:07Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT -2; LOW_COVERAGE_BOUND_ONLY [0,99.50]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261110-ADC412851730_20261201T091807Z_d6a302aa.json"
+      ]
     }
   ],
   "archive_notes": [

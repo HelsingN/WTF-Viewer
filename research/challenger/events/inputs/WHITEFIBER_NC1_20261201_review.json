@@ -1,0 +1,51 @@
+{
+  "id": "EVT-20261110-ADC412851730",
+  "decision": "QUALIFIED",
+  "factor": "R6",
+  "reason": "BACKFILL: WhiteFiber Q3 10-Q documents NC-1 delivered 20 MW at September 30 and all 40 MW operational by November 10; issuer's November 10 results explicitly confirm commencement notice and billing of the entire 40 MW. Incremental billable delivered capacity +20 MW (+100% versus September 30), a material completion of the existing Nscale 40 MW service order, not proposed capacity. Q3 NC-1 lease income $1.1m independently confirms revenue-producing service for the initial tranche. R6 SINGLE_VERIFIED_CHANGE -0.5 of cap 4 = -2.",
+  "reviewer": "event-monitor / bounded primary-source review",
+  "reviewed_at": "2026-12-01T09:18:07Z",
+  "public_by_verified_at": "2026-11-10T11:50:56Z",
+  "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+  "counterevidence": "August billing for the initial 20 MW preceded physical service commencement on September 23. Final 20 MW exact commissioning/billing day is not disclosed; November 10 is a reported snapshot. Ramp was delayed beyond August by switchgear commissioning. Billing is not verified cash collection; occupancy, GPU utilization, project FCF/IRR and separate revenue for the final tranche are unknown. $865m is ten-year contract value including escalators/NRCs, not realized cash. Nscale is the sole anchor tenant.",
+  "evidence_refs": [
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+    "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm"
+  ],
+  "reopen_only_on": [
+    "New primary evidence of NC-1 billed capacity curtailment, termination, nonpayment or commercial restart",
+    "Primary correction to NC-1 commissioning, billing scope or source chronology",
+    "Verified overlap or registration/PIT error"
+  ],
+  "scored_event": {
+    "id": "EVT-20261110-ADC412851730",
+    "factor": "R6",
+    "kind": "STATE",
+    "known_public_by_at": "2026-11-10T11:50:56Z",
+    "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+    "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "source_class": "PRIMARY_FACT",
+    "confidence": "MEDIUM",
+    "impact": -0.5,
+    "review_by": "2026-12-10T11:50:56Z",
+    "causal_root_id": "WHITEFIBER_NSCALE_NC1_COMMISSIONING_2026",
+    "effect_id": "NC1_BILLABLE_IT_CAPACITY_20_TO_40MW",
+    "independent_of_core": true,
+    "rationale": "BACKFILL: WhiteFiber Q3 10-Q documents NC-1 delivered 20 MW at September 30 and all 40 MW operational by November 10; issuer's November 10 results explicitly confirm commencement notice and billing of the entire 40 MW. Incremental billable delivered capacity +20 MW (+100% versus September 30), a material completion of the existing Nscale 40 MW service order, not proposed capacity. Q3 NC-1 lease income $1.1m independently confirms revenue-producing service for the initial tranche. R6 SINGLE_VERIFIED_CHANGE -0.5 of cap 4 = -2.",
+    "counterevidence": "August billing for the initial 20 MW preceded physical service commencement on September 23. Final 20 MW exact commissioning/billing day is not disclosed; November 10 is a reported snapshot. Ramp was delayed beyond August by switchgear commissioning. Billing is not verified cash collection; occupancy, GPU utilization, project FCF/IRR and separate revenue for the final tranche are unknown. $865m is ten-year contract value including escalators/NRCs, not realized cash. Nscale is the sole anchor tenant.",
+    "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+    "observable_outcome": {
+      "kind": "REVENUE_GENERATING_CAPACITY",
+      "scope": "WhiteFiber NC-1 Madison North Carolina, Nscale sole contracted tenant; final 20 MW tranche of 40 MW order.",
+      "observed_change": "20 MW delivered at September 30 to 40 MW operational and billed by November 10; +20 MW / +100%.",
+      "comparison_basis": "Same NC-1 contractual IT capacity, Q3 September 30 lease commencement disclosure versus November 10 current operating/billing disclosure; Q2 10-Q still expected future billing.",
+      "independent_effect_reason": "Distinct site, tenant service and economic outcome from Core Scientific/CoreWeave billed MW, Cerebras/OpenAI credits and Nscale/Microsoft Loughton cancellation. Financing of NC-1 is R4 context and not scored again. Approved R1/R2/R4 core contains no NC-1 specific delivered billing effect; no duplicate NC-1/WhiteFiber key, root or effect in 50-event registry or open research PRs.",
+      "uncertainties": "August billing for the initial 20 MW preceded physical service commencement on September 23. Final 20 MW exact commissioning/billing day is not disclosed; November 10 is a reported snapshot. Ramp was delayed beyond August by switchgear commissioning. Billing is not verified cash collection; occupancy, GPU utilization, project FCF/IRR and separate revenue for the final tranche are unknown. $865m is ten-year contract value including escalators/NRCs, not realized cash. Nscale is the sole anchor tenant.",
+      "impact_basis": "SINGLE_VERIFIED_CHANGE",
+      "direction": "IMPROVEMENT"
+    }
+  }
+}
