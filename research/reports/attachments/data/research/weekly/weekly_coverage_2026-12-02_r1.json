@@ -1,0 +1,81 @@
+{
+  "schema": "ai-capex.weekly-coverage-manifest.v1",
+  "report_date": "2026-12-02",
+  "cutoff": "2026-12-02T08:30:00+02:00",
+  "captured_at": "2026-12-02T08:55:00+02:00",
+  "data_status": "PARTIAL",
+  "legacy_v1_validator_applicable": false,
+  "validator": "python scripts/research/validate_weekly_challenger_v2.py --latest",
+  "unresolved_count": 17,
+  "change_vs_previous": "Amazon proposed a $13bn convertible financing; Oracle/CoreWeave bond-spread stress worsened, while DRAM/HBM pricing and semiconductor equities rebounded strongly. No new R3/R5/R6/R7 qualified event.",
+  "blocks": {
+    "champion": {
+      "status": "PARTIAL",
+      "freshness": "market through 1-Dec",
+      "unknowns": [
+        "Combined Score",
+        "canonical utilization/renewals",
+        "full Asia panel"
+      ]
+    },
+    "challenger_v2": {
+      "status": "PARTIAL",
+      "freshness": "2026-12-02T08:30:00+02:00",
+      "unknowns": [
+        "R4/MSFT",
+        "R4/GOOGL"
+      ]
+    },
+    "event_registry": {
+      "status": "PARTIAL",
+      "freshness": "review 2-Dec",
+      "unknowns": [
+        "No saved Daily Close ledger for 1-Dec; Amazon HIGH registration remains pending daily reconciliation"
+      ]
+    },
+    "hyperscaler_cash_capex": {
+      "status": "CARRIED_RECHECKED",
+      "freshness": "latest quarters rechecked 2-Dec",
+      "unknowns": []
+    },
+    "gpu_compute": {
+      "status": "PARTIAL",
+      "freshness": "no new comparable utilization series",
+      "unknowns": [
+        "utilization",
+        "renewals",
+        "contract duration"
+      ]
+    },
+    "memory_semis_networking": {
+      "status": "PARTIAL",
+      "freshness": "TrendForce 1-Dec; market 1-Dec",
+      "unknowns": [
+        "HBM sell-through",
+        "double ordering",
+        "vendor inventory days"
+      ]
+    },
+    "macro_pain": {
+      "status": "PARTIAL",
+      "freshness": "10Y 30-Nov; IG OAS 23-Nov",
+      "unknowns": [
+        "CPI YoY",
+        "CRB same variant",
+        "current broad IG",
+        "stable AI-sector OAS"
+      ]
+    },
+    "institutional": {
+      "status": "PARTIAL",
+      "freshness": "CFTC 24-Nov; VIX 30-Nov",
+      "unknowns": [
+        "CFTC 4W/13W",
+        "current put/call",
+        "dated VIX curve",
+        "prime broker",
+        "lending"
+      ]
+    }
+  }
+}
