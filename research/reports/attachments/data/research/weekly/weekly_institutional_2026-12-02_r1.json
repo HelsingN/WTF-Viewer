@@ -1,0 +1,90 @@
+{
+  "schema": "ai-capex.institutional-derisking-observation.v1",
+  "report_date": "2026-12-02",
+  "cutoff": "2026-12-02T08:30:00+02:00",
+  "captured_at": "2026-12-02T08:55:00+02:00",
+  "h_state": "H3_ACTIVE_DERISK",
+  "confidence": "MEDIUM",
+  "weekly_delta": "IMPROVING_MARKET_STRESS_WITH_PERSISTENT_HEDGING",
+  "cftc": {
+    "report": "TFF_FUTURES_OPTIONS_COMBINED_CONSOLIDATED",
+    "category": "LEVERAGED_FUNDS",
+    "positions_as_of": "2026-11-24",
+    "published": "2026-11-27",
+    "nasdaq_20974+": {
+      "long": 58087,
+      "short": 60393,
+      "spreading": 53903,
+      "net": -2306,
+      "wow_net": 10306,
+      "four_week_net": "UNKNOWN_NOT_RETRIEVED_SAME_VARIANT",
+      "thirteen_week_net": "UNKNOWN_NOT_RETRIEVED_SAME_VARIANT"
+    },
+    "sp_13874+": {
+      "long": 229791,
+      "short": 426829,
+      "spreading": 825727,
+      "net": -197038,
+      "wow_net": 13593,
+      "four_week_net": "UNKNOWN_NOT_RETRIEVED_SAME_VARIANT",
+      "thirteen_week_net": "UNKNOWN_NOT_RETRIEVED_SAME_VARIANT"
+    }
+  },
+  "put_call_2026-11-19": {
+    "total": 1.01,
+    "index": 1.2,
+    "equity": 0.62,
+    "status": "LATEST_RETRIEVED_OFFICIAL_STALE"
+  },
+  "skew_2026-11-23": 140.37,
+  "vix_2026-11-30": 21.96,
+  "vix_futures_2026-11-30": {
+    "shape": "UNKNOWN_DATED_CURVE_NOT_RETRIEVED",
+    "later_contracts": "UNKNOWN"
+  },
+  "prime_broker": {
+    "state": "UNKNOWN",
+    "limitation": "No current public same-method panel"
+  },
+  "lending_security_shorts": "UNKNOWN_NO_COMPARABLE_PUBLIC_AI_BASKET",
+  "forced_deleveraging": {
+    "state": "NO_DIRECT_MARGIN_CALL_OR_HAIRCUT_EVIDENCE",
+    "confidence": "MEDIUM"
+  },
+  "price_positioning_divergence": "YES_EQUITIES_REBOUNDED_WHILE_LEVERAGED_NET_REMAINED_SHORT",
+  "sources": [
+    "https://www.cftc.gov/dea/options/financial_lof.htm",
+    "https://www.cboe.com/tradable-products/vix",
+    "https://www.cboe.com/markets/us/options/market-statistics/daily?dt=2026-11-19"
+  ],
+  "unknowns": [
+    {
+      "field": "CFTC.4W_13W",
+      "reason": "Same consolidated combined historical rows not retrieved",
+      "owner": "weekly-research",
+      "next_action": "Backfill only from identical CFTC variant",
+      "next_review": "2026-12-09"
+    },
+    {
+      "field": "put_call/SKEW/VIX_curve",
+      "reason": "Current dated official pages/curve not fully retrievable",
+      "owner": "weekly-research",
+      "next_action": "Use exact dated Cboe series when available",
+      "next_review": "2026-12-09"
+    },
+    {
+      "field": "prime_broker",
+      "reason": "Subscription/private and no stable public current methodology",
+      "owner": "weekly-research",
+      "next_action": "Wait for attributable comparable release",
+      "next_review": "2026-12-09"
+    },
+    {
+      "field": "lending_security_shorts",
+      "reason": "No comparable public AI basket",
+      "owner": "weekly-research",
+      "next_action": "Check exchange/provider release",
+      "next_review": "2026-12-09"
+    }
+  ]
+}
