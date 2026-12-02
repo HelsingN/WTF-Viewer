@@ -238,6 +238,17 @@
       "review_state": "ROUTED_FOR_MODEL_REVIEW",
       "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-13.md",
       "source_report_status": "RECONCILED_TO_DAILY_LEDGER"
+    },
+    {
+      "date": "2026-12-01",
+      "event_ids": [
+        "EVT-20261201-9952CF654DC2"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-12-01.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
     }
   ],
   "schema": "ai-capex.challenger-v2.daily-high-critical-index.v1"
