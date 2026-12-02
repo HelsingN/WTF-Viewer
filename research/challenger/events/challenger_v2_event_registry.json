@@ -86,6 +86,84 @@
       "title": "BACKFILL: 485 MW billable at Q3 end versus 395 MW at Q2 end"
     },
     {
+      "backfill": true,
+      "discovery_basis": "Bounded comparison verification checkpoint; first search-hit instant not separately clocked. Separate settlement from NC-1 billable capacity.",
+      "discovery_checkpoint_at": "2026-12-02T02:24:55Z",
+      "entity": "WhiteFiber / Initial Customer GPU cloud settlement",
+      "event_date": "2026-09-30",
+      "event_date_precision": "QUARTER_END_COLLECTION_STATUS_NOT_EXACT_RECEIPT_DAY",
+      "event_key": "WHITEFIBER-INITIAL-CUSTOMER-TERMINATION-FEE-COLLECTED-Q3-2026",
+      "id": "EVT-20260930-EE2D871423E4",
+      "known_public_by_at": "2026-11-10T11:50:56Z",
+      "priority": "HIGH",
+      "registered_at": "2026-12-02T02:25:20Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-02T02:25:20Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "This settles a terminated customer relationship, not renewed recurring revenue or project ROI. Q2 preserved $12.5m trade receivable was already collected, $2.2m other receivables written off, and deposits netted. Q3 recognized only $3.4m incremental termination-fee revenue; $15.7m collected must not be added again as Q3 revenue. GPUs redeployed but no separate R6 restart claimed. DNA Fund separately still owes $5.1m with no payments since April; unchanged balance is counter-context, not a second delta. Exact collection dates and Initial Customer identity are undisclosed.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+            "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm"
+          ],
+          "factor": "R5",
+          "public_by_verified_at": "2026-11-10T11:50:56Z",
+          "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+          "reason": "BACKFILL: Q2 10-Q reported the amended $15.7m Initial Customer termination fee outstanding; Q3 10-Q confirms it was fully collected by September 30. Comparable settlement receivable decreases $15.7m to zero (100% recovery); amount equals 65.4% of $24.0m Q3 company revenue as scale context, not additional revenue. Narrow realized R5 collection improvement, distinct from NC-1 capacity. SINGLE_VERIFIED_CHANGE -0.5 x cap 3 = -1.5.",
+          "reopen_only_on": [
+            "Primary correction to full settlement collection or associated offsets",
+            "New primary reversal/clawback or material independent settlement impairment",
+            "Verified duplicate, source chronology or core-overlap error"
+          ],
+          "reviewed_at": "2026-12-02T02:25:27Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "WHITEFIBER_INITIAL_CUSTOMER_TERMINATION_SETTLEMENT_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "This settles a terminated customer relationship, not renewed recurring revenue or project ROI. Q2 preserved $12.5m trade receivable was already collected, $2.2m other receivables written off, and deposits netted. Q3 recognized only $3.4m incremental termination-fee revenue; $15.7m collected must not be added again as Q3 revenue. GPUs redeployed but no separate R6 restart claimed. DNA Fund separately still owes $5.1m with no payments since April; unchanged balance is counter-context, not a second delta. Exact collection dates and Initial Customer identity are undisclosed.",
+            "effect_id": "INITIAL_CUSTOMER_15700K_TERMINATION_FEE_RECEIVABLE_COLLECTED",
+            "factor": "R5",
+            "id": "EVT-20260930-EE2D871423E4",
+            "impact": -0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-11-10T11:50:56Z",
+            "observable_outcome": {
+              "comparison_basis": "Same expressly identified amended termination fee in Q2 and Q3 10-Q; Q3 $24.0m company revenue used only for materiality context.",
+              "direction": "IMPROVEMENT",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Different counterparty, contract and effect from WhiteFiber/Nscale NC-1 billing. No matching key/root/effect in 51-event registry or open PRs. Approved core R1/R2/R4 excludes WhiteFiber issuer observation; no duplicate financing, capacity or revenue scoring. Termination, write-off and recovery reviewed together; only narrow realized settlement improvement signed.",
+              "kind": "REALIZED_COLLECTION_OR_SHORTFALL",
+              "observed_change": "Amended $15.7m fee outstanding at Q2 filing -> fully collected by September 30; residual fee receivable zero.",
+              "scope": "WhiteFiber Initial Customer termination settlement receivable only, not DNA Fund or Nscale NC-1.",
+              "uncertainties": "This settles a terminated customer relationship, not renewed recurring revenue or project ROI. Q2 preserved $12.5m trade receivable was already collected, $2.2m other receivables written off, and deposits netted. Q3 recognized only $3.4m incremental termination-fee revenue; $15.7m collected must not be added again as Q3 revenue. GPUs redeployed but no separate R6 restart claimed. DNA Fund separately still owes $5.1m with no payments since April; unchanged balance is counter-context, not a second delta. Exact collection dates and Initial Customer identity are undisclosed."
+            },
+            "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "BACKFILL: Q2 10-Q reported the amended $15.7m Initial Customer termination fee outstanding; Q3 10-Q confirms it was fully collected by September 30. Comparable settlement receivable decreases $15.7m to zero (100% recovery); amount equals 65.4% of $24.0m Q3 company revenue as scale context, not additional revenue. Narrow realized R5 collection improvement, distinct from NC-1 capacity. SINGLE_VERIFIED_CHANGE -0.5 x cap 3 = -1.5.",
+            "review_by": "2026-12-10T11:50:56Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm"
+      ],
+      "title": "BACKFILL: $15.7m termination fee fully collected versus previously outstanding"
+    },
+    {
       "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
       "backfill": true,
       "detected_at": "2026-11-29T02:30:10Z",

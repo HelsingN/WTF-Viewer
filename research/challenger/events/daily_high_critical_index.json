@@ -3,9 +3,10 @@
     {
       "date": "2026-09-30",
       "event_ids": [
-        "EVT-20260930-BEBDA0A0773C"
+        "EVT-20260930-BEBDA0A0773C",
+        "EVT-20260930-EE2D871423E4"
       ],
-      "high_critical_count": 1,
+      "high_critical_count": 2,
       "reported_priority_rows": [],
       "review_state": "ROUTED_FOR_MODEL_REVIEW",
       "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-09-30.md",
