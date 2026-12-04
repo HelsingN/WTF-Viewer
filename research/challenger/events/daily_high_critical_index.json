@@ -196,13 +196,15 @@
       "event_ids": [
         "EVT-20261110-5B07CE307DC3",
         "EVT-20261110-8A35ECE41917",
+        "EVT-20261110-ADC412851730",
         "EVT-20261110-D3B018231628"
       ],
-      "high_critical_count": 3,
+      "high_critical_count": 4,
       "reported_priority_rows": [
         "| CRITICAL | `EVT-20261110-8A35ECE41917` — SoftBank FY2026 Q2 | [Issuer results](https://group.softbank/en/event/earnings_2026q2); original minute UNKNOWN; conservative known-public-by 2026-11-10T19:05:20Z | R7 EARLY_WARNING LOW; project mapping unverified, not QUALIFIED |",
         "| HIGH | `EVT-20261110-D3B018231628` — BLS October CPI | [BLS original](https://www.bls.gov/news.release/archives/cpi_11102026.htm); official 08:30 EST embargo, first-public minute not independently verified; conservative known-public-by 2026-11-10T19:05:20Z | MACRO_ONLY, no signed R3–R7 effect |",
-        "| CRITICAL | `EVT-20261110-5B07CE307DC3` — CoreWeave Q3 earnings | [SEC Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm); original minute UNKNOWN, conservative late-discovery known-public-by 2026-11-10T22:52:43Z | R6 EARLY_WARNING IMPROVEMENT; no QUALIFIED event |"
+        "| CRITICAL | `EVT-20261110-5B07CE307DC3` — CoreWeave Q3 earnings | [SEC Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm); original minute UNKNOWN, conservative late-discovery known-public-by 2026-11-10T22:52:43Z | R6 EARLY_WARNING IMPROVEMENT; no QUALIFIED event |",
+        "| HIGH | `EVT-20261110-ADC412851730` — WhiteFiber / Nscale NC-1 final 20 MW | [WhiteFiber Q3 10-Q](https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm); known-public-by 2026-11-10T11:50:56Z; BACKFILL verified 2026-12-01 | QUALIFIED R6 IMPROVEMENT: 20 to 40 MW operational and billed; -2 points; see dated Event Alert |"
       ],
       "review_state": "EARLY_WARNING_FOLLOWUP_REQUIRED",
       "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-10.md",

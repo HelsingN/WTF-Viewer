@@ -1,0 +1,19 @@
+{
+  "event_key": "WHITEFIBER-NSCALE-NC1-BILLABLE-CAPACITY-20261110",
+  "event_date": "2026-11-10",
+  "priority": "HIGH",
+  "entity": "WhiteFiber / Nscale (NC-1 Madison, North Carolina)",
+  "title": "BACKFILL: NC-1 full 40 MW operational and billing, versus 20 MW at September 30",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+    "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm"
+  ],
+  "known_public_by_at": "2026-11-10T11:50:56Z",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "registered_at": "2026-12-01T09:18:00Z",
+  "discovery_checkpoint_at": "2026-12-01T09:17:02Z",
+  "discovery_basis": "BACKFILL verification checkpoint; initial search-hit instant was not separately clocked. Event date is report-date operational snapshot, not exact final commissioning day.",
+  "backfill": true
+}

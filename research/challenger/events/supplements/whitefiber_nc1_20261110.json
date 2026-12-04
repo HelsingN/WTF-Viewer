@@ -1,0 +1,10 @@
+{
+  "schema": "wtf-viewer.daily-ledger-supplement.v1",
+  "date": "2026-11-10",
+  "event_id": "EVT-20261110-ADC412851730",
+  "original_report": "research/reports/daily/AI_CAPEX_DAILY_CLOSE_2026-11-10.md",
+  "row": "| HIGH | `EVT-20261110-ADC412851730` — WhiteFiber / Nscale NC-1 final 20 MW | [WhiteFiber Q3 10-Q](https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm); known-public-by 2026-11-10T11:50:56Z; BACKFILL verified 2026-12-01 | QUALIFIED R6 IMPROVEMENT: 20 to 40 MW operational and billed; -2 points; see dated Event Alert |",
+  "reason": "BACKFILL: first canonical registration after connection boundary; historical Daily Close remains immutable.",
+  "registered_at": "2026-12-01T09:18:00Z",
+  "reviewed_at": "2026-12-01T09:18:07Z"
+}
