@@ -508,6 +508,22 @@
         "research/challenger/calculations/WEEKLY_2026-12-02_r2_RECONCILIATION.json",
         "research/reports/attachments/revisions/AI_CAPEX_WEEKLY_WATCH_2026-12-02_r1.md"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-04",
+      "title": "Challenger 2.1 BACKFILL — Datasection Australia AI data-centre facility termination",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_053700Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_053700Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-04T05:37:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R7 DETERIORATION +2; LOW_COVERAGE_BOUND_ONLY [0,100]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261116-59F7E9A2268D_20261204T053700Z_26f7ca61.json"
+      ]
     }
   ],
   "archive_notes": [
