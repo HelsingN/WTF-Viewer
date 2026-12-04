@@ -471,6 +471,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261110-ADC412851730_20261201T091807Z_d6a302aa.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-02",
+      "title": "Challenger 2.1 BACKFILL — WhiteFiber Initial Customer termination fee collected",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-02_022527Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-02_022527Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-02T02:25:27Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R5 IMPROVEMENT -1.5; LOW_COVERAGE_BOUND_ONLY [0,98]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20260930-EE2D871423E4_20261202T022527Z_ebacffb4.json"
+      ]
     }
   ],
   "archive_notes": [

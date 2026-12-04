@@ -1,0 +1,19 @@
+{
+  "event_key": "WHITEFIBER-INITIAL-CUSTOMER-TERMINATION-FEE-COLLECTED-Q3-2026",
+  "event_date": "2026-09-30",
+  "event_date_precision": "QUARTER_END_COLLECTION_STATUS_NOT_EXACT_RECEIPT_DAY",
+  "entity": "WhiteFiber / Initial Customer GPU cloud settlement",
+  "priority": "HIGH",
+  "title": "BACKFILL: $15.7m termination fee fully collected versus previously outstanding",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm"
+  ],
+  "known_public_by_at": "2026-11-10T11:50:56Z",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "registered_at": "2026-12-02T02:25:20Z",
+  "backfill": true,
+  "discovery_checkpoint_at": "2026-12-02T02:24:55Z",
+  "discovery_basis": "Bounded comparison verification checkpoint; first search-hit instant not separately clocked. Separate settlement from NC-1 billable capacity."
+}
