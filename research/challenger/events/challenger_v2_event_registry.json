@@ -1813,6 +1813,95 @@
     },
     {
       "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-04T05:36:50Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Datasection Inc. / Datasection Australia Pty. Ltd. / overseas AI data centre",
+      "event_date": "2026-11-16",
+      "event_date_basis": "Datasection and Datasection Australia boards accepted the facility-use termination on 2026-11-16; the owner notice was received 2026-08-31. Exact board resolution time is not disclosed.",
+      "event_date_precision": "BOARD_RESOLUTION_DAY_NOT_EXACT_TIME",
+      "event_key": "DATASECTION-AUSTRALIA-AI-DATACENTRE-FACILITY-TERMINATION-20261116",
+      "id": "EVT-20261116-59F7E9A2268D",
+      "known_public_by_at": "2026-11-16T14:59:59Z",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-04T04:05:00Z",
+        "note": "First identified after the monitoring connection threshold. No Datasection key, source, entity, causal root or effect was present in the 53-event WTF-Viewer registry, archive registry, open PRs or active page at the verification checkpoint.",
+        "previous_completed_cutoff": "2026-12-04T04:35:28Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.datasection.co.jp/en/ir",
+      "registered_at": "2026-12-04T05:36:50Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-04T05:36:50Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The company is negotiating for an alternative property or monetary compensation, so the broader customer programme may be relocated rather than abandoned. Facility identity, customer identity, contracted MW, financing allocation and exact sunk construction spend are undisclosed. The recorded JPY 3.065bn excludes any later damages claim and does not establish customer demand destruction, private project IRR or a paid-service outage. The separately cancelled additional GPU-resource order and revenue-forecast revision are not scored again here.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.datasection.co.jp/en-financial-report/en-ir-20261116004.pdf",
+            "https://www.datasection.co.jp/en-financial-report/en-ir-20261116002.pdf",
+            "https://www.datasection.co.jp/en/ir",
+            "https://www.mingtiandi.com/real-estate/data-centres/japan-data-centre-operator-sinks-43-after-tencent-linked-contracts-fizzle/"
+          ],
+          "factor": "R7",
+          "public_by_verified_at": "2026-11-16T14:59:59Z",
+          "publication_proof_url": "https://www.datasection.co.jp/en/ir",
+          "reason": "BACKFILL: Datasection and its Australian subsidiary accepted termination of a facility-use agreement after customer B200-to-B300 specification negotiations materially delayed the contracted overseas AI data-centre launch. The company recorded JPY 2.751bn lease-cancellation loss plus JPY 314m provision for cancelling long-term communication-line contracts (JPY 3.065bn total). Existing leased-site and telecom commitments, accepted termination and booked losses establish a funded-project cancellation with realized economic consequence. SINGLE_VERIFIED_CHANGE +0.5 of R7 cap 4 = +2 points.",
+          "reopen_only_on": [
+            "Primary disclosure of replacement-site execution, compensation receipt or commercial restart for this specific facility programme",
+            "Primary correction to the termination, booked losses, chronology or causal description",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-04T05:37:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "DATASECTION_AUSTRALIA_CUSTOMER_SPEC_CHANGE_DELAY_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "The company is negotiating for an alternative property or monetary compensation, so the broader customer programme may be relocated rather than abandoned. Facility identity, customer identity, contracted MW, financing allocation and exact sunk construction spend are undisclosed. The recorded JPY 3.065bn excludes any later damages claim and does not establish customer demand destruction, private project IRR or a paid-service outage. The separately cancelled additional GPU-resource order and revenue-forecast revision are not scored again here.",
+            "effect_id": "OVERSEAS_AI_DC_FACILITY_TERMINATED_JPY3065M_LOSS",
+            "factor": "R7",
+            "id": "EVT-20261116-59F7E9A2268D",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-11-16T14:59:59Z",
+            "observable_outcome": {
+              "comparison_basis": "Datasection's official 2026-11-16 loss notice and interim securities report versus the prior active lease and long-term communication-line commitments for the same ordered AI data-centre project.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct issuer, subsidiary, site programme, customer order and booked loss from every existing R7/R5/R6 event. It is outside approved R1/R2/R4 core. The same termination is scored once under R7 only; no separate R5 contract-cancellation, R6 capacity or forecast-revenue adjustment is taken. The unrelated additional GPU-resource order cancellation remains outside this effect.",
+              "kind": "FUNDED_SITE_CANCELLATION",
+              "observed_change": "Facility-use agreement accepted as terminated; JPY 2.751bn lease-cancellation loss plus JPY 314m long-term telecom cancellation provision, JPY 3.065bn total realized/recognized consequence.",
+              "scope": "One overseas AI data-centre facility-use agreement advanced by Datasection Australia for an existing customer order; exact site and customer not officially named.",
+              "uncertainties": "The company is negotiating for an alternative property or monetary compensation, so the broader customer programme may be relocated rather than abandoned. Facility identity, customer identity, contracted MW, financing allocation and exact sunk construction spend are undisclosed. The recorded JPY 3.065bn excludes any later damages claim and does not establish customer demand destruction, private project IRR or a paid-service outage. The separately cancelled additional GPU-resource order and revenue-forecast revision are not scored again here."
+            },
+            "publication_proof_url": "https://www.datasection.co.jp/en/ir",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "BACKFILL: Datasection and its Australian subsidiary accepted termination of a facility-use agreement after customer B200-to-B300 specification negotiations materially delayed the contracted overseas AI data-centre launch. The company recorded JPY 2.751bn lease-cancellation loss plus JPY 314m provision for cancelling long-term communication-line contracts (JPY 3.065bn total). Existing leased-site and telecom commitments, accepted termination and booked losses establish a funded-project cancellation with realized economic consequence. SINGLE_VERIFIED_CHANGE +0.5 of R7 cap 4 = +2 points.",
+            "review_by": "2026-12-16T14:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.datasection.co.jp/en-financial-report/en-ir-20261116004.pdf"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://www.datasection.co.jp/en-financial-report/en-ir-20261116004.pdf",
+        "https://www.datasection.co.jp/en-financial-report/en-ir-20261116002.pdf",
+        "https://www.datasection.co.jp/en/ir",
+        "https://www.mingtiandi.com/real-estate/data-centres/japan-data-centre-operator-sinks-43-after-tencent-linked-contracts-fizzle/"
+      ],
+      "title": "BACKFILL: AI data-centre facility termination with JPY 3.065bn booked cancellation losses"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
       "entity": "Amazon.com, Inc.",
       "event_date": "2026-12-01",
       "event_key": "AMAZON-CONVERTIBLE-SENIOR-NOTES-PROPOSED-20261201",
