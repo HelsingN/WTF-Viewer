@@ -423,6 +423,91 @@
         "research/reports/attachments/data/research/weekly/weekly_coverage_2026-11-25_r1.json",
         "research/challenger/calculations/EVT-20261112-20386D220F23_20261125T064600Z_6ea2f906.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-11-28",
+      "title": "Challenger 2.1 BACKFILL — Core Scientific billable capacity",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-11-28_073927Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-11-28_073927Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-11-28T07:39:27Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT; LOW_COVERAGE_BOUND_ONLY [0,100]; exact score null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20260930-BEBDA0A0773C_20261128T073927Z_adcc793a.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-11-29",
+      "title": "Challenger 2.1 BACKFILL — Nscale Microsoft Loughton SOW cancellation",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-11-29_023039Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-11-29_023039Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-11-29T02:30:39Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R5 DETERIORATION +1.5; LOW_COVERAGE_BOUND_ONLY [1.50,100]; exact score null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261018-12B8F5F2ABCE_20261129T023039Z_457060c8.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-01",
+      "title": "Challenger 2.1 BACKFILL — WhiteFiber Nscale NC-1 billable capacity",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-01_091807Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-01_091807Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-01T09:18:07Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT -2; LOW_COVERAGE_BOUND_ONLY [0,99.50]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261110-ADC412851730_20261201T091807Z_d6a302aa.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-02",
+      "title": "Challenger 2.1 BACKFILL — WhiteFiber Initial Customer termination fee collected",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-02_022527Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-02_022527Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-02T02:25:27Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R5 IMPROVEMENT -1.5; LOW_COVERAGE_BOUND_ONLY [0,98]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20260930-EE2D871423E4_20261202T022527Z_ebacffb4.json"
+      ]
+    },
+    {
+      "kind": "weekly_report",
+      "date": "2026-12-02",
+      "title": "AI CapEx Weekly Watch — 2026-12-02 (r2 reconciled)",
+      "path": "research/reports/weekly/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+      "source_path_id": "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-02T06:30:00Z",
+      "status_text_from_source": "PARTIAL; revision r2 reconciled, research only; UNCALIBRATED; NO_TRADE",
+      "attachments": [
+        "research/reports/attachments/data/research/weekly/weekly_challenger_v2_2026-12-02_r2.json",
+        "research/reports/attachments/data/research/weekly/weekly_coverage_2026-12-02_r2.json",
+        "research/reports/attachments/data/research/weekly/weekly_institutional_2026-12-02_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_macro_pain_2026-12-02_r1.json",
+        "research/challenger/calculations/WEEKLY_2026-12-02_r2_RECONCILIATION.json",
+        "research/reports/attachments/revisions/AI_CAPEX_WEEKLY_WATCH_2026-12-02_r1.md"
+      ]
     }
   ],
   "archive_notes": [

@@ -1,9 +1,11 @@
 # AI CapEx Weekly Watch — 2026-12-02
 
+> **Review revision r2 — 2026-12-04T02:33:27+00:00.** Corrects the omitted registry states in r1 at the unchanged 2-Dec 06:30 UTC economic cutoff. Official `evaluate_challenger_v2` gives core [46.36,53.64], signed adjustment -2.00, final **[44.36,51.64]**; exact=null, research only, UNCALIBRATED, NO_TRADE. [Original report r1](../attachments/revisions/AI_CAPEX_WEEKLY_WATCH_2026-12-02_r1.md), original r1 JSON and all earlier event calculations remain preserved. [Corrected capture r2](../attachments/data/research/weekly/weekly_challenger_v2_2026-12-02_r2.json) · [Dated reconciliation](../../challenger/calculations/WEEKLY_2026-12-02_r2_RECONCILIATION.json). No post-cutoff issuer evidence is added.
+
 **Report date:** 2026-12-02  
 **Economic cutoff:** 2026-12-02 08:30 Israel / 06:30 UTC  
 **Last completed US regular session:** 2026-12-01  
-**Captured at:** 2026-12-02 08:55 Israel  
+**Original captured at:** 2026-12-02 08:55 Israel  
 **Completeness:** **PARTIAL**. R4/MSFT and R4/GOOGL remain UNKNOWN. Current GPU utilization/renewals, current Cboe put/call and dated futures curve, same-variant CRB, a stable public AI-sector OAS, prime-broker and lending panels are unavailable. No 2-Dec US session is admitted.
 
 ## Decision
@@ -39,10 +41,10 @@ No fresh canonical trading decision is formed.
 ## Challenger v2.1 — research only
 
 **PIT:** 2026-12-02 08:30 Israel. **Policy:** `OBSERVABLE_EVENT_QUALIFICATION_V2_1`.  
-**Core interval:** **[46.36,53.64]**. **Final interval:** **[48.36,55.64]**. **Coverage:** 92.73%; R4 80%, platform stratum 60%, project/neocloud 100%.  
+**Core interval:** **[46.36,53.64]**. **Final interval:** **[44.36,51.64]**. **Coverage:** 92.73%; R4 80%, platform stratum 60%, project/neocloud 100%.  
 **Status:** `BOUNDED_RESEARCH_WITH_UNCERTAINTY`; `category=null`; `calibration=UNCALIBRATED`; `trading_signal=false`; `NO_TRADE`.
 
-The fixed R1/R2 sources were reopened and remain comparable; there was no new issuer quarter. Amazon's proposed convertible replaces its prior R4 observation source while leaving its reviewed level at 1: incremental dependence, accessible funding, no failure. R4/MSFT and R4/GOOGL remain UNKNOWN. The existing Cerebras service-credit STATE remains within its review window and contributes +2.00 under R6. There is **NO_NEW_EVIDENCE** for a new R3/R5/R6/R7 qualification this week.
+The fixed R1/R2 sources were reopened and remain comparable; there was no new issuer quarter. Amazon's proposed convertible replaces its prior R4 observation source while leaving its reviewed level at 1: incremental dependence, accessible funding, no failure. R4/MSFT and R4/GOOGL remain UNKNOWN. Registry reconciliation includes five eligible independent QUALIFIED states at the original cutoff: Core Scientific -2 R6; Nscale Loughton +1.5 R5; WhiteFiber NC-1 -2 R6; WhiteFiber settlement collection -1.5 R5; Cerebras +2 R6. R5 nets to 0, R6 to -2, total -2.00. The four backfills were already registered before the cutoff; this revision restores their omitted contributions and does not create new qualifications or infer new deployments in December.
 
 | Factor | PIT result | Decision |
 |---|---:|---|
@@ -50,8 +52,8 @@ The fixed R1/R2 sources were reopened and remain comparable; there was no new is
 | R2 Cash conversion / FCF | [1.00,1.00] | Same-basis cash panel rechecked; negative/weak conversion persists |
 | R3 Project economics | 0.00 | No new comparable realized task-cost or unit-yield outcome |
 | R4 Financing dependence | [0.80,1.20] | Amazon new financing proposal; MSFT/GOOGL UNKNOWN |
-| R5 Contract quality | 0.00 | No executed amendment, payment shortfall or cancellation |
-| R6 Capacity conversion | +2.00 | Existing Cerebras paid service-credit deterioration; no new event |
+| R5 Contract quality | 0.00 | Nscale cancellation +1.5 and WhiteFiber collection -1.5 offset |
+| R6 Capacity conversion | -2.00 | Core Scientific -2, WhiteFiber NC-1 -2, Cerebras +2; independent scopes |
 | R7 Project attrition | 0.00 | No new funded-project economic defer/cancel/restart |
 
 Amazon's HIGH event is registered as `EVT-20261201-9952CF654DC2` and decided `CORE_ONLY / R4`. It does not trigger a signed-event recalculation.
@@ -152,7 +154,7 @@ CFTC uses TFF futures-and-options combined, consolidated codes and leveraged-fun
 | Block | Freshness | Status | Change vs 25-Nov |
 |---|---|---|---|
 | Champion | market through 1-Dec | PARTIAL | Hardware rebound; score withheld |
-| Challenger v2.1 | PIT 2-Dec 08:30 Israel | PARTIAL; [48.36,55.64] | Amazon enters R4 evidence; no new signed event |
+| Challenger v2.1 | PIT 2-Dec 08:30 Israel | PARTIAL; [44.36,51.64] | Amazon enters R4 evidence; r2 reconciles all five eligible signed states |
 | Hyperscaler cash/CapEx | latest quarters rechecked 2-Dec | CARRIED_RECHECKED | No new quarter |
 | GPU compute | no new comparable utilization series | PARTIAL | No valid matched weekly update |
 | Memory/semis/networking | 1-Dec | PARTIAL | DRAM/HBM strength; capacity/affordability risk |
@@ -177,4 +179,5 @@ Unknowns: R4/MSFT and R4/GOOGL; GPU utilization/renewals/contract duration; CFTC
 | VIX 21.96 observed 30-Nov | PRIMARY_MARKET_DATA | [Cboe](https://www.cboe.com/tradable-products/vix) |
 | Treasury yield 30-Nov | PRIMARY_MARKET_DATA | [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) |
 | Regular-session equity bars 24-Nov and 1-Dec | PRIMARY MARKET PROVIDER | Massive adjusted daily aggregates |
+
 

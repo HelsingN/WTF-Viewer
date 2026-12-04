@@ -1,0 +1,575 @@
+{
+  "captured_at": "2026-12-04T02:33:27+00:00",
+  "cutoff": "2026-12-02T08:30:00+02:00",
+  "data_status": "PARTIAL",
+  "event_assessments": {
+    "R3": {
+      "counterevidence": "NO_NEW_EVIDENCE: no new comparable realized task-cost, compute-intensity or unit-yield disclosure. DRAM/HBM revenue and semiconductor equity recovery oppose a system-wide ROI collapse.",
+      "latest_source_public_by_at": "2026-12-01T21:00:00-05:00",
+      "reviewed_at": "2026-12-02T08:30:00+02:00",
+      "source_refs": [
+        "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+        "data/research/events/challenger_v2_event_registry.json"
+      ],
+      "status": "ASSESSED_NO_QUALIFIED_EVENT"
+    },
+    "R5": {
+      "counterevidence": "Nscale Loughton executed cancellation +1.5 is offset by WhiteFiber realized settlement collection -1.5. These are separate counterparties and effects. Contract value is not booked cash loss; collection does not restore recurring revenue.",
+      "latest_source_public_by_at": "2026-11-12T22:17:22Z",
+      "reviewed_at": "2026-12-04T02:33:27+00:00",
+      "source_refs": [
+        "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+        "data/research/events/challenger_v2_event_registry.json"
+      ],
+      "status": "ASSESSED_WITH_EVENTS"
+    },
+    "R6": {
+      "counterevidence": "Core Scientific billed capacity -2 and WhiteFiber NC-1 billed capacity -2 offset Cerebras/OpenAI service-credit deterioration +2, net -2. Paid/billable capacity is not private GPU utilization, collected rent or project IRR; distinct lessors, sites and causal effects are counted once.",
+      "latest_source_public_by_at": "2026-11-12T22:11:09+00:00",
+      "reviewed_at": "2026-12-04T02:33:27+00:00",
+      "source_refs": [
+        "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+        "data/research/events/challenger_v2_event_registry.json"
+      ],
+      "status": "ASSESSED_WITH_EVENTS"
+    },
+    "R7": {
+      "counterevidence": "NO_NEW_EVIDENCE: no new funded-project economic defer, cancellation, restructuring or restart was established. Announced financing and planned capacity are not R7 outcomes.",
+      "latest_source_public_by_at": "2026-12-01T21:00:00-05:00",
+      "reviewed_at": "2026-12-02T08:30:00+02:00",
+      "source_refs": [
+        "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+        "data/research/events/challenger_v2_event_registry.json"
+      ],
+      "status": "ASSESSED_NO_QUALIFIED_EVENT"
+    }
+  },
+  "last_completed_us_session": "2026-12-01",
+  "mode": "LATE_RECONSTRUCTION",
+  "model_version": "CHALLENGER_V2_RESEARCH_APPROVED_2026-11-04",
+  "physical": {
+    "P1": {
+      "status": "ASSESSED",
+      "observed_at": "2026-12-01T16:00:00-05:00",
+      "latest_source_public_by_at": "2026-12-01T21:00:00-05:00",
+      "note": "WATCH: no fresh matched utilization, renewals or contract-duration series; prior rental-price weakness remains a research warning, while accelerator equities and supplier demand recovered.",
+      "source_refs": [
+        "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md"
+      ]
+    },
+    "P2": {
+      "status": "OBSERVED",
+      "observed_at": "2026-12-01T12:00:00+08:00",
+      "latest_source_public_by_at": "2026-12-01T23:59:59+08:00",
+      "note": "WATCH: TrendForce reports DRAM revenue +24.5% QoQ, rising bit shipments and 10-15% conventional / 15-20% overall contract-price growth; LTA price ceilings and customer affordability limits are early-cycle warnings, while HBM4 and server demand remain anti-reversal.",
+      "source_refs": [
+        "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+      ]
+    },
+    "P3": {
+      "status": "ASSESSED",
+      "observed_at": "2026-12-01T16:00:00-05:00",
+      "latest_source_public_by_at": "2026-12-01T21:00:00-05:00",
+      "note": "ANTI_REVERSAL: NVDA +0.83%, AMD +12.20%, AVGO +13.54%, MU +16.16% and SMH +9.46% versus 24-Nov regular closes; no new supplier guidance cut or broad networking bookings collapse.",
+      "source_refs": [
+        "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md"
+      ]
+    },
+    "P4": {
+      "status": "OBSERVED",
+      "observed_at": "2026-12-01T16:00:00-05:00",
+      "latest_source_public_by_at": "2026-12-01T21:00:00-05:00",
+      "note": "CONFIRMED_WEAKNESS but improving: SMH 467.13 remains below MA50 533.65 and MA200 526.29 and 30.17% below the 252-session high, despite a 9.46% weekly rebound; VIX fell to 21.96 on 30-Nov, but a complete dated futures curve was unavailable.",
+      "source_refs": [
+        "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+        "https://www.cboe.com/tradable-products/vix"
+      ]
+    }
+  },
+  "published_result": {
+    "calibration": "UNCALIBRATED",
+    "category": null,
+    "core_coverage_pct": "92.73",
+    "core_factors": {
+      "R1": {
+        "level_bounds": [
+          "1.00",
+          "1.00"
+        ],
+        "coverage_pct": "100.00",
+        "coverage_ok_70pct": true,
+        "coverage_ok_for_research": true,
+        "strata_coverage_pct": {},
+        "missing_or_stale": {},
+        "exact_level": "1.00"
+      },
+      "R2": {
+        "level_bounds": [
+          "1.00",
+          "1.00"
+        ],
+        "coverage_pct": "100.00",
+        "coverage_ok_70pct": true,
+        "coverage_ok_for_research": true,
+        "strata_coverage_pct": {},
+        "missing_or_stale": {},
+        "exact_level": "1.00"
+      },
+      "R4": {
+        "level_bounds": [
+          "0.80",
+          "1.20"
+        ],
+        "coverage_pct": "80.00",
+        "coverage_ok_70pct": true,
+        "coverage_ok_for_research": true,
+        "strata_coverage_pct": {
+          "large_platform": "60.00",
+          "project_neocloud": "100.00"
+        },
+        "missing_or_stale": {
+          "GOOGL": "UNKNOWN",
+          "MSFT": "UNKNOWN"
+        },
+        "exact_level": null
+      }
+    },
+    "core_interval": [
+      "46.36",
+      "53.64"
+    ],
+    "event_adjustments": {
+      "R3": "0.00",
+      "R5": "0.00",
+      "R6": "-2.00",
+      "R7": "0.00"
+    },
+    "event_total_adjustment": "-2.00",
+    "final_exact_score": null,
+    "final_interval": [
+      "44.36",
+      "51.64"
+    ],
+    "status": "BOUNDED_RESEARCH_WITH_UNCERTAINTY",
+    "trading_signal": false
+  },
+  "report": "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+  "report_date": "2026-12-02",
+  "review_status": "REVIEWER_ACCEPTED_RESEARCH_ONLY",
+  "schema": "ai-capex.weekly-challenger-v2.v1",
+  "snapshot": {
+    "as_of": "2026-12-02T08:30:00+02:00",
+    "cohort_frozen_at": "2026-11-03T22:28:54+00:00",
+    "cohort_version": "CHALLENGER_V2_RESEARCH_APPROVED_2026-11-04",
+    "core": {
+      "R1": {
+        "observations": {
+          "AMZN": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R1-AMZN-2026Q3-source-panel",
+            "counterevidence": "AWS +39.3% YoY and ~38.7% operating margin; other company businesses included",
+            "known_public_by_at": "2026-10-30T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"capex_growth_pct\": \"120.142\", \"capex_to_revenue_intensity_change_pct\": \"96.405\", \"decision_eligible_without_independent_corroboration\": true, \"growth_gap_pp\": \"108.057\", \"monetization_growth_pct\": \"12.086\", \"period_basis\": \"YOY_QUARTER\", \"qualification\": \"MATCHED_ENTERPRISE_SCOPE_WATCH_MAX; this is NOT marginal AI-only ROI\", \"risk_level_candidate\": 1, \"scope_relation\": \"MATCHED_SCOPE\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "GOOGL": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R1-GOOGL-2026Q3-source-panel",
+            "counterevidence": "Google Cloud segment +103% YoY and ~$11.1bn operating income",
+            "known_public_by_at": "2026-10-29T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"capex_growth_pct\": \"114.447\", \"capex_to_revenue_intensity_change_pct\": \"71.557\", \"decision_eligible_without_independent_corroboration\": true, \"growth_gap_pp\": \"89.447\", \"monetization_growth_pct\": \"25.000\", \"period_basis\": \"YOY_QUARTER\", \"qualification\": \"MATCHED_ENTERPRISE_SCOPE_WATCH_MAX; this is NOT marginal AI-only ROI\", \"risk_level_candidate\": 1, \"scope_relation\": \"MATCHED_SCOPE\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "META": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R1-META-2026Q3-source-panel",
+            "counterevidence": "Advertiser pricing and revenue rise; FCF pressure separately counted in R2, not independent second cash shock",
+            "known_public_by_at": "2026-10-22T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"capex_growth_pct\": \"80.264\", \"capex_to_revenue_intensity_change_pct\": \"42.987\", \"decision_eligible_without_independent_corroboration\": true, \"growth_gap_pp\": \"54.194\", \"monetization_growth_pct\": \"26.070\", \"period_basis\": \"YOY_QUARTER\", \"qualification\": \"MATCHED_ENTERPRISE_SCOPE_WATCH_MAX; this is NOT marginal AI-only ROI\", \"risk_level_candidate\": 1, \"scope_relation\": \"MATCHED_SCOPE\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "MSFT": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R1-MSFT-2026Q3-source-panel",
+            "counterevidence": "Azure +48% YoY, cloud +30%, cash PPE proxy remains positive; not AI-only ROI",
+            "known_public_by_at": "2026-10-29T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"capex_growth_pct\": \"102.985\", \"capex_to_revenue_intensity_change_pct\": \"70.857\", \"decision_eligible_without_independent_corroboration\": true, \"growth_gap_pp\": \"84.181\", \"monetization_growth_pct\": \"18.804\", \"period_basis\": \"YOY_QUARTER\", \"qualification\": \"MATCHED_ENTERPRISE_SCOPE_WATCH_MAX; this is NOT marginal AI-only ROI\", \"risk_level_candidate\": 1, \"scope_relation\": \"MATCHED_SCOPE\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "ORCL": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R1-ORCL-2026Q3-source-panel",
+            "counterevidence": "Oracle cloud infrastructure +121% YoY; new 850MW reported delivered; customer prepayments include a financing component",
+            "known_public_by_at": "2026-09-14T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"capex_growth_pct\": \"235.203\", \"capex_to_revenue_intensity_change_pct\": \"158.633\", \"decision_eligible_without_independent_corroboration\": true, \"growth_gap_pp\": \"205.597\", \"monetization_growth_pct\": \"29.606\", \"period_basis\": \"YOY_QUARTER\", \"qualification\": \"MATCHED_ENTERPRISE_SCOPE_WATCH_MAX; this is NOT marginal AI-only ROI\", \"risk_level_candidate\": 1, \"scope_relation\": \"MATCHED_SCOPE\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          }
+        },
+        "roster": {
+          "AMZN": "0.20",
+          "GOOGL": "0.20",
+          "META": "0.20",
+          "MSFT": "0.20",
+          "ORCL": "0.20"
+        }
+      },
+      "R2": {
+        "observations": {
+          "AMZN": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R2-AMZN-2026Q3-source-panel",
+            "counterevidence": "Positive cloud demand and credit access; source scope caveats in reviewed register",
+            "known_public_by_at": "2026-10-30T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"accounting_basis\": \"NET_PPE_PROXY\", \"delta_fcf\": \"-34.753\", \"earlier_fcf\": \"1.297\", \"earlier_fcf_to_ocf_pct\": \"3.651\", \"earlier_period\": \"CY2025Q3\", \"fcf_to_ocf_change_pp\": \"-82.516\", \"later_fcf\": \"-33.456\", \"later_period\": \"CY2026Q3\", \"latest_fcf_to_ocf_pct\": \"-78.865\", \"period_family\": \"QUARTER\", \"qualification\": \"PROXY_WATCH_MAX; unknown lease/other flows forbid automatic 0 or 2\", \"risk_level_candidate\": 1, \"status\": \"CANDIDATE_REQUIRES_SOURCE_AND_REVIEW\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "GOOGL": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R2-GOOGL-2026Q3-source-panel",
+            "counterevidence": "Positive cloud demand and credit access; source scope caveats in reviewed register",
+            "known_public_by_at": "2026-10-29T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"accounting_basis\": \"GROSS_PPE_PROXY\", \"delta_fcf\": \"-3.260\", \"earlier_fcf\": \"-5.800\", \"earlier_fcf_to_ocf_pct\": \"-14.834\", \"earlier_period\": \"CY2026Q2\", \"fcf_to_ocf_change_pp\": \"-6.585\", \"later_fcf\": \"-9.060\", \"later_period\": \"CY2026Q3\", \"latest_fcf_to_ocf_pct\": \"-21.418\", \"period_family\": \"QUARTER\", \"qualification\": \"PROXY_WATCH_MAX; unknown lease/other flows forbid automatic 0 or 2\", \"risk_level_candidate\": 1, \"status\": \"CANDIDATE_REQUIRES_SOURCE_AND_REVIEW\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "META": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R2-META-2026Q3-source-panel",
+            "counterevidence": "Positive cloud demand and credit access; source scope caveats in reviewed register",
+            "known_public_by_at": "2026-10-22T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"accounting_basis\": \"LEASE_INCLUSIVE_FCF\", \"delta_fcf\": \"-2.904\", \"earlier_fcf\": \"0.784\", \"earlier_fcf_to_ocf_pct\": \"2.461\", \"earlier_period\": \"CY2026Q2\", \"fcf_to_ocf_change_pp\": \"-8.927\", \"later_fcf\": \"-2.120\", \"later_period\": \"CY2026Q3\", \"latest_fcf_to_ocf_pct\": \"-6.466\", \"period_family\": \"QUARTER\", \"qualification\": \"Negative FCF or at least 10pp deterioration in FCF-to-OCF\", \"risk_level_candidate\": 1, \"status\": \"CANDIDATE_REQUIRES_SOURCE_AND_REVIEW\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "MSFT": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R2-MSFT-2026Q3-source-panel",
+            "counterevidence": "Positive cloud demand and credit access; source scope caveats in reviewed register",
+            "known_public_by_at": "2026-10-29T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"accounting_basis\": \"GROSS_PPE_PROXY\", \"delta_fcf\": \"-7.030\", \"earlier_fcf\": \"25.663\", \"earlier_fcf_to_ocf_pct\": \"56.957\", \"earlier_period\": \"FY26Q1\", \"fcf_to_ocf_change_pp\": \"-24.831\", \"later_fcf\": \"18.633\", \"later_period\": \"FY27Q1\", \"latest_fcf_to_ocf_pct\": \"32.126\", \"period_family\": \"QUARTER\", \"qualification\": \"PROXY_WATCH_MAX; unknown lease/other flows forbid automatic 0 or 2\", \"risk_level_candidate\": 1, \"status\": \"CANDIDATE_REQUIRES_SOURCE_AND_REVIEW\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "ORCL": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R2-ORCL-2026Q3-source-panel",
+            "counterevidence": "OCF contains 11.363 significant-financing-component customer prepayments; do not pretend it is recurring cash yield.",
+            "known_public_by_at": "2026-09-14T12:00:00-04:00",
+            "level": 1,
+            "measurement": "{\"accounting_basis\": \"GROSS_PPE_PROXY\", \"delta_fcf\": \"-5.034\", \"earlier_fcf\": \"-0.362\", \"earlier_fcf_to_ocf_pct\": \"-4.447\", \"earlier_period\": \"FY26Q1\", \"fcf_to_ocf_change_pp\": \"-18.909\", \"later_fcf\": \"-5.396\", \"later_period\": \"FY27Q1\", \"latest_fcf_to_ocf_pct\": \"-23.356\", \"period_family\": \"QUARTER\", \"qualification\": \"PROXY_WATCH_MAX; unknown lease/other flows forbid automatic 0 or 2\", \"risk_level_candidate\": 1, \"status\": \"CANDIDATE_REQUIRES_SOURCE_AND_REVIEW\"}",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          }
+        },
+        "roster": {
+          "AMZN": "0.20",
+          "GOOGL": "0.20",
+          "META": "0.20",
+          "MSFT": "0.20",
+          "ORCL": "0.20"
+        }
+      },
+      "R4": {
+        "observations": {
+          "AMZN": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R4-AMZN-20261201-convertible-financing-dependence",
+            "counterevidence": "The convertible remained proposed at cutoff, pricing/closing were not primary-verified, Amazon shares rose 1.46% in the Dec-1 regular session and AWS demand/growth remain strong. This is incremental financing dependence, not refinancing failure.",
+            "known_public_by_at": "2026-12-01T12:01:00Z",
+            "level": 1,
+            "measurement": "Amazon announced a proposed $13bn senior-unsecured convertible offering due 2030, plus a $2bn purchaser option; terms were not yet set. This adds to the Q3-disclosed $17.5bn drawn delayed-draw term loan and conditional asset-backed capacity facility. Proposed proceeds include general corporate purposes, debt repayment and capital expenditures.",
+            "rationale": "New primary issuer financing proposal checked at the 2026-12-02 PIT cutoff; level remains 1 because financing access is open and no same-instrument failure or covenant breach is observed.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "CRWV": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R4-CRWV-2026Q3-coreweave-q3-results",
+            "counterevidence": "Revenue grew by more than $1bn sequentially, adjusted EBITDA was $2.256bn, backlog $132.5bn and funding access remains open; this is dependence, not a funding break.",
+            "known_public_by_at": "2026-11-10T23:59:59Z",
+            "level": 1,
+            "measurement": "Q3 revenue $3.661bn, net interest expense $846m, $4.2bn convertible notes, $2.6bn DDTL at SOFR+550bp for short-duration contracts, and approximately $9bn expected customer prepayments/deposits; level remains WATCH.",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "IREN": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R4-IREN-2026Q3-source-panel",
+            "counterevidence": "Borrower is IE US Hardware 3 LLC, SPV consolidated by IREN, limited hedge/remarketing guarantees (no general full-debt recourse). Financing successful, customer contract with MSFT; no proven financial distress.",
+            "known_public_by_at": "2026-08-28T12:00:00-04:00",
+            "level": 1,
+            "measurement": "\"MATERIAL_INCREMENTAL_FINANCING_DEPENDENCE\"",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/0001878848-26-000052-index.htm",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "META": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R4-META-2026Q3-source-panel",
+            "counterevidence": "Moody's Aa3 and continued ability to place debt, significant advertising growth, and investor participation contradict credit closure. New preliminary SEC prospectus initially had blank coupons; unrelated rating outlook cannot prove default or matched repricing.\n",
+            "known_public_by_at": "2026-11-03T18:13:00-05:00",
+            "level": 1,
+            "measurement": "\"3-Nov US $15bn new five-part notes OFFERING (closing proceeds unverified), after $25bn April notes and $30bn 2025 notes. S&P revised outlook to negative Oct30 due to substantial AI CapEx and projected future FOCF deficits/debt reliance; NO rating downgrade. Approx $1.869bn extra mandatory convert preferred proceeds Nov2 are separate from proposed USD and EUR notes, not double-counted.\\n\"",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "INDEPENDENT_CONFIRMATION",
+            "source_url": "https://www.reuters.com/technology/meta-raises-15-billion-in-five-part-us-bond-sale-2026-11-03/",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          },
+          "ORCL": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "R4-ORCL-2026Q3-source-panel",
+            "counterevidence": "Issuer successfully priced both offerings, OCI revenue growth, viable investment-grade ratings and customer demand; no actual refinancing default or same-security rollover stress. Project Jupiter is Blue Owl/STACK SPV not proven Oracle parent; do not transfer its credit risk to ORCL R4.\n",
+            "known_public_by_at": "2026-11-03T12:00:00-05:00",
+            "level": 1,
+            "measurement": "\"Feb2026 issuer funding plan explicitly targets $45-50bn gross cash during 2026 to expand OCI capacity for contracted customers. On Nov2 issuer priced concurrent $10bn notes and ~$10bn common equity. Notes coupons 7.000%-8.650% with 2029-2046 maturities. EXPECTED settlement Nov4; not counted as received cash at as_of. This $20bn is within company's annual funding plan, NOT added on top of $45-50bn. FY27Q1 issuer cash-PPE > OCF, and $11.363bn of OCF was financing-component customer prepayment.\\n\"",
+            "rationale": "Primary source reopened and PIT rechecked 2026-12-02; matched measurement carried because no new issuer quarter exists; not relabelled as fresh disclosure.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Pricing-of-20-Billion-of-Common-Stock-and-Senior-Notes/default.aspx",
+            "valid_until": "2026-12-08T23:59:59-05:00"
+          }
+        },
+        "roster": {
+          "AMZN": "0.10",
+          "CRWV": "0.25",
+          "GOOGL": "0.10",
+          "IREN": "0.25",
+          "META": "0.10",
+          "MSFT": "0.10",
+          "ORCL": "0.10"
+        }
+      }
+    },
+    "events": [
+      {
+        "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+        "causal_root_id": "CORE_SCIENTIFIC_COREWEAVE_BILLABLE_CAPACITY_2026Q3",
+        "confidence": "MEDIUM",
+        "counterevidence": "Revenue includes $57.556m power pass-through versus $35.073m in Q2, so gross colocation revenue is not net cash yield. One concentrated customer (CoreWeave), construction/financing exposure, unverified tenant GPU utilization and project FCF/IRR remain. 485 MW is a September 30 snapshot, not newly commissioned November capacity.",
+        "effect_id": "CORZ_BILLED_IT_CAPACITY_395_TO_485MW",
+        "factor": "R6",
+        "id": "EVT-20260930-BEBDA0A0773C",
+        "impact": "-0.5",
+        "independent_effect": true,
+        "kind": "STATE",
+        "known_public_by_at": "2026-11-05T12:04:47Z",
+        "observable_outcome": {
+          "comparison_basis": "Issuer Nov-5 SEC 8-K earnings tables explicitly compare Q3 and Q2 2026; same billable-MW definition and license-fee line",
+          "direction": "IMPROVEMENT",
+          "impact_basis": "SINGLE_VERIFIED_CHANGE",
+          "independent_effect_reason": "Actual customer-billed hosting capacity is distinct from CoreWeave financing dependence in R4 and platform R1/R2. Core Scientific is outside the core cohort. No second R3 or R5 credit; the same 90 MW must not later be counted again in a CoreWeave aggregate. Existing CoreWeave Q3 capacity headline is EARLY_WARNING, not a signed adjustment. Galaxy Helios is a different lessor/project; Cerebras/OpenAI credits a different customer and effect.",
+          "kind": "REVENUE_GENERATING_CAPACITY",
+          "observed_change": "485 MW billable at 2026-09-30 versus 395 MW at 2026-06-30; license fees $157.265m versus $98.812m, excluding power pass-through",
+          "scope": "Core Scientific high-density colocation portfolio leased to CoreWeave; Q3 quarter-end billed capacity",
+          "uncertainties": "Revenue includes $57.556m power pass-through versus $35.073m in Q2, so gross colocation revenue is not net cash yield. One concentrated customer (CoreWeave), construction/financing exposure, unverified tenant GPU utilization and project FCF/IRR remain. 485 MW is a September 30 snapshot, not newly commissioned November capacity."
+        },
+        "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/0001839341-26-000028-index.htm",
+        "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+        "rationale": "Billing capacity increased 395 to 485 MW (+90 MW, +22.8%) between Q2 and Q3 2026; same-basis colocation license fees increased $98.812m to $157.265m (+59.2%). This is realized billable AI hosting, not proposed MW or forecast GPU utilization.",
+        "review_by": "2026-12-05T12:04:47Z",
+        "source_class": "PRIMARY_FACT",
+        "source_url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000028/q32026corescientificinc-ea.htm"
+      },
+      {
+        "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+        "causal_root_id": "WHITEFIBER_INITIAL_CUSTOMER_TERMINATION_SETTLEMENT_2026",
+        "confidence": "MEDIUM",
+        "counterevidence": "This settles a terminated customer relationship, not renewed recurring revenue or project ROI. Q2 preserved $12.5m trade receivable was already collected, $2.2m other receivables written off, and deposits netted. Q3 recognized only $3.4m incremental termination-fee revenue; $15.7m collected must not be added again as Q3 revenue. GPUs redeployed but no separate R6 restart claimed. DNA Fund separately still owes $5.1m with no payments since April; unchanged balance is counter-context, not a second delta. Exact collection dates and Initial Customer identity are undisclosed.",
+        "effect_id": "INITIAL_CUSTOMER_15700K_TERMINATION_FEE_RECEIVABLE_COLLECTED",
+        "factor": "R5",
+        "id": "EVT-20260930-EE2D871423E4",
+        "impact": -0.5,
+        "independent_of_core": true,
+        "kind": "STATE",
+        "known_public_by_at": "2026-11-10T11:50:56Z",
+        "observable_outcome": {
+          "comparison_basis": "Same expressly identified amended termination fee in Q2 and Q3 10-Q; Q3 $24.0m company revenue used only for materiality context.",
+          "direction": "IMPROVEMENT",
+          "impact_basis": "SINGLE_VERIFIED_CHANGE",
+          "independent_effect_reason": "Different counterparty, contract and effect from WhiteFiber/Nscale NC-1 billing. No matching key/root/effect in 51-event registry or open PRs. Approved core R1/R2/R4 excludes WhiteFiber issuer observation; no duplicate financing, capacity or revenue scoring. Termination, write-off and recovery reviewed together; only narrow realized settlement improvement signed.",
+          "kind": "REALIZED_COLLECTION_OR_SHORTFALL",
+          "observed_change": "Amended $15.7m fee outstanding at Q2 filing -> fully collected by September 30; residual fee receivable zero.",
+          "scope": "WhiteFiber Initial Customer termination settlement receivable only, not DNA Fund or Nscale NC-1.",
+          "uncertainties": "This settles a terminated customer relationship, not renewed recurring revenue or project ROI. Q2 preserved $12.5m trade receivable was already collected, $2.2m other receivables written off, and deposits netted. Q3 recognized only $3.4m incremental termination-fee revenue; $15.7m collected must not be added again as Q3 revenue. GPUs redeployed but no separate R6 restart claimed. DNA Fund separately still owes $5.1m with no payments since April; unchanged balance is counter-context, not a second delta. Exact collection dates and Initial Customer identity are undisclosed."
+        },
+        "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+        "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+        "rationale": "BACKFILL: Q2 10-Q reported the amended $15.7m Initial Customer termination fee outstanding; Q3 10-Q confirms it was fully collected by September 30. Comparable settlement receivable decreases $15.7m to zero (100% recovery); amount equals 65.4% of $24.0m Q3 company revenue as scale context, not additional revenue. Narrow realized R5 collection improvement, distinct from NC-1 capacity. SINGLE_VERIFIED_CHANGE -0.5 x cap 3 = -1.5.",
+        "review_by": "2026-12-10T11:50:56Z",
+        "source_class": "PRIMARY_FACT",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm"
+      },
+      {
+        "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+        "causal_root_id": "WHITEFIBER_NSCALE_NC1_COMMISSIONING_2026",
+        "confidence": "MEDIUM",
+        "counterevidence": "August billing for the initial 20 MW preceded physical service commencement on September 23. Final 20 MW exact commissioning/billing day is not disclosed; November 10 is a reported snapshot. Ramp was delayed beyond August by switchgear commissioning. Billing is not verified cash collection; occupancy, GPU utilization, project FCF/IRR and separate revenue for the final tranche are unknown. $865m is ten-year contract value including escalators/NRCs, not realized cash. Nscale is the sole anchor tenant.",
+        "effect_id": "NC1_BILLABLE_IT_CAPACITY_20_TO_40MW",
+        "factor": "R6",
+        "id": "EVT-20261110-ADC412851730",
+        "impact": -0.5,
+        "independent_of_core": true,
+        "kind": "STATE",
+        "known_public_by_at": "2026-11-10T11:50:56Z",
+        "observable_outcome": {
+          "comparison_basis": "Same NC-1 contractual IT capacity, Q3 September 30 lease commencement disclosure versus November 10 current operating/billing disclosure; Q2 10-Q still expected future billing.",
+          "direction": "IMPROVEMENT",
+          "impact_basis": "SINGLE_VERIFIED_CHANGE",
+          "independent_effect_reason": "Distinct site, tenant service and economic outcome from Core Scientific/CoreWeave billed MW, Cerebras/OpenAI credits and Nscale/Microsoft Loughton cancellation. Financing of NC-1 is R4 context and not scored again. Approved R1/R2/R4 core contains no NC-1 specific delivered billing effect; no duplicate NC-1/WhiteFiber key, root or effect in 50-event registry or open research PRs.",
+          "kind": "REVENUE_GENERATING_CAPACITY",
+          "observed_change": "20 MW delivered at September 30 to 40 MW operational and billed by November 10; +20 MW / +100%.",
+          "scope": "WhiteFiber NC-1 Madison North Carolina, Nscale sole contracted tenant; final 20 MW tranche of 40 MW order.",
+          "uncertainties": "August billing for the initial 20 MW preceded physical service commencement on September 23. Final 20 MW exact commissioning/billing day is not disclosed; November 10 is a reported snapshot. Ramp was delayed beyond August by switchgear commissioning. Billing is not verified cash collection; occupancy, GPU utilization, project FCF/IRR and separate revenue for the final tranche are unknown. $865m is ten-year contract value including escalators/NRCs, not realized cash. Nscale is the sole anchor tenant."
+        },
+        "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+        "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+        "rationale": "BACKFILL: WhiteFiber Q3 10-Q documents NC-1 delivered 20 MW at September 30 and all 40 MW operational by November 10; issuer's November 10 results explicitly confirm commencement notice and billing of the entire 40 MW. Incremental billable delivered capacity +20 MW (+100% versus September 30), a material completion of the existing Nscale 40 MW service order, not proposed capacity. Q3 NC-1 lease income $1.1m independently confirms revenue-producing service for the initial tranche. R6 SINGLE_VERIFIED_CHANGE -0.5 of cap 4 = -2.",
+        "review_by": "2026-12-10T11:50:56Z",
+        "source_class": "PRIMARY_FACT",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm"
+      },
+      {
+        "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+        "causal_root_id": "CEREBRAS_OPENAI_CAPACITY_SHORTFALL_SERVICE_CREDITS_2026Q4",
+        "confidence": "MEDIUM",
+        "counterevidence": "Cerebras recognized $72.4m Q3 revenue under the OpenAI arrangement; cloud/services revenue and adjusted cloud margins grew, OpenAI has not terminated a tranche, and management says less than 5% of committed capacity was terminable in 2026. Some delays may be excused.",
+        "effect_id": "OPENAI_SERVICE_CREDITS_ACCRUING_20261001",
+        "factor": "R6",
+        "id": "EVT-20261112-20386D220F23",
+        "impact": "0.5",
+        "independent_effect": true,
+        "kind": "STATE",
+        "known_public_by_at": "2026-11-12T22:11:09Z",
+        "observable_outcome": {
+          "comparison_basis": "Contracted milestone quantity and service-fee terms disclosed in Cerebras Q3 2026 Form 10-Q",
+          "direction": "DETERIORATION",
+          "impact_basis": "SINGLE_VERIFIED_CHANGE",
+          "independent_effect_reason": "The credit offsets customer service fees and is separate from the fixed core financing/monetization observations and from contracted-capacity announcements.",
+          "kind": "PAID_CAPACITY_INTERRUPTION",
+          "observed_change": "Capacity delivered was below the MRA quantity and, without adjustment for excused delays, service credits began accruing from 2026-10-01 against subsequent monthly service fees.",
+          "scope": "Cerebras/OpenAI MRA committed inference capacity tranches",
+          "uncertainties": "The filing does not quantify credits, some delay may be excused, and the shortfall does not establish GPU utilization, project IRR, or cancellation; less than 5% of total committed capacity was forecast terminable in 2026."
+        },
+        "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/0001628280-26-073494-index.htm",
+        "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+        "rationale": "The contractual service-credit accrual is a realized paid-capacity interruption distinct from R1/R2/R4 and from the earlier headline review of contracted MW and revenue growth.",
+        "review_by": "2027-02-23T06:46:00Z",
+        "source_class": "PRIMARY_FACT",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm"
+      },
+      {
+        "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+        "causal_root_id": "NSCALE_MICROSOFT_LOUGHTON_GRID_WITHDRAWAL_2026",
+        "confidence": "MEDIUM",
+        "counterevidence": "The cancellation is site-specific after grid connection/power withdrawal; Nscale states other Microsoft SOWs are unaffected and remains committed to Loughton with alternative power. $3.22bn is conditional lifetime contract value, not realized lost revenue, paid-capacity outage, cash loss or proof of demand destruction. Exact legal termination date, penalties, sunk cost and replacement revenue are not disclosed.",
+        "effect_id": "MICROSOFT_LOUGHTON_3220M_SOW_TERMINATED",
+        "factor": "R5",
+        "id": "EVT-20261018-12B8F5F2ABCE",
+        "impact": 0.5,
+        "independent_of_core": true,
+        "kind": "STATE",
+        "known_public_by_at": "2026-11-12T22:17:22Z",
+        "observable_outcome": {
+          "comparison_basis": "Nscale S-1 filed September 18 2026 versus S-1/A filed November 12 2026, same Microsoft SOW set through December 2033; 3.22/43.8 = 7.35%.",
+          "direction": "DETERIORATION",
+          "impact_basis": "SINGLE_VERIFIED_CHANGE",
+          "independent_effect_reason": "Actual removal of a customer contract differs from R4 financing/guarantee dependence and R1/R2 aggregate investment/cash-flow observations. Registry 49-event base has no Nscale/Loughton key, root or effect. Do not also score grid withdrawal under R6/R7; no paid-service interruption or financed-project economic cancellation is established.",
+          "kind": "ENFORCED_CONTRACT_CANCELLATION",
+          "observed_change": "Executed termination of a $3.22bn SOW; $43.8bn original conditional Microsoft SOW set minus $3.22bn = about $40.58bn remaining (arithmetic; not reported recognized revenue).",
+          "scope": "One signed Microsoft GPU infrastructure/colocation/cloud SOW at Loughton, UK.",
+          "uncertainties": "The cancellation is site-specific after grid connection/power withdrawal; Nscale states other Microsoft SOWs are unaffected and remains committed to Loughton with alternative power. $3.22bn is conditional lifetime contract value, not realized lost revenue, paid-capacity outage, cash loss or proof of demand destruction. Exact legal termination date, penalties, sunk cost and replacement revenue are not disclosed."
+        },
+        "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+        "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+        "rationale": "BACKFILL: S-1/A explicitly confirms an executed $3.22bn Microsoft SOW termination. September S-1 reports Microsoft SOWs up to $43.8bn without that termination: removed commitment equals about 7.35% of that same disclosed set. R5 actual counterparty cancellation qualifies narrowly, without inferring booked revenue loss or project IRR. SINGLE_VERIFIED_CHANGE +0.5 of R5 cap 3 = +1.5 points.",
+        "review_by": "2026-12-12T22:17:22Z",
+        "source_class": "PRIMARY_FACT",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+      }
+    ],
+    "schema": "ai-capex.challenger-observable.v2-draft"
+  },
+  "source_refs": [
+    "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+    "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-11-25.md",
+    "data/research/events/challenger_v2_event_registry.json",
+    "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/glxy-20260930xpressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
+    "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/0001628280-26-068676-index.htm",
+    "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000028/q32026corescientificinc-ea.htm",
+    "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/0001839341-26-000028-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/0001213900-26-117728-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/0001628280-26-073494-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm"
+  ],
+  "trading_authority": "NONE",
+  "unresolved": {
+    "R4/GOOGL": {
+      "next_action": "Check next filing/material financing event only",
+      "next_review": "2026-12-09",
+      "note": "No matched financing event; UNKNOWN is not zero.",
+      "owner": "weekly-research",
+      "reason": "No eligible incremental financing-dependence observation in fixed R4 panel",
+      "sources_checked": [
+        "https://abc.xyz/investor/"
+      ]
+    },
+    "R4/MSFT": {
+      "next_action": "Check next filing/material financing event only",
+      "next_review": "2026-12-09",
+      "note": "No matched financing event; UNKNOWN is not zero.",
+      "owner": "weekly-research",
+      "reason": "No eligible incremental financing-dependence observation in fixed R4 panel",
+      "sources_checked": [
+        "https://www.microsoft.com/en-us/Investor"
+      ]
+    }
+  },
+  "revision": {
+    "id": "r2",
+    "revised_at": "2026-12-04T02:33:27+00:00",
+    "supersedes": "weekly_challenger_v2_2026-12-02_r1.json",
+    "reason": "Reconcile all five eligible independent QUALIFIED states known/reviewed by the original cutoff; r1 omitted Core Scientific, Nscale Loughton and both WhiteFiber effects. Preserve original r1 bytes and economic cutoff; no new issuer observation or qualification."
+  }
+}
