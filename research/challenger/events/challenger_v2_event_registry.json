@@ -1932,6 +1932,94 @@
         "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes"
       ],
       "title": "Amazon proposes $13bn convertible senior notes due 2030 plus $2bn option"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-04T21:24:29Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "CoreWeave Forge / Serverless Inference",
+      "event_date": "2026-12-01",
+      "event_date_basis": "CoreWeave Forge status states that the partial outage ran approximately from 14:26 UTC to 18:19 UTC on 2026-12-01.",
+      "event_date_precision": "APPROXIMATE_INTERVAL_TO_MINUTE_FROM_OPERATOR_STATUS",
+      "event_key": "COREWEAVE-FORGE-SERVERLESS-INFERENCE-GLM53-DEEPSEEK-V4-PARTIAL-OUTAGE-20261201",
+      "id": "EVT-20261201-CDA67D2F383B",
+      "known_public_by_at": "2026-12-01T18:11:00Z",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-04T20:05:00Z",
+        "note": "First identified after the monitoring connection threshold. No Forge serverless-inference outage key, status URL, model set, causal root or effect was present in the current 54-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+        "previous_completed_cutoff": "2026-12-04T20:35:51Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://status.forge.coreweave.com/",
+      "registered_at": "2026-12-04T21:24:29Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-04T21:24:29Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "Only three hosted models were affected for approximately 3h53m; requests to other models remained available and CoreWeave restored capacity through other regions. CoreWeave disclosed no affected request volume, customer count, revenue loss, refund, service credit, SLA payment or cash impact. This does not establish a broad Forge outage, persistent capacity shortfall, customer cancellation, GPU underutilization or project IRR impairment.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://status.forge.coreweave.com/",
+            "https://coreweave.com/products/coreweave-forge/serverless-inference",
+            "https://coreweave.com/forge-pricing/inference-agents"
+          ],
+          "factor": "R6",
+          "public_by_verified_at": "2026-12-01T18:11:00Z",
+          "publication_proof_url": "https://status.forge.coreweave.com/",
+          "reason": "BACKFILL: CoreWeave's operator status records requests failing through its paid, pay-per-token Serverless Inference API for GLM-5.3, GLM-5.3-Flash and DeepSeek-V4-Pro-0813 after a loss of serving capacity. The partial outage lasted approximately 3h53m. Official product and pricing pages establish that these were commercially billed inference endpoints. This is a narrow documented paid-capacity interruption. SINGLE_VERIFIED_CHANGE +0.5 of R6 cap 4 = +2 points before event freshness decay.",
+          "reopen_only_on": [
+            "Primary disclosure quantifying affected paid requests, customers, revenue, refunds, service credits or SLA payments for this incident",
+            "Primary correction to the affected models, duration, paid-service status or restoration chronology",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-04T21:28:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "COREWEAVE_FORGE_SERVERLESS_SERVING_CAPACITY_LOSS_20261201",
+            "confidence": "MEDIUM",
+            "counterevidence": "Only three hosted models were affected for approximately 3h53m; requests to other models remained available and CoreWeave restored capacity through other regions. CoreWeave disclosed no affected request volume, customer count, revenue loss, refund, service credit, SLA payment or cash impact. This does not establish a broad Forge outage, persistent capacity shortfall, customer cancellation, GPU underutilization or project IRR impairment.",
+            "effect_id": "THREE_PAID_MODELS_REQUEST_FAILURE_1426_TO_1819Z",
+            "expires_at": "2027-03-31T14:26:00Z",
+            "factor": "R6",
+            "id": "EVT-20261201-CDA67D2F383B",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "EVENT",
+            "known_public_by_at": "2026-12-01T18:11:00Z",
+            "observable_outcome": {
+              "comparison_basis": "CoreWeave's incident interval and explicit failing-request state versus the restored online state for the same models, with the official Forge catalogue and pricing pages establishing pay-per-token commercial service.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct commercial API, serving-capacity failure, model set and observed request-failure outcome from CoreWeave/Core Scientific billed MW, Cerebras/OpenAI service credits, the US-EAST-15A hardware incident and Datasection's project cancellation. Scored once under R6 only.",
+              "kind": "PAID_CAPACITY_INTERRUPTION",
+              "observed_change": "Requests to all three named paid models failed after loss of serving capacity; the operator recorded a partial outage from approximately 14:26 UTC until restoration at 18:19 UTC, about 3h53m.",
+              "scope": "CoreWeave Forge Serverless Inference API for GLM-5.3, GLM-5.3-Flash and DeepSeek-V4-Pro-0813 only.",
+              "uncertainties": "Only three hosted models were affected for approximately 3h53m; requests to other models remained available. No request volume, affected customer count, revenue loss, refund, service credit, SLA payment or cash impact is disclosed."
+            },
+            "occurred_at": "2026-12-01T14:26:00Z",
+            "publication_proof_url": "https://status.forge.coreweave.com/",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "CoreWeave's operator status documents failed requests to three specifically priced Serverless Inference models after loss of serving capacity. The paid API interruption is realized and economically distinct from contracted MW, financing, project cancellation and unrelated infrastructure incidents.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://status.forge.coreweave.com/"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://status.forge.coreweave.com/",
+        "https://coreweave.com/products/coreweave-forge/serverless-inference",
+        "https://coreweave.com/forge-pricing/inference-agents"
+      ],
+      "title": "BACKFILL: paid Serverless Inference requests failed for three models for approximately 3h53m"
     }
   ],
   "schema": "ai-capex.challenger-v2.event-registry.v1"

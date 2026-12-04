@@ -1,0 +1,28 @@
+{
+  "event_key": "COREWEAVE-FORGE-SERVERLESS-INFERENCE-GLM53-DEEPSEEK-V4-PARTIAL-OUTAGE-20261201",
+  "event_date": "2026-12-01",
+  "event_date_basis": "CoreWeave Forge status states that the partial outage ran approximately from 14:26 UTC to 18:19 UTC on 2026-12-01.",
+  "event_date_precision": "APPROXIMATE_INTERVAL_TO_MINUTE_FROM_OPERATOR_STATUS",
+  "priority": "HIGH",
+  "entity": "CoreWeave Forge / Serverless Inference",
+  "title": "BACKFILL: paid Serverless Inference requests failed for three models for approximately 3h53m",
+  "source_refs": [
+    "https://status.forge.coreweave.com/",
+    "https://coreweave.com/products/coreweave-forge/serverless-inference",
+    "https://coreweave.com/forge-pricing/inference-agents"
+  ],
+  "known_public_by_at": "2026-12-01T18:11:00Z",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://status.forge.coreweave.com/",
+  "registered_at": "2026-12-04T21:24:29Z",
+  "detected_at": "2026-12-04T21:24:29Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First identified after the monitoring connection threshold. No Forge serverless-inference outage key, status URL, model set, causal root or effect was present in the current 54-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-04T20:35:51Z",
+    "monitoring_overlap_start": "2026-12-04T20:05:00Z"
+  }
+}

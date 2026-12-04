@@ -278,9 +278,10 @@
     {
       "date": "2026-12-01",
       "event_ids": [
-        "EVT-20261201-9952CF654DC2"
+        "EVT-20261201-9952CF654DC2",
+        "EVT-20261201-CDA67D2F383B"
       ],
-      "high_critical_count": 1,
+      "high_critical_count": 2,
       "reported_priority_rows": [],
       "review_state": "ROUTED_FOR_MODEL_REVIEW",
       "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-12-01.md",

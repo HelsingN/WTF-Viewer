@@ -524,6 +524,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261116-59F7E9A2268D_20261204T053700Z_26f7ca61.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-04",
+      "title": "Challenger 2.1 BACKFILL — CoreWeave Forge paid Serverless Inference outage",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_212800Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_212800Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-04T21:28:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 DETERIORATION +2 tier, +1.93 after EVENT freshness decay; LOW_COVERAGE_BOUND_ONLY [1.93,100]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261201-CDA67D2F383B_20261204T212800Z_fd1903cf.json"
+      ]
     }
   ],
   "archive_notes": [
