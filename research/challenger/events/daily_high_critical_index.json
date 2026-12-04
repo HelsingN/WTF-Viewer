@@ -265,6 +265,17 @@
       "source_report_status": "RECONCILED_TO_DAILY_LEDGER"
     },
     {
+      "date": "2026-11-16",
+      "event_ids": [
+        "EVT-20261116-59F7E9A2268D"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-16.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
       "date": "2026-12-01",
       "event_ids": [
         "EVT-20261201-9952CF654DC2"
