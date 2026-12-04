@@ -487,6 +487,27 @@
       "attachments": [
         "research/challenger/calculations/EVT-20260930-EE2D871423E4_20261202T022527Z_ebacffb4.json"
       ]
+    },
+    {
+      "kind": "weekly_report",
+      "date": "2026-12-02",
+      "title": "AI CapEx Weekly Watch — 2026-12-02 (r2 reconciled)",
+      "path": "research/reports/weekly/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+      "source_path_id": "Docs/research/AI_CAPEX_WEEKLY_WATCH_2026-12-02.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-02T06:30:00Z",
+      "status_text_from_source": "PARTIAL; revision r2 reconciled, research only; UNCALIBRATED; NO_TRADE",
+      "attachments": [
+        "research/reports/attachments/data/research/weekly/weekly_challenger_v2_2026-12-02_r2.json",
+        "research/reports/attachments/data/research/weekly/weekly_coverage_2026-12-02_r2.json",
+        "research/reports/attachments/data/research/weekly/weekly_institutional_2026-12-02_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_macro_pain_2026-12-02_r1.json",
+        "research/challenger/calculations/WEEKLY_2026-12-02_r2_RECONCILIATION.json",
+        "research/reports/attachments/revisions/AI_CAPEX_WEEKLY_WATCH_2026-12-02_r1.md"
+      ]
     }
   ],
   "archive_notes": [

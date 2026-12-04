@@ -1,0 +1,106 @@
+{
+  "schema": "ai-capex.macro-pain-observation.v1",
+  "report_date": "2026-12-02",
+  "cutoff": "2026-12-02T08:30:00+02:00",
+  "captured_at": "2026-12-02T08:55:00+02:00",
+  "evidence_class": "MIXED_PRIMARY_AND_INDEPENDENT",
+  "score_interval": [
+    14,
+    61
+  ],
+  "state_interval": [
+    "NORMAL",
+    "BREAK_ZONE"
+  ],
+  "M1": {
+    "max": 30,
+    "observation_date": "2026-11-30",
+    "ten_year_pct": 4.93,
+    "three_month_change_bp": 18,
+    "policy": "UNKNOWN_CPI_COMPARABLE",
+    "score_interval": [
+      11,
+      17
+    ]
+  },
+  "M2": {
+    "max": 20,
+    "score_interval": [
+      1,
+      17
+    ],
+    "cpi_mom_pct": 0.4,
+    "prior_mom_pct": 0.6,
+    "yoy_status": "UNKNOWN_BLS_MISSING_COMPARABLE_INPUT"
+  },
+  "M3": {
+    "max": 20,
+    "score_interval": [
+      0,
+      20
+    ],
+    "variant": "FTSE/CoreCommodity CRB Total Return",
+    "yoy_pct": "UNKNOWN_SAME_VARIANT",
+    "mean_distance": "UNKNOWN_SAME_VARIANT"
+  },
+  "M4": {
+    "max": 30,
+    "observation_date": "2026-11-23",
+    "broad_ig_oas_bp": 97,
+    "three_month_widening_bp": 16,
+    "sector_premium": "UNKNOWN_NO_STABLE_PUBLIC_BASKET",
+    "score_interval": [
+      2,
+      7
+    ],
+    "current_context": "Reuters 2-Dec: Oracle median bond-spread widening +178bp/3m; CoreWeave unsecured bond median +557bp with yields about 17.5%; not substituted for a stable basket."
+  },
+  "overrides": {
+    "FUNDING_BREAK_FLAG": "UNKNOWN",
+    "STAGFLATION_TRAP_FLAG": "UNKNOWN",
+    "EASING_FAILURE_FLAG": "UNKNOWN"
+  },
+  "sources": [
+    {
+      "class": "PRIMARY_FACT",
+      "observation_date": "2026-11-30",
+      "publication_by": "2026-12-01T17:00:00Z",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "class": "INDEPENDENT_CONFIRMATION",
+      "observation_date": "2026-12-02",
+      "publication_by": "2026-12-02T05:03:13Z",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+    },
+    {
+      "class": "INDEPENDENT_CONFIRMATION",
+      "observation_date": "2026-11-23",
+      "publication_by": "2026-11-24T17:00:00Z",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+    }
+  ],
+  "unknowns": [
+    {
+      "field": "M1.policy/M2.yoy",
+      "reason": "Comparable current BLS YoY input unavailable",
+      "owner": "weekly-research",
+      "next_action": "Use next comparable primary BLS release only",
+      "next_review": "2026-12-09"
+    },
+    {
+      "field": "M3",
+      "reason": "Same total-return CRB history not retrieved; variants cannot be mixed",
+      "owner": "weekly-research",
+      "next_action": "Retrieve identical variant or retain interval",
+      "next_review": "2026-12-09"
+    },
+    {
+      "field": "M4.current_broad_ig_and_sector_premium",
+      "reason": "Latest broad-IG value and stable public AI-sector OAS methodology unavailable",
+      "owner": "weekly-research",
+      "next_action": "Retain dated 23-Nov observation and contextual spreads separately",
+      "next_review": "2026-12-09"
+    }
+  ]
+}

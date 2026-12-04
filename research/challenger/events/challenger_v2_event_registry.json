@@ -1810,6 +1810,39 @@
         "https://www.bls.gov/news.release/ppi.nr0.htm"
       ],
       "title": "October 2026 Producer Price Index (PPI) release: +0.3% MoM, +6.5% YoY"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "entity": "Amazon.com, Inc.",
+      "event_date": "2026-12-01",
+      "event_key": "AMAZON-CONVERTIBLE-SENIOR-NOTES-PROPOSED-20261201",
+      "id": "EVT-20261201-9952CF654DC2",
+      "known_public_by_at": "2026-12-01T12:01:00Z",
+      "priority": "HIGH",
+      "registered_at": "2026-12-02T06:45:00Z",
+      "registration_mode": "WEEKLY_RECONCILIATION_NO_BACKDATE",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-02T06:45:00Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "Terms and closing were not primary-verified at cutoff, financing access remained open, the stock rose in the regular session, and no default, covenant breach or funded-project cancellation was observed.",
+          "decision": "CORE_ONLY",
+          "factor": "R4",
+          "reason": "The issuer proposed incremental convertible financing while consolidated free cash flow remains negative and capital spending is elevated. This is routed only to the frozen-cohort R4 issuer observation; a proposed financing is not an executed R5 amendment, R6 capacity outcome or R7 project attrition event.",
+          "reviewed_at": "2026-12-02T06:46:00Z",
+          "reviewer": "weekly-watch-v2.1"
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes"
+      ],
+      "title": "Amazon proposes $13bn convertible senior notes due 2030 plus $2bn option"
     }
   ],
   "schema": "ai-capex.challenger-v2.event-registry.v1"
