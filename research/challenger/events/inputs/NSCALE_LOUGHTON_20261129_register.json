@@ -1,0 +1,28 @@
+{
+  "event_key": "NSCALE-MICROSOFT-LOUGHTON-SOW-TERMINATION-20261018",
+  "event_date": "2026-10-18",
+  "event_date_basis": "Earliest public termination report identified in inherited 2026-10-19 Daily Close; exact legal termination date/time unknown, no occurred_at invented.",
+  "priority": "HIGH",
+  "entity": "Nscale plc / Microsoft / Loughton UK",
+  "title": "BACKFILL: executed termination of $3.22bn Microsoft Loughton statement of work",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm",
+    "https://github.com/HelsingN/WTF-Viewer/blob/a9e4f26940d4957393f8bccd154b0f7f0392a2b5/research/reports/daily/AI_CAPEX_DAILY_CLOSE_2026-10-19.md"
+  ],
+  "known_public_by_at": "2026-11-12T22:17:22Z",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+  "registered_at": "2026-11-29T02:30:10Z",
+  "detected_at": "2026-11-29T02:30:10Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first-candidate retrieval instant was not logged.",
+  "backfill": true,
+  "origin": {
+    "repository": "HelsingN/AI_CapEx_Reversal",
+    "inherited_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-10-19.md",
+    "canonical_migrated_report": "research/reports/daily/AI_CAPEX_DAILY_CLOSE_2026-10-19.md",
+    "note": "Termination was discussed in inherited narrative; no canonical registry ID existed in develop, PR10, or archive registry. This is a registry/qualification backfill, not a newly occurring cancellation."
+  }
+}

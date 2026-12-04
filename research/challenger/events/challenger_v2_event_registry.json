@@ -86,6 +86,93 @@
       "title": "BACKFILL: 485 MW billable at Q3 end versus 395 MW at Q2 end"
     },
     {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-11-29T02:30:10Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first-candidate retrieval instant was not logged.",
+      "entity": "Nscale plc / Microsoft / Loughton UK",
+      "event_date": "2026-10-18",
+      "event_date_basis": "Earliest public termination report identified in inherited 2026-10-19 Daily Close; exact legal termination date/time unknown, no occurred_at invented.",
+      "event_key": "NSCALE-MICROSOFT-LOUGHTON-SOW-TERMINATION-20261018",
+      "id": "EVT-20261018-12B8F5F2ABCE",
+      "known_public_by_at": "2026-11-12T22:17:22Z",
+      "origin": {
+        "canonical_migrated_report": "research/reports/daily/AI_CAPEX_DAILY_CLOSE_2026-10-19.md",
+        "inherited_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-10-19.md",
+        "note": "Termination was discussed in inherited narrative; no canonical registry ID existed in develop, PR10, or archive registry. This is a registry/qualification backfill, not a newly occurring cancellation.",
+        "repository": "HelsingN/AI_CapEx_Reversal"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+      "registered_at": "2026-11-29T02:30:10Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-11-29T02:30:10Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The cancellation is site-specific after grid connection/power withdrawal; Nscale states other Microsoft SOWs are unaffected and remains committed to Loughton with alternative power. $3.22bn is conditional lifetime contract value, not realized lost revenue, paid-capacity outage, cash loss or proof of demand destruction. Exact legal termination date, penalties, sunk cost and replacement revenue are not disclosed.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+            "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"
+          ],
+          "factor": "R5",
+          "public_by_verified_at": "2026-11-12T22:17:22Z",
+          "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+          "reason": "BACKFILL: S-1/A explicitly confirms an executed $3.22bn Microsoft SOW termination. September S-1 reports Microsoft SOWs up to $43.8bn without that termination: removed commitment equals about 7.35% of that same disclosed set. R5 actual counterparty cancellation qualifies narrowly, without inferring booked revenue loss or project IRR. SINGLE_VERIFIED_CHANGE +0.5 of R5 cap 3 = +1.5 points.",
+          "reopen_only_on": [
+            "New primary disclosure reinstating or replacing the specific terminated Microsoft Loughton SOW",
+            "New primary correction to termination amount, identity, chronology or contractual effect",
+            "Verified duplication or PIT/accounting error"
+          ],
+          "reviewed_at": "2026-11-29T02:30:39Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "NSCALE_MICROSOFT_LOUGHTON_GRID_WITHDRAWAL_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "The cancellation is site-specific after grid connection/power withdrawal; Nscale states other Microsoft SOWs are unaffected and remains committed to Loughton with alternative power. $3.22bn is conditional lifetime contract value, not realized lost revenue, paid-capacity outage, cash loss or proof of demand destruction. Exact legal termination date, penalties, sunk cost and replacement revenue are not disclosed.",
+            "effect_id": "MICROSOFT_LOUGHTON_3220M_SOW_TERMINATED",
+            "factor": "R5",
+            "id": "EVT-20261018-12B8F5F2ABCE",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-11-12T22:17:22Z",
+            "observable_outcome": {
+              "comparison_basis": "Nscale S-1 filed September 18 2026 versus S-1/A filed November 12 2026, same Microsoft SOW set through December 2033; 3.22/43.8 = 7.35%.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Actual removal of a customer contract differs from R4 financing/guarantee dependence and R1/R2 aggregate investment/cash-flow observations. Registry 49-event base has no Nscale/Loughton key, root or effect. Do not also score grid withdrawal under R6/R7; no paid-service interruption or financed-project economic cancellation is established.",
+              "kind": "ENFORCED_CONTRACT_CANCELLATION",
+              "observed_change": "Executed termination of a $3.22bn SOW; $43.8bn original conditional Microsoft SOW set minus $3.22bn = about $40.58bn remaining (arithmetic; not reported recognized revenue).",
+              "scope": "One signed Microsoft GPU infrastructure/colocation/cloud SOW at Loughton, UK.",
+              "uncertainties": "The cancellation is site-specific after grid connection/power withdrawal; Nscale states other Microsoft SOWs are unaffected and remains committed to Loughton with alternative power. $3.22bn is conditional lifetime contract value, not realized lost revenue, paid-capacity outage, cash loss or proof of demand destruction. Exact legal termination date, penalties, sunk cost and replacement revenue are not disclosed."
+            },
+            "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "BACKFILL: S-1/A explicitly confirms an executed $3.22bn Microsoft SOW termination. September S-1 reports Microsoft SOWs up to $43.8bn without that termination: removed commitment equals about 7.35% of that same disclosed set. R5 actual counterparty cancellation qualifies narrowly, without inferring booked revenue loss or project IRR. SINGLE_VERIFIED_CHANGE +0.5 of R5 cap 3 = +1.5 points.",
+            "review_by": "2026-12-12T22:17:22Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+        "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/0001193125-26-458722-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm",
+        "https://github.com/HelsingN/WTF-Viewer/blob/a9e4f26940d4957393f8bccd154b0f7f0392a2b5/research/reports/daily/AI_CAPEX_DAILY_CLOSE_2026-10-19.md"
+      ],
+      "title": "BACKFILL: executed termination of $3.22bn Microsoft Loughton statement of work"
+    },
+    {
       "entity": "Galaxy Digital / CoreWeave",
       "event_date": "2026-10-27",
       "event_key": "GALAXY-HELIO-I-133MW",

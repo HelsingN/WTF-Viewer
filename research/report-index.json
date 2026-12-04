@@ -439,6 +439,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20260930-BEBDA0A0773C_20261128T073927Z_adcc793a.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-11-29",
+      "title": "Challenger 2.1 BACKFILL — Nscale Microsoft Loughton SOW cancellation",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-11-29_023039Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-11-29_023039Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-11-29T02:30:39Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R5 DETERIORATION +1.5; LOW_COVERAGE_BOUND_ONLY [1.50,100]; exact score null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261018-12B8F5F2ABCE_20261129T023039Z_457060c8.json"
+      ]
     }
   ],
   "archive_notes": [
