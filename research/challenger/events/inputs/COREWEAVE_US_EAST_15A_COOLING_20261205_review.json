@@ -1,0 +1,51 @@
+{
+  "id": "EVT-20261126-EF104D36D601",
+  "decision": "QUALIFIED",
+  "factor": "R6",
+  "reason": "BACKFILL: CoreWeave's operator status documents a cooling disruption in one US-EAST-15A data hall that made liquid-cooled GPU nodes unavailable from 26-Nov 13:29 UTC until GPU services were reported operational on 27-Nov 04:11 UTC, approximately 14h42m. A later operator update confirms all affected customer capacity restored. CoreWeave's pricing page establishes that its GPU instances are commercial hourly services. This is a narrow documented paid-capacity interruption. SINGLE_VERIFIED_CHANGE +0.5 of R6 cap 4 = +2 points before event freshness decay; no full tier without separate corroboration.",
+  "reviewer": "event-monitor / bounded primary-source review",
+  "reviewed_at": "2026-12-05T11:34:00Z",
+  "public_by_verified_at": "2026-11-26T13:29:00Z",
+  "publication_proof_url": "https://status.coreweave.com/",
+  "counterevidence": "The interruption was limited to liquid-cooled GPU nodes in one data hall at US-EAST-15A; CoreWeave did not disclose the number or model of nodes, customer count, billed hours, revenue loss, refunds, service credits, SLA payments or cash impact. Recovery proceeded in batches, some nodes were back by 27-Nov 01:55 UTC, GPU services were operational at 04:11 UTC, and final monitoring found no further alarms. No separate independent source corroborates magnitude, so the full R6 tier is not supported. The event does not establish a region-wide CoreWeave outage, persistent capacity shortage, customer cancellation or project impairment.",
+  "evidence_refs": [
+    "https://status.coreweave.com/",
+    "https://coreweave.com/pricing"
+  ],
+  "reopen_only_on": [
+    "Primary disclosure quantifying affected nodes, customers, billed hours, revenue, refunds, service credits or SLA payments for this incident",
+    "Primary correction to the affected site, duration, commercial status or restoration chronology",
+    "Independent HTTPS corroboration establishing repeated or terminal impact sufficient for the full tier",
+    "Verified duplicate, source/PIT or scope error"
+  ],
+  "scored_event": {
+    "id": "EVT-20261126-EF104D36D601",
+    "factor": "R6",
+    "kind": "EVENT",
+    "occurred_at": "2026-11-26T13:29:00Z",
+    "expires_at": "2027-03-26T13:29:00Z",
+    "known_public_by_at": "2026-11-26T13:29:00Z",
+    "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+    "publication_proof_url": "https://status.coreweave.com/",
+    "source_url": "https://status.coreweave.com/",
+    "source_class": "PRIMARY_FACT",
+    "confidence": "MEDIUM",
+    "impact": 0.5,
+    "causal_root_id": "COREWEAVE_US_EAST_15A_COOLING_FAILURE_20261126",
+    "effect_id": "LIQUID_COOLED_GPU_NODE_CUSTOMER_CAPACITY_INTERRUPTION_1329_TO_0411Z",
+    "independent_of_core": true,
+    "rationale": "CoreWeave's operator record documents unavailable GPU nodes and an approximately 14h42m interruption before GPU services returned to operation; the final update confirms restoration of affected customer capacity. Official hourly GPU pricing establishes the commercial service basis. The effect is distinct from contracted MW, the Forge model-endpoint outage, financing and project cancellation, and is scored once under R6 only.",
+    "counterevidence": "The interruption was limited to liquid-cooled GPU nodes in one data hall at US-EAST-15A; CoreWeave did not disclose the number or model of nodes, customer count, billed hours, revenue loss, refunds, service credits, SLA payments or cash impact. Recovery proceeded in batches and no further alarms were reported. No independent corroborating source establishes magnitude; the full tier is not supported.",
+    "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+    "observable_outcome": {
+      "kind": "PAID_CAPACITY_INTERRUPTION",
+      "scope": "Liquid-cooled CoreWeave GPU nodes in one data hall at US-EAST-15A.",
+      "observed_change": "Affected GPU nodes were unavailable after a cooling disruption from 26-Nov 13:29 UTC until GPU services were reported operational on 27-Nov 04:11 UTC, approximately 14h42m; the operator later confirmed all affected customer capacity restored.",
+      "comparison_basis": "The operator's unavailable-node state and staged recovery updates for the same data hall versus its operational GPU-service state and final all-customer-capacity-restored confirmation; CoreWeave's official hourly GPU pricing establishes commercial service.",
+      "independent_effect_reason": "Distinct physical site, cooling causal root, GPU-node customer-capacity effect and time interval from the CoreWeave Forge Serverless Inference model-endpoint incident, Core Scientific billed MW and other registered R6/R7 events. Scored once under R6 only.",
+      "uncertainties": "The number and type of nodes, affected customers, billed hours, revenue loss, refunds, service credits, SLA payments and cash impact are not disclosed. The scope was one data hall and recovery was staged; no independent source corroborates magnitude.",
+      "impact_basis": "SINGLE_VERIFIED_CHANGE",
+      "direction": "DETERIORATION"
+    }
+  }
+}

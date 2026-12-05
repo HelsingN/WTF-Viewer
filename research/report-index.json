@@ -572,6 +572,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261130-7B40EC63A941_20261205T071300Z_c82709b4.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — CoreWeave US-EAST-15A paid GPU capacity interruption",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_113400Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_113400Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T11:34:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 DETERIORATION +2 tier, approximately +1.80 after EVENT freshness decay; aggregate R6 clipped at +4.00; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [53.86,61.14]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261126-EF104D36D601_20261205T113400Z_029e0300.json"
+      ]
     }
   ],
   "archive_notes": [
