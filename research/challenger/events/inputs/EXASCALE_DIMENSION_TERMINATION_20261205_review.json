@@ -1,0 +1,53 @@
+{
+  "id": "EVT-20261130-7B40EC63A941",
+  "decision": "QUALIFIED",
+  "factor": "R5",
+  "reason": "BACKFILL: Exascale's SEC filing confirms that its signed $71.43m, three-year Dimension AI agreement for 3,931 PFLOPS terminated automatically on 30-Nov-2026. No capacity was accepted, service commenced, fee became payable or termination penalty arose. This is an actual counterparty contract cancellation, not backlog or negotiation. SINGLE_VERIFIED_CHANGE +0.5 of R5 cap 3 = +1.5 points.",
+  "reviewer": "event-monitor / bounded primary-source review",
+  "reviewed_at": "2026-12-05T07:13:00Z",
+  "public_by_verified_at": "2026-11-16T17:00:09-05:00",
+  "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+  "counterevidence": "The cancelled capacity had never been accepted or placed in service and the filing says the agreement did not constitute an actual accounting commitment; therefore there is no realized payment loss, paid-service interruption or booked revenue reversal. Exascale separately ordered 16 GPU servers, signed a smaller Sunon agreement for 96 B300 GPUs with fees up to about $11.5m, and signed a $13m customer agreement with Fluxion, partially offsetting the capacity withdrawal. The cancellation does not prove broader AI demand collapse or Dimension AI project impairment.",
+  "evidence_refs": [
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/exascalelabs_424b3.htm",
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-1.htm",
+    "https://dimension-ai.co/news/exascale-labs-dimension-ai-compute-services-agreement"
+  ],
+  "reopen_only_on": [
+    "New primary disclosure reinstating or replacing the terminated Dimension AI capacity on comparable terms",
+    "Primary correction to the termination, capacity, fee, chronology or payment status",
+    "Primary evidence of a realized termination payment, penalty, refund or Dimension AI project consequence",
+    "Verified duplicate, source/PIT or scope error"
+  ],
+  "scored_event": {
+    "id": "EVT-20261130-7B40EC63A941",
+    "factor": "R5",
+    "kind": "STATE",
+    "known_public_by_at": "2026-11-16T17:00:09-05:00",
+    "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+    "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_10q.htm",
+    "source_class": "PRIMARY_FACT",
+    "confidence": "MEDIUM",
+    "impact": 0.5,
+    "review_by": "2027-01-31T23:59:59Z",
+    "causal_root_id": "EXASCALE_DIMENSION_AI_COMPUTE_PROCUREMENT_2026",
+    "effect_id": "DIMENSION_AI_3931_PFLOPS_71430K_CONTRACT_TERMINATED",
+    "independent_of_core": true,
+    "rationale": "Exascale's SEC filing documents the effective automatic termination of a signed three-year GPU compute agreement covering 3,931 PFLOPS and $71.43m. The cancellation is economically distinct from all registered hyperscaler core observations and other customer/project events and is scored once under R5 only.",
+    "counterevidence": "The cancelled capacity had never been accepted or placed in service and the filing says the agreement did not constitute an actual accounting commitment; therefore there is no realized payment loss, paid-service interruption or booked revenue reversal. Exascale separately ordered 16 GPU servers, signed a smaller Sunon agreement for 96 B300 GPUs with fees up to about $11.5m, and signed a $13m customer agreement with Fluxion, partially offsetting the capacity withdrawal. The cancellation does not prove broader AI demand collapse or Dimension AI project impairment.",
+    "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+    "observable_outcome": {
+      "kind": "ENFORCED_CONTRACT_CANCELLATION",
+      "scope": "One Exascale Labs customer procurement agreement with Dimension AI for 3,931 PFLOPS of B200-class-or-higher GPU compute over three years.",
+      "observed_change": "The signed $71.43m agreement automatically terminated on 30-Nov-2026; no capacity was accepted, service commenced, payment became payable or termination penalty arose.",
+      "comparison_basis": "Dimension AI's dated 16-Jul-2026 announcement and the signed 15-Jul agreement versus Exascale's SEC-filed 13-Nov termination confirmation and 30-Nov contractual effective date.",
+      "independent_effect_reason": "Distinct companies, customer procurement contract, capacity and payment effect from all registered CoreWeave, Nscale, Cerebras, AWS and Datasection events. The same cancellation is not also scored under R6 because service never commenced, nor under R7 because no funded project consequence is established.",
+      "uncertainties": "The capacity never entered service; no payment, penalty, refund or booked revenue reversal occurred. Exascale replaced part of its compute plan through smaller GPU purchases and a Sunon capacity agreement. Supplier-side project economics, alternative placement of the GPUs and broader demand effects are unknown.",
+      "impact_basis": "SINGLE_VERIFIED_CHANGE",
+      "direction": "DETERIORATION"
+    }
+  }
+}

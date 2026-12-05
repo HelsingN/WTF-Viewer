@@ -1,0 +1,30 @@
+{
+  "event_key": "EXASCALE-DIMENSION-AI-3931-PFLOPS-COMPUTE-AGREEMENT-TERMINATION-20261130",
+  "event_date": "2026-11-30",
+  "event_date_basis": "Exascale's SEC filing states that the signed July 15 compute service agreement terminated automatically on November 30, 2026 after no capacity was accepted or service commenced.",
+  "event_date_precision": "CONTRACT_EFFECTIVE_DATE_TO_DAY",
+  "priority": "HIGH",
+  "entity": "Exascale Labs / Dimension AI",
+  "title": "BACKFILL: $71.43m, 3,931-PFLOPS GPU compute agreement terminated without service or payment",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/exascalelabs_424b3.htm",
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-1.htm",
+    "https://dimension-ai.co/news/exascale-labs-dimension-ai-compute-services-agreement"
+  ],
+  "known_public_by_at": "2026-11-16T17:00:09-05:00",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+  "registered_at": "2026-12-05T07:10:47Z",
+  "detected_at": "2026-12-05T07:10:47Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First identified after the monitoring connection threshold. No Exascale/Dimension AI termination key, source URL, causal root or effect was present in the current 56-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-05T05:32:00Z",
+    "monitoring_overlap_start": "2026-12-05T05:02:00Z"
+  }
+}
