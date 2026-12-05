@@ -604,6 +604,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261127-ABD0C77AF22F_20261205T131800Z_a14e322f.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — Axe Compute Georgia B300 cluster enters revenue service",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_185058Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_185058Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T18:50:58Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT -2.0 persistent STATE; aggregate R6 remains clipped at +4.0; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [55.36,62.64]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261202-AAF1BD9F8D70_20261205T185058Z_96ed38bb.json"
+      ]
     }
   ],
   "archive_notes": [

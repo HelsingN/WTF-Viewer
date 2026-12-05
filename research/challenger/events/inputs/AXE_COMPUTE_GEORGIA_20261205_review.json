@@ -1,0 +1,53 @@
+{
+  "id": "EVT-20261202-AAF1BD9F8D70",
+  "decision": "QUALIFIED",
+  "factor": "R6",
+  "reason": "BACKFILL: Axe Compute's dated investor release states that all 288 nodes of its wholly owned Georgia AI Cluster, containing 2,304 NVIDIA B300 GPUs, completed customer acceptance on production workloads, entered service and began generating revenue under a five-year contract. The November 17 predecessor stated that the same cluster was energized and provisioned but remained in acceptance and had not been placed in service. This is verified revenue-producing delivered capacity, not proposed MW or backlog. SINGLE_VERIFIED_CHANGE -0.5 of R6 cap 4 = -2 points; the smaller tier reflects the undisclosed customer, lack of a reported recognized-revenue amount and reliance on Axe's own acceptance disclosure.",
+  "reviewer": "event-monitor / bounded primary-source review",
+  "reviewed_at": "2026-12-05T18:50:58Z",
+  "public_by_verified_at": "2026-12-02T08:30:00-05:00",
+  "publication_proof_url": "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+  "counterevidence": "The ultimate enterprise customer is not identified and Axe sells through Duos, which also owns and operates the facility, bears colocation and power costs, resells the capacity and is Axe's secured creditor for the cluster. Axe reports that revenue generation and revenue recognition commenced, but does not quantify cash collected or GAAP revenue recognized from this cluster. The $352.6m figure is five-year contract value, not realized revenue. Duos separately said 5 MW of hosting capacity at Columbus came online at the beginning of Q4 and expected more than $6.5m per month, which supports live commercial operation but leaves the exact end-customer acceptance date and the boundary between Duos hosting revenue and Axe compute revenue imprecise. Customer concentration, counterparty performance, refinancing and technology-obsolescence risks remain material.",
+  "evidence_refs": [
+    "https://investors.axecompute.com/news-releases/news-release-details/axe-computes-2304-gpu-nvidia-b300-ai-factory-georgia-live-and",
+    "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+    "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+    "https://ir.duostechnologies.com/news-events/press-releases/detail/863/duos-technologies-group-to-ring-the-nasdaq-stock-market"
+  ],
+  "reopen_only_on": [
+    "Filed financial statements quantify recognized revenue, collections, margin or cash flow from the Georgia cluster",
+    "Primary disclosure of customer default, service interruption, contract amendment, capacity expansion or termination",
+    "Primary correction to the 2,304-GPU scope, acceptance status, in-service date or revenue commencement",
+    "Verified duplicate, source/PIT or scope error"
+  ],
+  "scored_event": {
+    "id": "EVT-20261202-AAF1BD9F8D70",
+    "factor": "R6",
+    "kind": "STATE",
+    "known_public_by_at": "2026-12-02T08:30:00-05:00",
+    "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+    "publication_proof_url": "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+    "source_url": "https://investors.axecompute.com/news-releases/news-release-details/axe-computes-2304-gpu-nvidia-b300-ai-factory-georgia-live-and",
+    "source_class": "PRIMARY_FACT",
+    "confidence": "MEDIUM",
+    "impact": -0.5,
+    "review_by": "2027-03-31T23:59:59Z",
+    "causal_root_id": "AXE_DUOS_GEORGIA_2304_B300_DEPLOYMENT_2026",
+    "effect_id": "CUSTOMER_ACCEPTED_2304_B300_GPUS_IN_REVENUE_SERVICE",
+    "independent_of_core": true,
+    "rationale": "Axe's official dated release documents completed production-workload acceptance, all 288 nodes in service and revenue commencement for the same cluster that the November 17 primary predecessor still described as acceptance-stage and not placed in service. This realized capacity-conversion outcome is economically distinct from registered outages, contract cancellations and other issuers' capacity events, and is scored once under R6 only.",
+    "counterevidence": "The ultimate enterprise customer is not identified and Axe sells through Duos, which also owns and operates the facility, bears colocation and power costs, resells the capacity and is Axe's secured creditor for the cluster. Axe reports that revenue generation and revenue recognition commenced, but does not quantify cash collected or GAAP revenue recognized from this cluster. The $352.6m figure is five-year contract value, not realized revenue. Duos separately said 5 MW of hosting capacity at Columbus came online at the beginning of Q4 and expected more than $6.5m per month, which supports live commercial operation but leaves the exact end-customer acceptance date and the boundary between Duos hosting revenue and Axe compute revenue imprecise. Customer concentration, counterparty performance, refinancing and technology-obsolescence risks remain material.",
+    "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+    "observable_outcome": {
+      "kind": "REVENUE_GENERATING_CAPACITY",
+      "scope": "Axe Compute's wholly owned Columbus, Georgia AI Cluster: 288 production nodes with 2,304 NVIDIA B300 GPUs, approximately 5 MW committed power, serving one enterprise customer through Duos.",
+      "observed_change": "The cluster moved from energized/provisioned but still in customer acceptance and not placed in service on November 17 to completed acceptance on the customer's production workloads, all 288 nodes live in production, entered service and begun generating revenue by December 2.",
+      "comparison_basis": "Axe's November 17 official earnings release and SEC-filed Q3 report for the same Georgia cluster versus its December 2 dated investor release; Duos' November 27 official statement provides a targeted cross-check that the same 5 MW Columbus hosting capacity was commercially online in Q4.",
+      "independent_effect_reason": "Distinct issuer, facility, GPU cluster, enterprise-service acceptance and revenue-start effect from Core Scientific/CoreWeave billed MW, CoreWeave Forge and US-EAST-15A outages, AWS Middle East capacity loss, Cerebras/OpenAI credits, Exascale cancellation, Hut 8/ABTC buyout and Datasection cancellation. The same Georgia transition is counted once under R6, not again as R3, R5 or R7.",
+      "uncertainties": "Exact acceptance date within the period is not disclosed. The end customer is unnamed; service is intermediated through Duos. Axe does not report recognized dollar revenue, cash collection, utilization, margin or project return for the cluster. Contract value and expected positive cash-flow contribution are forward-looking and are not treated as realized outcomes.",
+      "impact_basis": "SINGLE_VERIFIED_CHANGE",
+      "direction": "IMPROVEMENT"
+    }
+  }
+}
