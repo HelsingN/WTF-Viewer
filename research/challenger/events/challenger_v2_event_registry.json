@@ -1,6 +1,95 @@
 {
   "events": [
     {
+      "availability_basis": "FIRST_PUBLIC_VERIFIED",
+      "backfill": true,
+      "detected_at": "2026-12-05T05:28:11Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Amazon Web Services / Middle East (Bahrain and UAE)",
+      "event_date": "2026-09-15",
+      "event_date_basis": "AWS Health Dashboard terminal update states that access cannot be restored to resources and data hosted exclusively in the Bahrain Region and UAE mec1-az2 after war damage; the Bahrain interruption began in March and the region became unavailable after a second availability-zone disruption in April.",
+      "event_date_precision": "TERMINAL_OPERATOR_DETERMINATION_TO_MINUTE",
+      "event_key": "AWS-MIDDLE-EAST-BAHRAIN-REGION-UAE-AZ-PAID-CAPACITY-TERMINAL-LOSS-20260915",
+      "first_public_at": "2026-09-15T03:22:00-07:00",
+      "id": "EVT-20260915-77F2AF287A3B",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-04T20:58:00Z",
+        "note": "First identified after the monitoring connection threshold. No AWS Bahrain/UAE terminal regional capacity-loss key, official status URL, causal root or effect was present in the current 55-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+        "previous_completed_cutoff": "2026-12-04T21:28:00Z"
+      },
+      "priority": "CRITICAL",
+      "publication_proof_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+      "registered_at": "2026-12-05T05:28:11Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-05T05:28:11Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The effect is geographically limited: most customers migrated to alternate AWS Regions, some UAE workloads continued normally, and AWS did not disclose affected AI workload share, customer count, lost revenue, service credits or a segment-level cash impact. The cause is war damage rather than endogenous AI-project economics. The event therefore supports only the directly observed R6 service-capacity loss, not a separate R3, R5 or R7 adjustment and not a claim about AWS-wide AI ROI.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+            "https://www.aboutamazon.com/news/aws-bahrain-region-middle-east-conflict",
+            "https://wsau.com/2026/09/15/amazons-aws-is-unable-to-restore-access-to-bahrain-one-uae-cloud-data-zone-after-war-damage/"
+          ],
+          "factor": "R6",
+          "first_public_at_verified": "2026-09-15T03:22:00-07:00",
+          "publication_proof_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+          "reason": "BACKFILL: AWS states that war damage made the paid Bahrain Region unavailable, suspended relevant billing, and ultimately left the entire region plus UAE mec1-az2 resources and data inaccessible despite recovery efforts. The September terminal determination follows repeated March/April regional disruptions and is independently corroborated by Reuters. This is a persistent documented paid-capacity interruption. REPEATED_OR_TERMINAL_CONFIRMED +1 of R6 cap 4 = +4 points while the STATE remains current.",
+          "reopen_only_on": [
+            "Primary AWS update restoring, replacing or permanently retiring the affected Bahrain/UAE capacity",
+            "Primary disclosure quantifying billing restoration, refunds, service credits, customer loss or revenue impact for this incident",
+            "Primary correction to the affected regional scope, terminal-access determination or chronology",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-05T05:32:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "FIRST_PUBLIC_VERIFIED",
+            "causal_root_id": "AWS_MIDDLE_EAST_WAR_DAMAGE_2026",
+            "confidence": "HIGH",
+            "counterevidence": "The effect is geographically limited: most customers migrated to alternate AWS Regions, some UAE workloads continued normally, and AWS did not disclose affected AI workload share, customer count, lost revenue, service credits or a segment-level cash impact. The cause is war damage rather than endogenous AI-project economics. The event therefore supports only the directly observed R6 service-capacity loss, not a separate R3, R5 or R7 adjustment and not a claim about AWS-wide AI ROI.",
+            "effect_id": "BAHRAIN_REGION_AND_UAE_MEC1_AZ2_PAID_CAPACITY_INACCESSIBLE_BILLING_SUSPENDED",
+            "factor": "R6",
+            "first_public_at": "2026-09-15T03:22:00-07:00",
+            "id": "EVT-20260915-77F2AF287A3B",
+            "impact": 1,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "observable_outcome": {
+              "comparison_basis": "AWS's March operational disruption and migration notice, April unavailable-region and billing-suspension updates, and September terminal recovery determination versus the prior operating regional paid service, corroborated by Reuters' dated September report.",
+              "corroboration_url": "https://wsau.com/2026/09/15/amazons-aws-is-unable-to-restore-access-to-bahrain-one-uae-cloud-data-zone-after-war-damage/",
+              "direction": "DETERIORATION",
+              "impact_basis": "REPEATED_OR_TERMINAL_CONFIRMED",
+              "independent_effect_reason": "Distinct operator, geography, physical causal root, service-capacity loss and customer-migration effect from all registered CoreWeave, Core Scientific, WhiteFiber, Nscale, Cerebras and Datasection events. Amazon's frozen-core R1 observation measures enterprise capex/revenue intensity, not this paid regional service interruption. The same war-damage outcome is scored once under R6 only; billing suspension is evidence of commercial interruption, not a second R5 event, and facility damage is not added again under R7.",
+              "kind": "PAID_CAPACITY_INTERRUPTION",
+              "observed_change": "Previously operating paid regional cloud capacity became unavailable; relevant regional billing was suspended, AWS ultimately determined that access to Bahrain-only and UAE mec1-az2-only resources and data could not be restored, and customers were moved to alternate regions where possible.",
+              "scope": "AWS Middle East Bahrain Region and UAE availability zone mec1-az2 affected by the same 2026 conflict-related infrastructure damage; no AWS-wide or separate project-cancellation claim.",
+              "uncertainties": "The effect is geographically limited; most customers migrated to alternate AWS Regions, some UAE workloads continued normally, and AWS did not disclose affected AI workload share, customer count, lost revenue, service credits or segment-level cash impact. The cause is exogenous war damage and does not establish AWS-wide AI-project ROI impairment."
+            },
+            "publication_proof_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "AWS documents a prolonged paid regional service interruption, suspended billing, terminal inability to restore the Bahrain Region and one UAE availability zone, and customer migration to alternate regions. Reuters independently corroborates the terminal loss. The operational capacity effect is distinct from Amazon's expired Q3 R1 enterprise capex/revenue observation and is scored once under R6 only.",
+            "review_by": "2027-01-31T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE"
+          }
+        }
+      ],
+      "source_precision": "FIRST_PUBLIC_VERIFIED",
+      "source_refs": [
+        "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+        "https://www.aboutamazon.com/news/aws-bahrain-region-middle-east-conflict",
+        "https://wsau.com/2026/09/15/amazons-aws-is-unable-to-restore-access-to-bahrain-one-uae-cloud-data-zone-after-war-damage/"
+      ],
+      "title": "BACKFILL: AWS cannot restore Bahrain Region and one UAE availability zone after prolonged paid-capacity interruption"
+    },
+    {
       "backfill": true,
       "detected_on": "2026-11-28",
       "entity": "Core Scientific / CoreWeave HDC portfolio",

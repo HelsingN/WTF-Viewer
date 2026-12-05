@@ -1,0 +1,28 @@
+{
+  "event_key": "AWS-MIDDLE-EAST-BAHRAIN-REGION-UAE-AZ-PAID-CAPACITY-TERMINAL-LOSS-20260915",
+  "event_date": "2026-09-15",
+  "event_date_basis": "AWS Health Dashboard terminal update states that access cannot be restored to resources and data hosted exclusively in the Bahrain Region and UAE mec1-az2 after war damage; the Bahrain interruption began in March and the region became unavailable after a second availability-zone disruption in April.",
+  "event_date_precision": "TERMINAL_OPERATOR_DETERMINATION_TO_MINUTE",
+  "priority": "CRITICAL",
+  "entity": "Amazon Web Services / Middle East (Bahrain and UAE)",
+  "title": "BACKFILL: AWS cannot restore Bahrain Region and one UAE availability zone after prolonged paid-capacity interruption",
+  "source_refs": [
+    "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+    "https://www.aboutamazon.com/news/aws-bahrain-region-middle-east-conflict",
+    "https://wsau.com/2026/09/15/amazons-aws-is-unable-to-restore-access-to-bahrain-one-uae-cloud-data-zone-after-war-damage/"
+  ],
+  "first_public_at": "2026-09-15T03:22:00-07:00",
+  "availability_basis": "FIRST_PUBLIC_VERIFIED",
+  "source_precision": "FIRST_PUBLIC_VERIFIED",
+  "publication_proof_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+  "registered_at": "2026-12-05T05:28:11Z",
+  "detected_at": "2026-12-05T05:28:11Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First identified after the monitoring connection threshold. No AWS Bahrain/UAE terminal regional capacity-loss key, official status URL, causal root or effect was present in the current 55-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-04T21:28:00Z",
+    "monitoring_overlap_start": "2026-12-04T20:58:00Z"
+  }
+}

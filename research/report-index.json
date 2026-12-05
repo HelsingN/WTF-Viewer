@@ -540,6 +540,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261201-CDA67D2F383B_20261204T212800Z_fd1903cf.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — AWS Middle East terminal paid regional capacity loss",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_053200Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_053200Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T05:32:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 DETERIORATION +4 persistent STATE; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [52.28,59.55]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20260915-77F2AF287A3B_20261205T053200Z_049c26a2.json"
+      ]
     }
   ],
   "archive_notes": [
