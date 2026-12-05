@@ -298,6 +298,17 @@
       "source_report_status": "PENDING_DAILY_REPORT"
     },
     {
+      "date": "2026-11-27",
+      "event_ids": [
+        "EVT-20261127-ABD0C77AF22F"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-27.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
       "date": "2026-11-30",
       "event_ids": [
         "EVT-20261130-7B40EC63A941"

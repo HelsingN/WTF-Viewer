@@ -2079,6 +2079,102 @@
     {
       "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
       "backfill": true,
+      "detected_at": "2026-12-05T13:12:51Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Hut 8 / American Bitcoin",
+      "event_date": "2026-11-27",
+      "event_date_basis": "The signed Master Buyout Agreement and both counterparties' SEC filings state an effective date of November 27, 2026; Hut 8 service providers also delivered a removal notice covering approximately 200 MW on that date.",
+      "event_date_precision": "CONTRACT_EFFECTIVE_DATE_TO_DAY",
+      "event_key": "HUT8-AMERICAN-BITCOIN-200MW-COLOCATION-BUYOUT-20261127",
+      "id": "EVT-20261127-ABD0C77AF22F",
+      "known_public_by_at": "2026-12-01T06:30:16-05:00",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-05T11:04:00Z",
+        "note": "First identified after the monitoring connection threshold. The prior cutoff noted Hut 8's future AI lease but did not register the separate executed ABTC buyout, removal notice, unconditional payment obligation or contract-termination effect. No matching key, URLs, causal root or effect was present in the current registry, open PRs or active page at verification.",
+        "previous_completed_cutoff": "2026-12-05T11:34:00Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+      "registered_at": "2026-12-05T13:12:51Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-05T13:12:51Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The parties are related: Hut 8 controls American Bitcoin, although independent special committees approved the transaction. Only $25m is unconditional; the approximately $243.4m tied to the issued 200 MW notice depends on ABTC completing removal, and remaining sites need not transition. Hut 8 simultaneously signed an 18-year $7.2bn AI lease using approximately 200 MW of existing capacity, so the buyout is a strategic conversion cost rather than evidence of failed AI demand. The AI build-out, lease commencement, expected $400m annual NOI and most transition payments remain future or conditional, and no AI service has begun.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm",
+            "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex10_1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+            "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
+            "https://abtc.com/news-and-insights/460-million-transaction-announcement"
+          ],
+          "factor": "R5",
+          "public_by_verified_at": "2026-12-01T06:30:16-05:00",
+          "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+          "reason": "BACKFILL: the signed Hut 8 / American Bitcoin Master Buyout Agreement created a $25m unconditional payment obligation and a removal notice covering approximately 200 MW. Completion of the noticed transition would terminate the related colocation and management service orders and produce approximately $243.4m of consideration. This is an implemented, enforceable contract restructuring and actual counterparty removal notice, not a proposal or backlog. SINGLE_VERIFIED_CHANGE +0.5 of R5 cap 3 = +1.5 points; the smaller tier reflects that miner removal and most consideration remain conditional.",
+          "reopen_only_on": [
+            "Primary confirmation that ABTC completed removal from the noticed approximately 200 MW and the related transition consideration became payable or was paid",
+            "Primary disclosure of cancellation, amendment or commencement of the replacement AI lease",
+            "Primary correction to the unconditional payment, noticed capacity, transition consideration, chronology or contract status",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-05T13:18:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "HUT8_ABTC_200MW_CAPACITY_CONVERSION_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "The parties are related: Hut 8 controls American Bitcoin, although independent special committees approved the transaction. Only $25m is unconditional; the approximately $243.4m tied to the issued 200 MW notice depends on ABTC completing removal, and remaining sites need not transition. Hut 8 simultaneously signed an 18-year $7.2bn AI lease using approximately 200 MW of existing capacity, so the buyout is a strategic conversion cost rather than evidence of failed AI demand. The AI build-out, lease commencement, expected $400m annual NOI and most transition payments remain future or conditional, and no AI service has begun.",
+            "effect_id": "ABTC_COLOCATION_BUYOUT_REMOVAL_NOTICE_AND_PAYMENT_OBLIGATION",
+            "factor": "R5",
+            "id": "EVT-20261127-ABD0C77AF22F",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-12-01T06:30:16-05:00",
+            "observable_outcome": {
+              "comparison_basis": "The March 2025 exclusive colocation and management arrangements versus the signed 27-Nov-2026 buyout, immediate exclusivity termination, delivered 200 MW removal notice and newly enforceable payment schedule.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct Hut 8/ABTC contract, sites, payment obligation and removal effect from Exascale/Dimension AI, CoreWeave, AWS, Nscale and Datasection. The replacement AI lease and future build-out are not separately scored under R6 or R7 because billable capacity, project completion and lease commencement have not occurred.",
+              "kind": "EXECUTED_CONTRACT_AMENDMENT",
+              "observed_change": "The parties executed a buyout on 27-Nov-2026; Hut 8 service providers owe $25m unconditionally and issued a removal notice for approximately 200 MW. If ABTC completes the noticed removal, the affected service orders terminate and approximately $243.4m of transition consideration becomes payable over the specified schedule.",
+              "scope": "Hut 8 subsidiaries' colocation and management arrangements with American Bitcoin at four scheduled sites, with a delivered removal notice covering approximately 200 MW.",
+              "uncertainties": "Related-party transaction; only $25m is unconditional. Miner removal, approximately $243.4m of noticed-site consideration, the replacement AI build-out and lease commencement remain conditional or future. The precise site mapping between the noticed capacity and the AI lease is not disclosed in the filings, and no realized AI revenue or project return is reported."
+            },
+            "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "Counterparty SEC filings and the signed agreement establish an enforceable buyout, unconditional payment and removal notice for approximately 200 MW. The narrow contract restructuring is economically distinct from the uncommenced replacement AI build-out and from all registered R5/R6/R7 events, and is scored once under R5 only.",
+            "review_by": "2027-02-15T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm",
+        "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex10_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
+        "https://abtc.com/news-and-insights/460-million-transaction-announcement"
+      ],
+      "title": "BACKFILL: 200 MW colocation buyout creates $25m unconditional and $243.4m transition consideration"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
       "detected_at": "2026-12-05T07:10:47Z",
       "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
       "entity": "Exascale Labs / Dimension AI",

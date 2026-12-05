@@ -588,6 +588,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261126-EF104D36D601_20261205T113400Z_029e0300.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — Hut 8 / American Bitcoin 200 MW colocation buyout",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_131800Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_131800Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T13:18:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R5 DETERIORATION +1.5 persistent STATE; aggregate R5 clipped at +3.0; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [55.36,62.64]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261127-ABD0C77AF22F_20261205T131800Z_a14e322f.json"
+      ]
     }
   ],
   "archive_notes": [
