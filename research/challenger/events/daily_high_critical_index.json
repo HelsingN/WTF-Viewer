@@ -1,6 +1,17 @@
 {
   "records": [
     {
+      "date": "2026-09-15",
+      "event_ids": [
+        "EVT-20260915-77F2AF287A3B"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-09-15.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
       "date": "2026-09-30",
       "event_ids": [
         "EVT-20260930-BEBDA0A0773C",
@@ -265,14 +276,70 @@
       "source_report_status": "RECONCILED_TO_DAILY_LEDGER"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-16",
       "event_ids": [
-        "EVT-20261201-9952CF654DC2"
+        "EVT-20261116-59F7E9A2268D"
       ],
       "high_critical_count": 1,
       "reported_priority_rows": [],
       "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-16.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
+      "date": "2026-11-26",
+      "event_ids": [
+        "EVT-20261126-EF104D36D601"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-26.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
+      "date": "2026-11-27",
+      "event_ids": [
+        "EVT-20261127-ABD0C77AF22F"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-27.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
+      "date": "2026-11-30",
+      "event_ids": [
+        "EVT-20261130-7B40EC63A941"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-11-30.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
+      "date": "2026-12-01",
+      "event_ids": [
+        "EVT-20261201-9952CF654DC2",
+        "EVT-20261201-CDA67D2F383B"
+      ],
+      "high_critical_count": 2,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
       "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-12-01.md",
+      "source_report_status": "PENDING_DAILY_REPORT"
+    },
+    {
+      "date": "2026-12-02",
+      "event_ids": [
+        "EVT-20261202-AAF1BD9F8D70"
+      ],
+      "high_critical_count": 1,
+      "reported_priority_rows": [],
+      "review_state": "ROUTED_FOR_MODEL_REVIEW",
+      "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-12-02.md",
       "source_report_status": "PENDING_DAILY_REPORT"
     }
   ],

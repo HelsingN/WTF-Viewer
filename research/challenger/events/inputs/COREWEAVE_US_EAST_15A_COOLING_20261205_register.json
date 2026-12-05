@@ -1,0 +1,27 @@
+{
+  "event_key": "COREWEAVE-US-EAST-15A-GPU-COOLING-CAPACITY-INTERRUPTION-20261126",
+  "event_date": "2026-11-26",
+  "event_date_basis": "CoreWeave's operator status records the interruption beginning at 13:29 UTC on 2026-11-26, GPU service returning to operational status at 04:11 UTC on 2026-11-27, and final confirmation on 2026-12-03 that all affected customer capacity had been restored.",
+  "event_date_precision": "OPERATOR_REPORTED_INTERVAL_TO_MINUTE",
+  "priority": "HIGH",
+  "entity": "CoreWeave Cloud / US-EAST-15A",
+  "title": "BACKFILL: cooling disruption made liquid-cooled GPU nodes unavailable for approximately 14h42m",
+  "source_refs": [
+    "https://status.coreweave.com/",
+    "https://coreweave.com/pricing"
+  ],
+  "known_public_by_at": "2026-11-26T13:29:00Z",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://status.coreweave.com/",
+  "registered_at": "2026-12-05T11:33:16Z",
+  "detected_at": "2026-12-05T11:33:16Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First qualified and registered after the monitoring connection threshold. The incident was referenced only as a distinct unscored hardware incident in a prior Forge review; no US-EAST-15A cooling event key, status-source event or scored effect existed in the current 57-event registry, open PRs or active Page at this checkpoint.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-05T07:13:00Z",
+    "monitoring_overlap_start": "2026-12-05T06:43:00Z"
+  }
+}

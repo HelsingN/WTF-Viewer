@@ -1,6 +1,95 @@
 {
   "events": [
     {
+      "availability_basis": "FIRST_PUBLIC_VERIFIED",
+      "backfill": true,
+      "detected_at": "2026-12-05T05:28:11Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Amazon Web Services / Middle East (Bahrain and UAE)",
+      "event_date": "2026-09-15",
+      "event_date_basis": "AWS Health Dashboard terminal update states that access cannot be restored to resources and data hosted exclusively in the Bahrain Region and UAE mec1-az2 after war damage; the Bahrain interruption began in March and the region became unavailable after a second availability-zone disruption in April.",
+      "event_date_precision": "TERMINAL_OPERATOR_DETERMINATION_TO_MINUTE",
+      "event_key": "AWS-MIDDLE-EAST-BAHRAIN-REGION-UAE-AZ-PAID-CAPACITY-TERMINAL-LOSS-20260915",
+      "first_public_at": "2026-09-15T03:22:00-07:00",
+      "id": "EVT-20260915-77F2AF287A3B",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-04T20:58:00Z",
+        "note": "First identified after the monitoring connection threshold. No AWS Bahrain/UAE terminal regional capacity-loss key, official status URL, causal root or effect was present in the current 55-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+        "previous_completed_cutoff": "2026-12-04T21:28:00Z"
+      },
+      "priority": "CRITICAL",
+      "publication_proof_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+      "registered_at": "2026-12-05T05:28:11Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-05T05:28:11Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The effect is geographically limited: most customers migrated to alternate AWS Regions, some UAE workloads continued normally, and AWS did not disclose affected AI workload share, customer count, lost revenue, service credits or a segment-level cash impact. The cause is war damage rather than endogenous AI-project economics. The event therefore supports only the directly observed R6 service-capacity loss, not a separate R3, R5 or R7 adjustment and not a claim about AWS-wide AI ROI.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+            "https://www.aboutamazon.com/news/aws-bahrain-region-middle-east-conflict",
+            "https://wsau.com/2026/09/15/amazons-aws-is-unable-to-restore-access-to-bahrain-one-uae-cloud-data-zone-after-war-damage/"
+          ],
+          "factor": "R6",
+          "first_public_at_verified": "2026-09-15T03:22:00-07:00",
+          "publication_proof_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+          "reason": "BACKFILL: AWS states that war damage made the paid Bahrain Region unavailable, suspended relevant billing, and ultimately left the entire region plus UAE mec1-az2 resources and data inaccessible despite recovery efforts. The September terminal determination follows repeated March/April regional disruptions and is independently corroborated by Reuters. This is a persistent documented paid-capacity interruption. REPEATED_OR_TERMINAL_CONFIRMED +1 of R6 cap 4 = +4 points while the STATE remains current.",
+          "reopen_only_on": [
+            "Primary AWS update restoring, replacing or permanently retiring the affected Bahrain/UAE capacity",
+            "Primary disclosure quantifying billing restoration, refunds, service credits, customer loss or revenue impact for this incident",
+            "Primary correction to the affected regional scope, terminal-access determination or chronology",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-05T05:32:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "FIRST_PUBLIC_VERIFIED",
+            "causal_root_id": "AWS_MIDDLE_EAST_WAR_DAMAGE_2026",
+            "confidence": "HIGH",
+            "counterevidence": "The effect is geographically limited: most customers migrated to alternate AWS Regions, some UAE workloads continued normally, and AWS did not disclose affected AI workload share, customer count, lost revenue, service credits or a segment-level cash impact. The cause is war damage rather than endogenous AI-project economics. The event therefore supports only the directly observed R6 service-capacity loss, not a separate R3, R5 or R7 adjustment and not a claim about AWS-wide AI ROI.",
+            "effect_id": "BAHRAIN_REGION_AND_UAE_MEC1_AZ2_PAID_CAPACITY_INACCESSIBLE_BILLING_SUSPENDED",
+            "factor": "R6",
+            "first_public_at": "2026-09-15T03:22:00-07:00",
+            "id": "EVT-20260915-77F2AF287A3B",
+            "impact": 1,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "observable_outcome": {
+              "comparison_basis": "AWS's March operational disruption and migration notice, April unavailable-region and billing-suspension updates, and September terminal recovery determination versus the prior operating regional paid service, corroborated by Reuters' dated September report.",
+              "corroboration_url": "https://wsau.com/2026/09/15/amazons-aws-is-unable-to-restore-access-to-bahrain-one-uae-cloud-data-zone-after-war-damage/",
+              "direction": "DETERIORATION",
+              "impact_basis": "REPEATED_OR_TERMINAL_CONFIRMED",
+              "independent_effect_reason": "Distinct operator, geography, physical causal root, service-capacity loss and customer-migration effect from all registered CoreWeave, Core Scientific, WhiteFiber, Nscale, Cerebras and Datasection events. Amazon's frozen-core R1 observation measures enterprise capex/revenue intensity, not this paid regional service interruption. The same war-damage outcome is scored once under R6 only; billing suspension is evidence of commercial interruption, not a second R5 event, and facility damage is not added again under R7.",
+              "kind": "PAID_CAPACITY_INTERRUPTION",
+              "observed_change": "Previously operating paid regional cloud capacity became unavailable; relevant regional billing was suspended, AWS ultimately determined that access to Bahrain-only and UAE mec1-az2-only resources and data could not be restored, and customers were moved to alternate regions where possible.",
+              "scope": "AWS Middle East Bahrain Region and UAE availability zone mec1-az2 affected by the same 2026 conflict-related infrastructure damage; no AWS-wide or separate project-cancellation claim.",
+              "uncertainties": "The effect is geographically limited; most customers migrated to alternate AWS Regions, some UAE workloads continued normally, and AWS did not disclose affected AI workload share, customer count, lost revenue, service credits or segment-level cash impact. The cause is exogenous war damage and does not establish AWS-wide AI-project ROI impairment."
+            },
+            "publication_proof_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "AWS documents a prolonged paid regional service interruption, suspended billing, terminal inability to restore the Bahrain Region and one UAE availability zone, and customer migration to alternate regions. Reuters independently corroborates the terminal loss. The operational capacity effect is distinct from Amazon's expired Q3 R1 enterprise capex/revenue observation and is scored once under R6 only.",
+            "review_by": "2027-01-31T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE"
+          }
+        }
+      ],
+      "source_precision": "FIRST_PUBLIC_VERIFIED",
+      "source_refs": [
+        "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+        "https://www.aboutamazon.com/news/aws-bahrain-region-middle-east-conflict",
+        "https://wsau.com/2026/09/15/amazons-aws-is-unable-to-restore-access-to-bahrain-one-uae-cloud-data-zone-after-war-damage/"
+      ],
+      "title": "BACKFILL: AWS cannot restore Bahrain Region and one UAE availability zone after prolonged paid-capacity interruption"
+    },
+    {
       "backfill": true,
       "detected_on": "2026-11-28",
       "entity": "Core Scientific / CoreWeave HDC portfolio",
@@ -1813,6 +1902,370 @@
     },
     {
       "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-04T05:36:50Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Datasection Inc. / Datasection Australia Pty. Ltd. / overseas AI data centre",
+      "event_date": "2026-11-16",
+      "event_date_basis": "Datasection and Datasection Australia boards accepted the facility-use termination on 2026-11-16; the owner notice was received 2026-08-31. Exact board resolution time is not disclosed.",
+      "event_date_precision": "BOARD_RESOLUTION_DAY_NOT_EXACT_TIME",
+      "event_key": "DATASECTION-AUSTRALIA-AI-DATACENTRE-FACILITY-TERMINATION-20261116",
+      "id": "EVT-20261116-59F7E9A2268D",
+      "known_public_by_at": "2026-11-16T14:59:59Z",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-04T04:05:00Z",
+        "note": "First identified after the monitoring connection threshold. No Datasection key, source, entity, causal root or effect was present in the 53-event WTF-Viewer registry, archive registry, open PRs or active page at the verification checkpoint.",
+        "previous_completed_cutoff": "2026-12-04T04:35:28Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.datasection.co.jp/en/ir",
+      "registered_at": "2026-12-04T05:36:50Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-04T05:36:50Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The company is negotiating for an alternative property or monetary compensation, so the broader customer programme may be relocated rather than abandoned. Facility identity, customer identity, contracted MW, financing allocation and exact sunk construction spend are undisclosed. The recorded JPY 3.065bn excludes any later damages claim and does not establish customer demand destruction, private project IRR or a paid-service outage. The separately cancelled additional GPU-resource order and revenue-forecast revision are not scored again here.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.datasection.co.jp/en-financial-report/en-ir-20261116004.pdf",
+            "https://www.datasection.co.jp/en-financial-report/en-ir-20261116002.pdf",
+            "https://www.datasection.co.jp/en/ir",
+            "https://www.mingtiandi.com/real-estate/data-centres/japan-data-centre-operator-sinks-43-after-tencent-linked-contracts-fizzle/"
+          ],
+          "factor": "R7",
+          "public_by_verified_at": "2026-11-16T14:59:59Z",
+          "publication_proof_url": "https://www.datasection.co.jp/en/ir",
+          "reason": "BACKFILL: Datasection and its Australian subsidiary accepted termination of a facility-use agreement after customer B200-to-B300 specification negotiations materially delayed the contracted overseas AI data-centre launch. The company recorded JPY 2.751bn lease-cancellation loss plus JPY 314m provision for cancelling long-term communication-line contracts (JPY 3.065bn total). Existing leased-site and telecom commitments, accepted termination and booked losses establish a funded-project cancellation with realized economic consequence. SINGLE_VERIFIED_CHANGE +0.5 of R7 cap 4 = +2 points.",
+          "reopen_only_on": [
+            "Primary disclosure of replacement-site execution, compensation receipt or commercial restart for this specific facility programme",
+            "Primary correction to the termination, booked losses, chronology or causal description",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-04T05:37:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "DATASECTION_AUSTRALIA_CUSTOMER_SPEC_CHANGE_DELAY_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "The company is negotiating for an alternative property or monetary compensation, so the broader customer programme may be relocated rather than abandoned. Facility identity, customer identity, contracted MW, financing allocation and exact sunk construction spend are undisclosed. The recorded JPY 3.065bn excludes any later damages claim and does not establish customer demand destruction, private project IRR or a paid-service outage. The separately cancelled additional GPU-resource order and revenue-forecast revision are not scored again here.",
+            "effect_id": "OVERSEAS_AI_DC_FACILITY_TERMINATED_JPY3065M_LOSS",
+            "factor": "R7",
+            "id": "EVT-20261116-59F7E9A2268D",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-11-16T14:59:59Z",
+            "observable_outcome": {
+              "comparison_basis": "Datasection's official 2026-11-16 loss notice and interim securities report versus the prior active lease and long-term communication-line commitments for the same ordered AI data-centre project.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct issuer, subsidiary, site programme, customer order and booked loss from every existing R7/R5/R6 event. It is outside approved R1/R2/R4 core. The same termination is scored once under R7 only; no separate R5 contract-cancellation, R6 capacity or forecast-revenue adjustment is taken. The unrelated additional GPU-resource order cancellation remains outside this effect.",
+              "kind": "FUNDED_SITE_CANCELLATION",
+              "observed_change": "Facility-use agreement accepted as terminated; JPY 2.751bn lease-cancellation loss plus JPY 314m long-term telecom cancellation provision, JPY 3.065bn total realized/recognized consequence.",
+              "scope": "One overseas AI data-centre facility-use agreement advanced by Datasection Australia for an existing customer order; exact site and customer not officially named.",
+              "uncertainties": "The company is negotiating for an alternative property or monetary compensation, so the broader customer programme may be relocated rather than abandoned. Facility identity, customer identity, contracted MW, financing allocation and exact sunk construction spend are undisclosed. The recorded JPY 3.065bn excludes any later damages claim and does not establish customer demand destruction, private project IRR or a paid-service outage. The separately cancelled additional GPU-resource order and revenue-forecast revision are not scored again here."
+            },
+            "publication_proof_url": "https://www.datasection.co.jp/en/ir",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "BACKFILL: Datasection and its Australian subsidiary accepted termination of a facility-use agreement after customer B200-to-B300 specification negotiations materially delayed the contracted overseas AI data-centre launch. The company recorded JPY 2.751bn lease-cancellation loss plus JPY 314m provision for cancelling long-term communication-line contracts (JPY 3.065bn total). Existing leased-site and telecom commitments, accepted termination and booked losses establish a funded-project cancellation with realized economic consequence. SINGLE_VERIFIED_CHANGE +0.5 of R7 cap 4 = +2 points.",
+            "review_by": "2026-12-16T14:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.datasection.co.jp/en-financial-report/en-ir-20261116004.pdf"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://www.datasection.co.jp/en-financial-report/en-ir-20261116004.pdf",
+        "https://www.datasection.co.jp/en-financial-report/en-ir-20261116002.pdf",
+        "https://www.datasection.co.jp/en/ir",
+        "https://www.mingtiandi.com/real-estate/data-centres/japan-data-centre-operator-sinks-43-after-tencent-linked-contracts-fizzle/"
+      ],
+      "title": "BACKFILL: AI data-centre facility termination with JPY 3.065bn booked cancellation losses"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-05T11:33:16Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "CoreWeave Cloud / US-EAST-15A",
+      "event_date": "2026-11-26",
+      "event_date_basis": "CoreWeave's operator status records the interruption beginning at 13:29 UTC on 2026-11-26, GPU service returning to operational status at 04:11 UTC on 2026-11-27, and final confirmation on 2026-12-03 that all affected customer capacity had been restored.",
+      "event_date_precision": "OPERATOR_REPORTED_INTERVAL_TO_MINUTE",
+      "event_key": "COREWEAVE-US-EAST-15A-GPU-COOLING-CAPACITY-INTERRUPTION-20261126",
+      "id": "EVT-20261126-EF104D36D601",
+      "known_public_by_at": "2026-11-26T13:29:00Z",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-05T06:43:00Z",
+        "note": "First qualified and registered after the monitoring connection threshold. The incident was referenced only as a distinct unscored hardware incident in a prior Forge review; no US-EAST-15A cooling event key, status-source event or scored effect existed in the current 57-event registry, open PRs or active Page at this checkpoint.",
+        "previous_completed_cutoff": "2026-12-05T07:13:00Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://status.coreweave.com/",
+      "registered_at": "2026-12-05T11:33:16Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-05T11:33:16Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The interruption was limited to liquid-cooled GPU nodes in one data hall at US-EAST-15A; CoreWeave did not disclose the number or model of nodes, customer count, billed hours, revenue loss, refunds, service credits, SLA payments or cash impact. Recovery proceeded in batches, some nodes were back by 27-Nov 01:55 UTC, GPU services were operational at 04:11 UTC, and final monitoring found no further alarms. No separate independent source corroborates magnitude, so the full R6 tier is not supported. The event does not establish a region-wide CoreWeave outage, persistent capacity shortage, customer cancellation or project impairment.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://status.coreweave.com/",
+            "https://coreweave.com/pricing"
+          ],
+          "factor": "R6",
+          "public_by_verified_at": "2026-11-26T13:29:00Z",
+          "publication_proof_url": "https://status.coreweave.com/",
+          "reason": "BACKFILL: CoreWeave's operator status documents a cooling disruption in one US-EAST-15A data hall that made liquid-cooled GPU nodes unavailable from 26-Nov 13:29 UTC until GPU services were reported operational on 27-Nov 04:11 UTC, approximately 14h42m. A later operator update confirms all affected customer capacity restored. CoreWeave's pricing page establishes that its GPU instances are commercial hourly services. This is a narrow documented paid-capacity interruption. SINGLE_VERIFIED_CHANGE +0.5 of R6 cap 4 = +2 points before event freshness decay; no full tier without separate corroboration.",
+          "reopen_only_on": [
+            "Primary disclosure quantifying affected nodes, customers, billed hours, revenue, refunds, service credits or SLA payments for this incident",
+            "Primary correction to the affected site, duration, commercial status or restoration chronology",
+            "Independent HTTPS corroboration establishing repeated or terminal impact sufficient for the full tier",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-05T11:34:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "COREWEAVE_US_EAST_15A_COOLING_FAILURE_20261126",
+            "confidence": "MEDIUM",
+            "counterevidence": "The interruption was limited to liquid-cooled GPU nodes in one data hall at US-EAST-15A; CoreWeave did not disclose the number or model of nodes, customer count, billed hours, revenue loss, refunds, service credits, SLA payments or cash impact. Recovery proceeded in batches and no further alarms were reported. No independent corroborating source establishes magnitude; the full tier is not supported.",
+            "effect_id": "LIQUID_COOLED_GPU_NODE_CUSTOMER_CAPACITY_INTERRUPTION_1329_TO_0411Z",
+            "expires_at": "2027-03-26T13:29:00Z",
+            "factor": "R6",
+            "id": "EVT-20261126-EF104D36D601",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "EVENT",
+            "known_public_by_at": "2026-11-26T13:29:00Z",
+            "observable_outcome": {
+              "comparison_basis": "The operator's unavailable-node state and staged recovery updates for the same data hall versus its operational GPU-service state and final all-customer-capacity-restored confirmation; CoreWeave's official hourly GPU pricing establishes commercial service.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct physical site, cooling causal root, GPU-node customer-capacity effect and time interval from the CoreWeave Forge Serverless Inference model-endpoint incident, Core Scientific billed MW and other registered R6/R7 events. Scored once under R6 only.",
+              "kind": "PAID_CAPACITY_INTERRUPTION",
+              "observed_change": "Affected GPU nodes were unavailable after a cooling disruption from 26-Nov 13:29 UTC until GPU services were reported operational on 27-Nov 04:11 UTC, approximately 14h42m; the operator later confirmed all affected customer capacity restored.",
+              "scope": "Liquid-cooled CoreWeave GPU nodes in one data hall at US-EAST-15A.",
+              "uncertainties": "The number and type of nodes, affected customers, billed hours, revenue loss, refunds, service credits, SLA payments and cash impact are not disclosed. The scope was one data hall and recovery was staged; no independent source corroborates magnitude."
+            },
+            "occurred_at": "2026-11-26T13:29:00Z",
+            "publication_proof_url": "https://status.coreweave.com/",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "CoreWeave's operator record documents unavailable GPU nodes and an approximately 14h42m interruption before GPU services returned to operation; the final update confirms restoration of affected customer capacity. Official hourly GPU pricing establishes the commercial service basis. The effect is distinct from contracted MW, the Forge model-endpoint outage, financing and project cancellation, and is scored once under R6 only.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://status.coreweave.com/"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://status.coreweave.com/",
+        "https://coreweave.com/pricing"
+      ],
+      "title": "BACKFILL: cooling disruption made liquid-cooled GPU nodes unavailable for approximately 14h42m"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-05T13:12:51Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Hut 8 / American Bitcoin",
+      "event_date": "2026-11-27",
+      "event_date_basis": "The signed Master Buyout Agreement and both counterparties' SEC filings state an effective date of November 27, 2026; Hut 8 service providers also delivered a removal notice covering approximately 200 MW on that date.",
+      "event_date_precision": "CONTRACT_EFFECTIVE_DATE_TO_DAY",
+      "event_key": "HUT8-AMERICAN-BITCOIN-200MW-COLOCATION-BUYOUT-20261127",
+      "id": "EVT-20261127-ABD0C77AF22F",
+      "known_public_by_at": "2026-12-01T06:30:16-05:00",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-05T11:04:00Z",
+        "note": "First identified after the monitoring connection threshold. The prior cutoff noted Hut 8's future AI lease but did not register the separate executed ABTC buyout, removal notice, unconditional payment obligation or contract-termination effect. No matching key, URLs, causal root or effect was present in the current registry, open PRs or active page at verification.",
+        "previous_completed_cutoff": "2026-12-05T11:34:00Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+      "registered_at": "2026-12-05T13:12:51Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-05T13:12:51Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The parties are related: Hut 8 controls American Bitcoin, although independent special committees approved the transaction. Only $25m is unconditional; the approximately $243.4m tied to the issued 200 MW notice depends on ABTC completing removal, and remaining sites need not transition. Hut 8 simultaneously signed an 18-year $7.2bn AI lease using approximately 200 MW of existing capacity, so the buyout is a strategic conversion cost rather than evidence of failed AI demand. The AI build-out, lease commencement, expected $400m annual NOI and most transition payments remain future or conditional, and no AI service has begun.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm",
+            "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex10_1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+            "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
+            "https://abtc.com/news-and-insights/460-million-transaction-announcement"
+          ],
+          "factor": "R5",
+          "public_by_verified_at": "2026-12-01T06:30:16-05:00",
+          "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+          "reason": "BACKFILL: the signed Hut 8 / American Bitcoin Master Buyout Agreement created a $25m unconditional payment obligation and a removal notice covering approximately 200 MW. Completion of the noticed transition would terminate the related colocation and management service orders and produce approximately $243.4m of consideration. This is an implemented, enforceable contract restructuring and actual counterparty removal notice, not a proposal or backlog. SINGLE_VERIFIED_CHANGE +0.5 of R5 cap 3 = +1.5 points; the smaller tier reflects that miner removal and most consideration remain conditional.",
+          "reopen_only_on": [
+            "Primary confirmation that ABTC completed removal from the noticed approximately 200 MW and the related transition consideration became payable or was paid",
+            "Primary disclosure of cancellation, amendment or commencement of the replacement AI lease",
+            "Primary correction to the unconditional payment, noticed capacity, transition consideration, chronology or contract status",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-05T13:18:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "HUT8_ABTC_200MW_CAPACITY_CONVERSION_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "The parties are related: Hut 8 controls American Bitcoin, although independent special committees approved the transaction. Only $25m is unconditional; the approximately $243.4m tied to the issued 200 MW notice depends on ABTC completing removal, and remaining sites need not transition. Hut 8 simultaneously signed an 18-year $7.2bn AI lease using approximately 200 MW of existing capacity, so the buyout is a strategic conversion cost rather than evidence of failed AI demand. The AI build-out, lease commencement, expected $400m annual NOI and most transition payments remain future or conditional, and no AI service has begun.",
+            "effect_id": "ABTC_COLOCATION_BUYOUT_REMOVAL_NOTICE_AND_PAYMENT_OBLIGATION",
+            "factor": "R5",
+            "id": "EVT-20261127-ABD0C77AF22F",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-12-01T06:30:16-05:00",
+            "observable_outcome": {
+              "comparison_basis": "The March 2025 exclusive colocation and management arrangements versus the signed 27-Nov-2026 buyout, immediate exclusivity termination, delivered 200 MW removal notice and newly enforceable payment schedule.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct Hut 8/ABTC contract, sites, payment obligation and removal effect from Exascale/Dimension AI, CoreWeave, AWS, Nscale and Datasection. The replacement AI lease and future build-out are not separately scored under R6 or R7 because billable capacity, project completion and lease commencement have not occurred.",
+              "kind": "EXECUTED_CONTRACT_AMENDMENT",
+              "observed_change": "The parties executed a buyout on 27-Nov-2026; Hut 8 service providers owe $25m unconditionally and issued a removal notice for approximately 200 MW. If ABTC completes the noticed removal, the affected service orders terminate and approximately $243.4m of transition consideration becomes payable over the specified schedule.",
+              "scope": "Hut 8 subsidiaries' colocation and management arrangements with American Bitcoin at four scheduled sites, with a delivered removal notice covering approximately 200 MW.",
+              "uncertainties": "Related-party transaction; only $25m is unconditional. Miner removal, approximately $243.4m of noticed-site consideration, the replacement AI build-out and lease commencement remain conditional or future. The precise site mapping between the noticed capacity and the AI lease is not disclosed in the filings, and no realized AI revenue or project return is reported."
+            },
+            "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "Counterparty SEC filings and the signed agreement establish an enforceable buyout, unconditional payment and removal notice for approximately 200 MW. The narrow contract restructuring is economically distinct from the uncommenced replacement AI build-out and from all registered R5/R6/R7 events, and is scored once under R5 only.",
+            "review_by": "2027-02-15T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm",
+        "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex10_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
+        "https://abtc.com/news-and-insights/460-million-transaction-announcement"
+      ],
+      "title": "BACKFILL: 200 MW colocation buyout creates $25m unconditional and $243.4m transition consideration"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-05T07:10:47Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Exascale Labs / Dimension AI",
+      "event_date": "2026-11-30",
+      "event_date_basis": "Exascale's SEC filing states that the signed July 15 compute service agreement terminated automatically on November 30, 2026 after no capacity was accepted or service commenced.",
+      "event_date_precision": "CONTRACT_EFFECTIVE_DATE_TO_DAY",
+      "event_key": "EXASCALE-DIMENSION-AI-3931-PFLOPS-COMPUTE-AGREEMENT-TERMINATION-20261130",
+      "id": "EVT-20261130-7B40EC63A941",
+      "known_public_by_at": "2026-11-16T17:00:09-05:00",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-05T05:02:00Z",
+        "note": "First identified after the monitoring connection threshold. No Exascale/Dimension AI termination key, source URL, causal root or effect was present in the current 56-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+        "previous_completed_cutoff": "2026-12-05T05:32:00Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+      "registered_at": "2026-12-05T07:10:47Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-05T07:10:47Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The cancelled capacity had never been accepted or placed in service and the filing says the agreement did not constitute an actual accounting commitment; therefore there is no realized payment loss, paid-service interruption or booked revenue reversal. Exascale separately ordered 16 GPU servers, signed a smaller Sunon agreement for 96 B300 GPUs with fees up to about $11.5m, and signed a $13m customer agreement with Fluxion, partially offsetting the capacity withdrawal. The cancellation does not prove broader AI demand collapse or Dimension AI project impairment.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_10q.htm",
+            "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/exascalelabs_424b3.htm",
+            "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-1.htm",
+            "https://dimension-ai.co/news/exascale-labs-dimension-ai-compute-services-agreement"
+          ],
+          "factor": "R5",
+          "public_by_verified_at": "2026-11-16T17:00:09-05:00",
+          "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+          "reason": "BACKFILL: Exascale's SEC filing confirms that its signed $71.43m, three-year Dimension AI agreement for 3,931 PFLOPS terminated automatically on 30-Nov-2026. No capacity was accepted, service commenced, fee became payable or termination penalty arose. This is an actual counterparty contract cancellation, not backlog or negotiation. SINGLE_VERIFIED_CHANGE +0.5 of R5 cap 3 = +1.5 points.",
+          "reopen_only_on": [
+            "New primary disclosure reinstating or replacing the terminated Dimension AI capacity on comparable terms",
+            "Primary correction to the termination, capacity, fee, chronology or payment status",
+            "Primary evidence of a realized termination payment, penalty, refund or Dimension AI project consequence",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-05T07:13:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "EXASCALE_DIMENSION_AI_COMPUTE_PROCUREMENT_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "The cancelled capacity had never been accepted or placed in service and the filing says the agreement did not constitute an actual accounting commitment; therefore there is no realized payment loss, paid-service interruption or booked revenue reversal. Exascale separately ordered 16 GPU servers, signed a smaller Sunon agreement for 96 B300 GPUs with fees up to about $11.5m, and signed a $13m customer agreement with Fluxion, partially offsetting the capacity withdrawal. The cancellation does not prove broader AI demand collapse or Dimension AI project impairment.",
+            "effect_id": "DIMENSION_AI_3931_PFLOPS_71430K_CONTRACT_TERMINATED",
+            "factor": "R5",
+            "id": "EVT-20261130-7B40EC63A941",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-11-16T17:00:09-05:00",
+            "observable_outcome": {
+              "comparison_basis": "Dimension AI's dated 16-Jul-2026 announcement and the signed 15-Jul agreement versus Exascale's SEC-filed 13-Nov termination confirmation and 30-Nov contractual effective date.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct companies, customer procurement contract, capacity and payment effect from all registered CoreWeave, Nscale, Cerebras, AWS and Datasection events. The same cancellation is not also scored under R6 because service never commenced, nor under R7 because no funded project consequence is established.",
+              "kind": "ENFORCED_CONTRACT_CANCELLATION",
+              "observed_change": "The signed $71.43m agreement automatically terminated on 30-Nov-2026; no capacity was accepted, service commenced, payment became payable or termination penalty arose.",
+              "scope": "One Exascale Labs customer procurement agreement with Dimension AI for 3,931 PFLOPS of B200-class-or-higher GPU compute over three years.",
+              "uncertainties": "The capacity never entered service; no payment, penalty, refund or booked revenue reversal occurred. Exascale replaced part of its compute plan through smaller GPU purchases and a Sunon capacity agreement. Supplier-side project economics, alternative placement of the GPUs and broader demand effects are unknown."
+            },
+            "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "Exascale's SEC filing documents the effective automatic termination of a signed three-year GPU compute agreement covering 3,931 PFLOPS and $71.43m. The cancellation is economically distinct from all registered hyperscaler core observations and other customer/project events and is scored once under R5 only.",
+            "review_by": "2027-01-31T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_10q.htm"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_10q.htm",
+        "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/exascalelabs_424b3.htm",
+        "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/0001829126-26-012527-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-1.htm",
+        "https://dimension-ai.co/news/exascale-labs-dimension-ai-compute-services-agreement"
+      ],
+      "title": "BACKFILL: $71.43m, 3,931-PFLOPS GPU compute agreement terminated without service or payment"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
       "entity": "Amazon.com, Inc.",
       "event_date": "2026-12-01",
       "event_key": "AMAZON-CONVERTIBLE-SENIOR-NOTES-PROPOSED-20261201",
@@ -1843,6 +2296,186 @@
         "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes"
       ],
       "title": "Amazon proposes $13bn convertible senior notes due 2030 plus $2bn option"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-04T21:24:29Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "CoreWeave Forge / Serverless Inference",
+      "event_date": "2026-12-01",
+      "event_date_basis": "CoreWeave Forge status states that the partial outage ran approximately from 14:26 UTC to 18:19 UTC on 2026-12-01.",
+      "event_date_precision": "APPROXIMATE_INTERVAL_TO_MINUTE_FROM_OPERATOR_STATUS",
+      "event_key": "COREWEAVE-FORGE-SERVERLESS-INFERENCE-GLM53-DEEPSEEK-V4-PARTIAL-OUTAGE-20261201",
+      "id": "EVT-20261201-CDA67D2F383B",
+      "known_public_by_at": "2026-12-01T18:11:00Z",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-04T20:05:00Z",
+        "note": "First identified after the monitoring connection threshold. No Forge serverless-inference outage key, status URL, model set, causal root or effect was present in the current 54-event WTF-Viewer registry, open PRs or active page at the verification checkpoint.",
+        "previous_completed_cutoff": "2026-12-04T20:35:51Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://status.forge.coreweave.com/",
+      "registered_at": "2026-12-04T21:24:29Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-04T21:24:29Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "Only three hosted models were affected for approximately 3h53m; requests to other models remained available and CoreWeave restored capacity through other regions. CoreWeave disclosed no affected request volume, customer count, revenue loss, refund, service credit, SLA payment or cash impact. This does not establish a broad Forge outage, persistent capacity shortfall, customer cancellation, GPU underutilization or project IRR impairment.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://status.forge.coreweave.com/",
+            "https://coreweave.com/products/coreweave-forge/serverless-inference",
+            "https://coreweave.com/forge-pricing/inference-agents"
+          ],
+          "factor": "R6",
+          "public_by_verified_at": "2026-12-01T18:11:00Z",
+          "publication_proof_url": "https://status.forge.coreweave.com/",
+          "reason": "BACKFILL: CoreWeave's operator status records requests failing through its paid, pay-per-token Serverless Inference API for GLM-5.3, GLM-5.3-Flash and DeepSeek-V4-Pro-0813 after a loss of serving capacity. The partial outage lasted approximately 3h53m. Official product and pricing pages establish that these were commercially billed inference endpoints. This is a narrow documented paid-capacity interruption. SINGLE_VERIFIED_CHANGE +0.5 of R6 cap 4 = +2 points before event freshness decay.",
+          "reopen_only_on": [
+            "Primary disclosure quantifying affected paid requests, customers, revenue, refunds, service credits or SLA payments for this incident",
+            "Primary correction to the affected models, duration, paid-service status or restoration chronology",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-04T21:28:00Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "COREWEAVE_FORGE_SERVERLESS_SERVING_CAPACITY_LOSS_20261201",
+            "confidence": "MEDIUM",
+            "counterevidence": "Only three hosted models were affected for approximately 3h53m; requests to other models remained available and CoreWeave restored capacity through other regions. CoreWeave disclosed no affected request volume, customer count, revenue loss, refund, service credit, SLA payment or cash impact. This does not establish a broad Forge outage, persistent capacity shortfall, customer cancellation, GPU underutilization or project IRR impairment.",
+            "effect_id": "THREE_PAID_MODELS_REQUEST_FAILURE_1426_TO_1819Z",
+            "expires_at": "2027-03-31T14:26:00Z",
+            "factor": "R6",
+            "id": "EVT-20261201-CDA67D2F383B",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "EVENT",
+            "known_public_by_at": "2026-12-01T18:11:00Z",
+            "observable_outcome": {
+              "comparison_basis": "CoreWeave's incident interval and explicit failing-request state versus the restored online state for the same models, with the official Forge catalogue and pricing pages establishing pay-per-token commercial service.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct commercial API, serving-capacity failure, model set and observed request-failure outcome from CoreWeave/Core Scientific billed MW, Cerebras/OpenAI service credits, the US-EAST-15A hardware incident and Datasection's project cancellation. Scored once under R6 only.",
+              "kind": "PAID_CAPACITY_INTERRUPTION",
+              "observed_change": "Requests to all three named paid models failed after loss of serving capacity; the operator recorded a partial outage from approximately 14:26 UTC until restoration at 18:19 UTC, about 3h53m.",
+              "scope": "CoreWeave Forge Serverless Inference API for GLM-5.3, GLM-5.3-Flash and DeepSeek-V4-Pro-0813 only.",
+              "uncertainties": "Only three hosted models were affected for approximately 3h53m; requests to other models remained available. No request volume, affected customer count, revenue loss, refund, service credit, SLA payment or cash impact is disclosed."
+            },
+            "occurred_at": "2026-12-01T14:26:00Z",
+            "publication_proof_url": "https://status.forge.coreweave.com/",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "CoreWeave's operator status documents failed requests to three specifically priced Serverless Inference models after loss of serving capacity. The paid API interruption is realized and economically distinct from contracted MW, financing, project cancellation and unrelated infrastructure incidents.",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://status.forge.coreweave.com/"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://status.forge.coreweave.com/",
+        "https://coreweave.com/products/coreweave-forge/serverless-inference",
+        "https://coreweave.com/forge-pricing/inference-agents"
+      ],
+      "title": "BACKFILL: paid Serverless Inference requests failed for three models for approximately 3h53m"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
+      "detected_at": "2026-12-05T18:49:50Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Axe Compute / Duos Technologies Georgia AI Cluster",
+      "event_date": "2026-12-02",
+      "event_date_basis": "Axe Compute's dated release states that the Georgia AI Cluster had completed customer acceptance, entered service and begun generating revenue by December 2, 2026; the exact acceptance instant was not disclosed.",
+      "event_date_precision": "KNOWN_COMPLETED_BY_PUBLICATION_DATE_TO_DAY",
+      "event_key": "AXE-COMPUTE-GEORGIA-2304-B300-CUSTOMER-ACCEPTANCE-REVENUE-20261202",
+      "id": "EVT-20261202-AAF1BD9F8D70",
+      "known_public_by_at": "2026-12-02T08:30:00-05:00",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-05T12:48:00Z",
+        "note": "First identified after the monitoring connection threshold. The November 17 predecessor described the same cluster as energized and provisioned but still in customer acceptance and not yet placed in service; the December 2 release supplies the first verified acceptance, production and revenue-service outcome. No matching Axe/Duos Georgia key, source URL, causal root or effect was present in the current registry, open PRs or active page at verification.",
+        "previous_completed_cutoff": "2026-12-05T13:18:00Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+      "registered_at": "2026-12-05T18:49:50Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-05T18:49:50Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The ultimate enterprise customer is not identified and Axe sells through Duos, which also owns and operates the facility, bears colocation and power costs, resells the capacity and is Axe's secured creditor for the cluster. Axe reports that revenue generation and revenue recognition commenced, but does not quantify cash collected or GAAP revenue recognized from this cluster. The $352.6m figure is five-year contract value, not realized revenue. Duos separately said 5 MW of hosting capacity at Columbus came online at the beginning of Q4 and expected more than $6.5m per month, which supports live commercial operation but leaves the exact end-customer acceptance date and the boundary between Duos hosting revenue and Axe compute revenue imprecise. Customer concentration, counterparty performance, refinancing and technology-obsolescence risks remain material.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://investors.axecompute.com/news-releases/news-release-details/axe-computes-2304-gpu-nvidia-b300-ai-factory-georgia-live-and",
+            "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+            "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+            "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+            "https://ir.duostechnologies.com/news-events/press-releases/detail/863/duos-technologies-group-to-ring-the-nasdaq-stock-market"
+          ],
+          "factor": "R6",
+          "public_by_verified_at": "2026-12-02T08:30:00-05:00",
+          "publication_proof_url": "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+          "reason": "BACKFILL: Axe Compute's dated investor release states that all 288 nodes of its wholly owned Georgia AI Cluster, containing 2,304 NVIDIA B300 GPUs, completed customer acceptance on production workloads, entered service and began generating revenue under a five-year contract. The November 17 predecessor stated that the same cluster was energized and provisioned but remained in acceptance and had not been placed in service. This is verified revenue-producing delivered capacity, not proposed MW or backlog. SINGLE_VERIFIED_CHANGE -0.5 of R6 cap 4 = -2 points; the smaller tier reflects the undisclosed customer, lack of a reported recognized-revenue amount and reliance on Axe's own acceptance disclosure.",
+          "reopen_only_on": [
+            "Filed financial statements quantify recognized revenue, collections, margin or cash flow from the Georgia cluster",
+            "Primary disclosure of customer default, service interruption, contract amendment, capacity expansion or termination",
+            "Primary correction to the 2,304-GPU scope, acceptance status, in-service date or revenue commencement",
+            "Verified duplicate, source/PIT or scope error"
+          ],
+          "reviewed_at": "2026-12-05T18:50:58Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "AXE_DUOS_GEORGIA_2304_B300_DEPLOYMENT_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "The ultimate enterprise customer is not identified and Axe sells through Duos, which also owns and operates the facility, bears colocation and power costs, resells the capacity and is Axe's secured creditor for the cluster. Axe reports that revenue generation and revenue recognition commenced, but does not quantify cash collected or GAAP revenue recognized from this cluster. The $352.6m figure is five-year contract value, not realized revenue. Duos separately said 5 MW of hosting capacity at Columbus came online at the beginning of Q4 and expected more than $6.5m per month, which supports live commercial operation but leaves the exact end-customer acceptance date and the boundary between Duos hosting revenue and Axe compute revenue imprecise. Customer concentration, counterparty performance, refinancing and technology-obsolescence risks remain material.",
+            "effect_id": "CUSTOMER_ACCEPTED_2304_B300_GPUS_IN_REVENUE_SERVICE",
+            "factor": "R6",
+            "id": "EVT-20261202-AAF1BD9F8D70",
+            "impact": -0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-12-02T08:30:00-05:00",
+            "observable_outcome": {
+              "comparison_basis": "Axe's November 17 official earnings release and SEC-filed Q3 report for the same Georgia cluster versus its December 2 dated investor release; Duos' November 27 official statement provides a targeted cross-check that the same 5 MW Columbus hosting capacity was commercially online in Q4.",
+              "direction": "IMPROVEMENT",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct issuer, facility, GPU cluster, enterprise-service acceptance and revenue-start effect from Core Scientific/CoreWeave billed MW, CoreWeave Forge and US-EAST-15A outages, AWS Middle East capacity loss, Cerebras/OpenAI credits, Exascale cancellation, Hut 8/ABTC buyout and Datasection cancellation. The same Georgia transition is counted once under R6, not again as R3, R5 or R7.",
+              "kind": "REVENUE_GENERATING_CAPACITY",
+              "observed_change": "The cluster moved from energized/provisioned but still in customer acceptance and not placed in service on November 17 to completed acceptance on the customer's production workloads, all 288 nodes live in production, entered service and begun generating revenue by December 2.",
+              "scope": "Axe Compute's wholly owned Columbus, Georgia AI Cluster: 288 production nodes with 2,304 NVIDIA B300 GPUs, approximately 5 MW committed power, serving one enterprise customer through Duos.",
+              "uncertainties": "Exact acceptance date within the period is not disclosed. The end customer is unnamed; service is intermediated through Duos. Axe does not report recognized dollar revenue, cash collection, utilization, margin or project return for the cluster. Contract value and expected positive cash-flow contribution are forward-looking and are not treated as realized outcomes."
+            },
+            "publication_proof_url": "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "Axe's official dated release documents completed production-workload acceptance, all 288 nodes in service and revenue commencement for the same cluster that the November 17 primary predecessor still described as acceptance-stage and not placed in service. This realized capacity-conversion outcome is economically distinct from registered outages, contract cancellations and other issuers' capacity events, and is scored once under R6 only.",
+            "review_by": "2027-03-31T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://investors.axecompute.com/news-releases/news-release-details/axe-computes-2304-gpu-nvidia-b300-ai-factory-georgia-live-and"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://investors.axecompute.com/news-releases/news-release-details/axe-computes-2304-gpu-nvidia-b300-ai-factory-georgia-live-and",
+        "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+        "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "https://ir.duostechnologies.com/news-events/press-releases/detail/863/duos-technologies-group-to-ring-the-nasdaq-stock-market"
+      ],
+      "title": "BACKFILL: 2,304 NVIDIA B300 GPUs complete acceptance and begin revenue service"
     }
   ],
   "schema": "ai-capex.challenger-v2.event-registry.v1"
