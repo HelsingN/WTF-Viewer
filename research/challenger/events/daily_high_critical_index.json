@@ -86,16 +86,18 @@
         "EVT-20261029-6022D9525B63",
         "EVT-20261029-AD65F9A50BB5",
         "EVT-20261029-C5D91EE82978",
-        "EVT-20261029-E6D43C7AB9FB"
+        "EVT-20261029-E6D43C7AB9FB",
+        "EVT-20261029-F7056FAA2F97"
       ],
-      "high_critical_count": 6,
+      "high_critical_count": 7,
       "reported_priority_rows": [
         "| **CRITICAL** | Amazon Q3 2026 | **29-Oct 16:01 EDT** — issuer-distributed Business Wire copy timestamp; issuer IR dated 29-Oct | Revenue $201.944bn, AWS $45.984bn (+39.3%), quarterly gross cash PPE purchases $77.259bn, **Q3 cash FCF proxy −$33.456bn**, **TTM FCF −$42.357bn**; FY26 cash capex guide ~$220bn | Exact issuer IR minute not displayed; wire timestamp independently visible |",
         "| **HIGH** | Microsoft 10-series senior-note offering | **29-Oct 07:33 EDT SEC acceptance**, preliminary 424B2; available 08:21 EDT according to filing mirror | Ten proposed senior unsecured series; preliminary filing **does not specify total principal**. ~$25bn targeted / ~$115bn orders from secondary reporting, not completed proceeds | SEC filing is primary; amount is secondary estimate; distinguish proposed vs priced/settled |",
         "| **HIGH** | STMicroelectronics Q3 | **29-Oct before European market open**; issuer scheduled earnings call **04:30 EDT**, precise release minute unknown | Revenue $3.76bn (+17.9% YoY), adjusted operating income $429m, Q4 revenue midpoint $4.15bn; AI datacenter revenue ambition ~$1.3bn 2026 per Reuters management interview | $1.3bn figure secondary; exact original release minute UNKNOWN |",
         "| **HIGH** | US BEA GDP Q3 advance | **29-Oct 08:30 EDT** embargo release | GDP **+3.4% SAAR** vs Q2 +2.2%; final sales to private domestic purchasers +4.9%; core PCE quarterly +2.5% SAAR | No source-consistent canonical pre-release consensus |",
         "| **HIGH** | US BEA September PCE/income | **29-Oct 08:30 EDT** embargo release | Headline PCE **+0.5% MoM / +3.6% YoY**, core **+0.3% MoM / +3.1% YoY**; real PCE ~flat, real DPI −0.3% MoM | Not CPI/PPI; do not confuse annual and monthly rates |",
-        "| **HIGH** | Intel Q3 2026 | **29-Oct 16:01 EDT**, Nasdaq-hosted issuer Business Wire | Revenue $16.513bn (+21%), DCAI **$7.318bn (+78%)**, Q4 revenue guide **$15–16bn** vs secondary ~$17.3bn consensus | Post-close event; webcast at 17:00 EDT, full transcript not audited |"
+        "| **HIGH** | Intel Q3 2026 | **29-Oct 16:01 EDT**, Nasdaq-hosted issuer Business Wire | Revenue $16.513bn (+21%), DCAI **$7.318bn (+78%)**, Q4 revenue guide **$15–16bn** vs secondary ~$17.3bn consensus | Post-close event; webcast at 17:00 EDT, full transcript not audited |",
+        "| **HIGH BACKFILL** | `EVT-20261029-F7056FAA2F97` — XMax / DSH / kt cloud B300 GPUaaS | Service and billing fixed at 29-Oct; first public SEC acceptance **02-Nov 08:15:39 EST**; recovered 10-Dec 12:22:00 UTC | Initial 60 nodes / 480 B300 GPUs entered billable service; five-year scheduled charges ~$122.5m, with only the initial configuration counted | **QUALIFIED R6 IMPROVEMENT −2.0**; no utilization/cash disclosure, 32-GPU expansion excluded |"
       ],
       "review_state": "ROUTED_FOR_MODEL_REVIEW",
       "source_report": "Docs/research/AI_CAPEX_DAILY_CLOSE_2026-10-29.md",
