@@ -637,6 +637,22 @@
         "research/challenger/calculations/EVT-20261203-F9034F26513A_20261210T082502Z_6f2f384c.json",
         "research/challenger/calculations/EVT-20261125-934C6992A957_20261210T082502Z_6f2f384c.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-10",
+      "title": "Challenger 2.1 BACKFILL — XMax / DSH / kt cloud 480-GPU B300 service enters billing",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_122420Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_122420Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-10T12:24:20Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT -2.0 persistent STATE; aggregate R6 remains clipped at +4.0; R5 +3.0 after independent STATE expiry; LOW_COVERAGE_BOUND_ONLY [9.00,100.00]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261029-F7056FAA2F97_20261210T122420Z_42a8d17a.json"
+      ]
     }
   ],
   "archive_notes": [
