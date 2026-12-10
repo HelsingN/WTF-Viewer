@@ -1,0 +1,52 @@
+{
+  "id": "EVT-20261209-646BC4407A64",
+  "decision": "QUALIFIED",
+  "factor": "R7",
+  "reason": "BACKFILL: Nscale's December 9 corporate statement confirms that it began a managed ramp-down of construction at Monarch and expects work to pause in stages because full project financing is not secured. The November 12 SEC S-1/A establishes the same project's prior economic base: Nscale acquired Monarch, had incurred approximately $1.0bn of Building 1 data-center and power capex by September 30, signed Anthropic service agreements for up to $44.6bn, and still lacked binding commitments for the required data-center and GPU financing. The actual financing-driven construction pause is therefore a realized delay/restructuring of an already acquired, materially funded and customer-contracted project. SINGLE_VERIFIED_CHANGE +0.5 of R7 cap 4 = +2 points.",
+  "reviewer": "event-monitor / bounded primary-source review",
+  "reviewed_at": "2026-12-10T15:23:28Z",
+  "public_by_verified_at": "2026-12-09T22:45:00Z",
+  "publication_proof_url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+  "counterevidence": "The pause is staged rather than an immediate sitewide stop; critical safety and compliance crews remain, and Nscale says construction will resume and accelerate after financing closes, expected in Q1 2027. A holiday shutdown had already been planned. No revised contractual delivery date, Anthropic termination, lender default, booked impairment, incremental cash loss or cancellation payment has been disclosed. The effect is therefore limited to the observed temporary R7 delay; it is not separately scored as R5, R6 or R3.",
+  "evidence_refs": [
+    "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+    "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "https://www.nscale.com/press-releases/nscale-acquires-american-intelligence-power-corporation",
+    "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+  ],
+  "reopen_only_on": [
+    "Primary disclosure that qualifying financing closed and construction materially resumed",
+    "Primary disclosure of a revised delivery schedule, further delay, impairment, contract amendment or Anthropic tranche termination",
+    "Primary disclosure quantifying incremental cash loss, contractor liabilities or cancelled financed commitments",
+    "Verified duplicate, source/PIT, project-scope or chronology correction"
+  ],
+  "scored_event": {
+    "id": "EVT-20261209-646BC4407A64",
+    "factor": "R7",
+    "kind": "STATE",
+    "known_public_by_at": "2026-12-09T22:45:00Z",
+    "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+    "publication_proof_url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+    "source_url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+    "source_class": "PRIMARY_FACT",
+    "confidence": "MEDIUM",
+    "impact": 0.5,
+    "review_by": "2027-01-31T23:59:59Z",
+    "causal_root_id": "NSCALE_MONARCH_ANTHROPIC_FINANCING_GAP_2026",
+    "effect_id": "MONARCH_CONSTRUCTION_MANAGED_RAMPDOWN_TEMPORARY_PAUSE_20261209",
+    "independent_of_core": true,
+    "rationale": "Nscale's dated statement confirms an actual financing-driven managed construction ramp-down and staged temporary pause. The SEC-filed baseline establishes that Monarch had already been acquired, approximately $1.0bn of Building 1 data-center and power capex had been incurred, and the project supported signed Anthropic services agreements, while the required financing lacked binding commitments. This is a realized delay of a materially funded and contracted project, counted once under R7.",
+    "counterevidence": "The pause is staged, critical crews remain, a holiday shutdown was already planned, and Nscale expects financing and accelerated resumption in Q1 2027. There is no disclosed revised delivery date, Anthropic termination, impairment, default or quantified incremental cash loss. The half-step is limited to the observed temporary project delay.",
+    "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+    "observable_outcome": {
+      "kind": "FUNDED_SITE_ECONOMIC_DEFERRAL",
+      "scope": "Monarch Compute Campus Building 1 in Mason County, West Virginia, supporting Nscale's four-tranche Anthropic Vera Rubin infrastructure agreements.",
+      "observed_change": "Active construction entered a managed ramp-down on 2026-12-09 and is expected to pause in stages until project financing closes; only critical safety and compliance crews remain active.",
+      "comparison_basis": "Nscale's November 12 SEC S-1/A documents the acquired and actively developed Monarch project, approximately $1.0bn of Building 1 data-center and power capex incurred by 2026-09-30, and signed Anthropic services agreements for up to $44.6bn. The December 9 corporate statement documents the subsequent financing-driven ramp-down and staged pause.",
+      "independent_effect_reason": "Distinct West Virginia campus, Anthropic customer contracts, financing causal root and construction-delay effect from the registered Nscale/Microsoft Loughton contract termination and WhiteFiber/Nscale NC-1 billable-capacity event. Counted once under R7 only; no separate R5 cancellation, R6 operating-capacity loss or R3 unit-economics effect is claimed.",
+      "uncertainties": "The pause is temporary and staged, critical crews remain, and the company expects construction to resume after financing closes in Q1 2027. The official statement does not quantify duration beyond that expectation, revised delivery dates, incremental cash loss, contractor liabilities, impairment or customer remedies.",
+      "impact_basis": "SINGLE_VERIFIED_CHANGE",
+      "direction": "DETERIORATION"
+    }
+  }
+}
