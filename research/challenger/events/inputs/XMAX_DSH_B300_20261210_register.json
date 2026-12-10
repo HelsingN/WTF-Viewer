@@ -1,0 +1,29 @@
+{
+  "event_key": "XMAX-DSH-KT-480-B300-SERVICE-BILLING-COMMENCEMENT-20261029",
+  "event_date": "2026-10-29",
+  "event_date_basis": "The executed SEC-filed service agreement fixes both service commencement and billing commencement for the initial 60-node / 480-GPU B300 configuration on October 29, 2026; charges accrue from that date without a separate acceptance-testing period.",
+  "event_date_precision": "EXECUTED_AGREEMENT_FIXED_DATE_DAY_PRECISION",
+  "priority": "HIGH",
+  "entity": "XMax / DSH HYPER / kt cloud",
+  "title": "BACKFILL: 480 NVIDIA B300 GPUs enter billable service",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/form8-k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/ex10-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/0001493152-26-049569-index-headers.html",
+    "https://www.sec.gov/Archives/edgar/data/1473334/000149315226053780/form8-k.htm"
+  ],
+  "first_public_at": "2026-11-02T13:15:39Z",
+  "availability_basis": "EXACT_SEC_ACCEPTANCE_TIMESTAMP",
+  "source_precision": "FIRST_PUBLIC_VERIFIED",
+  "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/0001493152-26-049569-index-headers.html",
+  "registered_at": "2026-12-10T12:22:00Z",
+  "detected_at": "2026-12-10T12:22:00Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant in this run was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First identified after the monitoring connection threshold. No matching XMax/DSH/KT B300 event key, accession, source URL, causal root or effect was present in the WTF-Viewer or legacy registry, open PRs, or active Page. The event predates connection and is therefore explicitly a recovered BACKFILL, not a same-day alert.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-10T08:25:02Z",
+    "monitoring_overlap_start": "2026-12-10T08:00:00Z"
+  }
+}
