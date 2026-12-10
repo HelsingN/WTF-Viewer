@@ -508,6 +508,167 @@
         "research/challenger/calculations/WEEKLY_2026-12-02_r2_RECONCILIATION.json",
         "research/reports/attachments/revisions/AI_CAPEX_WEEKLY_WATCH_2026-12-02_r1.md"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-04",
+      "title": "Challenger 2.1 BACKFILL — Datasection Australia AI data-centre facility termination",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_053700Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_053700Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-04T05:37:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R7 DETERIORATION +2; LOW_COVERAGE_BOUND_ONLY [0,100]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261116-59F7E9A2268D_20261204T053700Z_26f7ca61.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-04",
+      "title": "Challenger 2.1 BACKFILL — CoreWeave Forge paid Serverless Inference outage",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_212800Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-04_212800Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-04T21:28:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 DETERIORATION +2 tier, +1.93 after EVENT freshness decay; LOW_COVERAGE_BOUND_ONLY [1.93,100]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261201-CDA67D2F383B_20261204T212800Z_fd1903cf.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — AWS Middle East terminal paid regional capacity loss",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_053200Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_053200Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T05:32:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 DETERIORATION +4 persistent STATE; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [52.28,59.55]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20260915-77F2AF287A3B_20261205T053200Z_049c26a2.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — Exascale / Dimension AI compute agreement termination",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_071300Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_071300Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T07:13:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R5 DETERIORATION +1.5 persistent STATE; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [53.78,61.05]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261130-7B40EC63A941_20261205T071300Z_c82709b4.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — CoreWeave US-EAST-15A paid GPU capacity interruption",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_113400Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_113400Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T11:34:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 DETERIORATION +2 tier, approximately +1.80 after EVENT freshness decay; aggregate R6 clipped at +4.00; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [53.86,61.14]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261126-EF104D36D601_20261205T113400Z_029e0300.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — Hut 8 / American Bitcoin 200 MW colocation buyout",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_131800Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_131800Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T13:18:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R5 DETERIORATION +1.5 persistent STATE; aggregate R5 clipped at +3.0; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [55.36,62.64]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261127-ABD0C77AF22F_20261205T131800Z_a14e322f.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-05",
+      "title": "Challenger 2.1 BACKFILL — Axe Compute Georgia B300 cluster enters revenue service",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_185058Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-05_185058Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-05T18:50:58Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT -2.0 persistent STATE; aggregate R6 remains clipped at +4.0; core coverage 92.73%; BOUNDED_RESEARCH_WITH_UNCERTAINTY [55.36,62.64]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261202-AAF1BD9F8D70_20261205T185058Z_96ed38bb.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-10",
+      "title": "Challenger 2.1 — ChronoScale repricing and Nebius Token Factory capacity degradation",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_082502Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_082502Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-10T08:25:02Z",
+      "status_text_from_source": "QUALIFIED R5 IMPROVEMENT -1.5 and BACKFILL QUALIFIED R6 DETERIORATION +2; LOW_COVERAGE_BOUND_ONLY [7.50,100.00]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261203-F9034F26513A_20261210T082502Z_6f2f384c.json",
+        "research/challenger/calculations/EVT-20261125-934C6992A957_20261210T082502Z_6f2f384c.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-10",
+      "title": "Challenger 2.1 BACKFILL — XMax / DSH / kt cloud 480-GPU B300 service enters billing",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_122420Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_122420Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-10T12:24:20Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT -2.0 persistent STATE; aggregate R6 remains clipped at +4.0; R5 +3.0 after independent STATE expiry; LOW_COVERAGE_BOUND_ONLY [9.00,100.00]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261029-F7056FAA2F97_20261210T122420Z_42a8d17a.json"
+      ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-10",
+      "title": "Challenger 2.1 BACKFILL — Nscale Monarch construction pause on financing delay",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_152328Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_152328Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-10T15:23:28Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R7 DETERIORATION +2.0 persistent STATE; aggregate R7 reaches +4.0 cap; LOW_COVERAGE_BOUND_ONLY [11.00,100.00]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261209-646BC4407A64_20261210T152328Z_7848fc5a.json"
+      ]
     }
   ],
   "archive_notes": [
@@ -519,3 +680,4 @@
     }
   ]
 }
+

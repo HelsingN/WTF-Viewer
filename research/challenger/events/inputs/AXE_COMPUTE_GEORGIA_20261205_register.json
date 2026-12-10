@@ -1,0 +1,30 @@
+{
+  "event_key": "AXE-COMPUTE-GEORGIA-2304-B300-CUSTOMER-ACCEPTANCE-REVENUE-20261202",
+  "event_date": "2026-12-02",
+  "event_date_basis": "Axe Compute's dated release states that the Georgia AI Cluster had completed customer acceptance, entered service and begun generating revenue by December 2, 2026; the exact acceptance instant was not disclosed.",
+  "event_date_precision": "KNOWN_COMPLETED_BY_PUBLICATION_DATE_TO_DAY",
+  "priority": "HIGH",
+  "entity": "Axe Compute / Duos Technologies Georgia AI Cluster",
+  "title": "BACKFILL: 2,304 NVIDIA B300 GPUs complete acceptance and begin revenue service",
+  "source_refs": [
+    "https://investors.axecompute.com/news-releases/news-release-details/axe-computes-2304-gpu-nvidia-b300-ai-factory-georgia-live-and",
+    "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+    "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+    "https://ir.duostechnologies.com/news-events/press-releases/detail/863/duos-technologies-group-to-ring-the-nasdaq-stock-market"
+  ],
+  "known_public_by_at": "2026-12-02T08:30:00-05:00",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://www.globenewswire.com/news-release/2026/12/02/3413895/37244/en/axe-compute-s-2-304-gpu-nvidia-b300-ai-factory-in-georgia-is-live-and-generating-revenue-under-352-6-million-five-year-contract.html",
+  "registered_at": "2026-12-05T18:49:50Z",
+  "detected_at": "2026-12-05T18:49:50Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First identified after the monitoring connection threshold. The November 17 predecessor described the same cluster as energized and provisioned but still in customer acceptance and not yet placed in service; the December 2 release supplies the first verified acceptance, production and revenue-service outcome. No matching Axe/Duos Georgia key, source URL, causal root or effect was present in the current registry, open PRs or active page at verification.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-05T13:18:00Z",
+    "monitoring_overlap_start": "2026-12-05T12:48:00Z"
+  }
+}

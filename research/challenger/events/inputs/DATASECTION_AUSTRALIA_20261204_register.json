@@ -1,0 +1,29 @@
+{
+  "event_key": "DATASECTION-AUSTRALIA-AI-DATACENTRE-FACILITY-TERMINATION-20261116",
+  "event_date": "2026-11-16",
+  "event_date_basis": "Datasection and Datasection Australia boards accepted the facility-use termination on 2026-11-16; the owner notice was received 2026-08-31. Exact board resolution time is not disclosed.",
+  "event_date_precision": "BOARD_RESOLUTION_DAY_NOT_EXACT_TIME",
+  "priority": "HIGH",
+  "entity": "Datasection Inc. / Datasection Australia Pty. Ltd. / overseas AI data centre",
+  "title": "BACKFILL: AI data-centre facility termination with JPY 3.065bn booked cancellation losses",
+  "source_refs": [
+    "https://www.datasection.co.jp/en-financial-report/en-ir-20261116004.pdf",
+    "https://www.datasection.co.jp/en-financial-report/en-ir-20261116002.pdf",
+    "https://www.datasection.co.jp/en/ir",
+    "https://www.mingtiandi.com/real-estate/data-centres/japan-data-centre-operator-sinks-43-after-tencent-linked-contracts-fizzle/"
+  ],
+  "known_public_by_at": "2026-11-16T14:59:59Z",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://www.datasection.co.jp/en/ir",
+  "registered_at": "2026-12-04T05:36:50Z",
+  "detected_at": "2026-12-04T05:36:50Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First identified after the monitoring connection threshold. No Datasection key, source, entity, causal root or effect was present in the 53-event WTF-Viewer registry, archive registry, open PRs or active page at the verification checkpoint.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-04T04:35:28Z",
+    "monitoring_overlap_start": "2026-12-04T04:05:00Z"
+  }
+}

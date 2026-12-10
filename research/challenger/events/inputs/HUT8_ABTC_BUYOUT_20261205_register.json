@@ -1,0 +1,32 @@
+{
+  "event_key": "HUT8-AMERICAN-BITCOIN-200MW-COLOCATION-BUYOUT-20261127",
+  "event_date": "2026-11-27",
+  "event_date_basis": "The signed Master Buyout Agreement and both counterparties' SEC filings state an effective date of November 27, 2026; Hut 8 service providers also delivered a removal notice covering approximately 200 MW on that date.",
+  "event_date_precision": "CONTRACT_EFFECTIVE_DATE_TO_DAY",
+  "priority": "HIGH",
+  "entity": "Hut 8 / American Bitcoin",
+  "title": "BACKFILL: 200 MW colocation buyout creates $25m unconditional and $243.4m transition consideration",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm",
+    "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex10_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
+    "https://abtc.com/news-and-insights/460-million-transaction-announcement"
+  ],
+  "known_public_by_at": "2026-12-01T06:30:16-05:00",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
+  "registered_at": "2026-12-05T13:12:51Z",
+  "detected_at": "2026-12-05T13:12:51Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "First identified after the monitoring connection threshold. The prior cutoff noted Hut 8's future AI lease but did not register the separate executed ABTC buyout, removal notice, unconditional payment obligation or contract-termination effect. No matching key, URLs, causal root or effect was present in the current registry, open PRs or active page at verification.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-05T11:34:00Z",
+    "monitoring_overlap_start": "2026-12-05T11:04:00Z"
+  }
+}

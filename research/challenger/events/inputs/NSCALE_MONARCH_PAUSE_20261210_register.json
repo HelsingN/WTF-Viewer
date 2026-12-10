@@ -1,0 +1,29 @@
+{
+  "event_key": "NSCALE-MONARCH-ANTHROPIC-FINANCING-RAMPDOWN-PAUSE-20261209",
+  "event_date": "2026-12-09",
+  "event_date_basis": "Nscale's dated corporate statement says that, as of December 9, 2026, it was beginning a managed ramp-down of work at Monarch and that work was expected to pause in stages while project financing was addressed.",
+  "event_date_precision": "CORPORATE_STATEMENT_DAY_NOT_EXACT_RAMPDOWN_TIME",
+  "priority": "CRITICAL",
+  "entity": "Nscale plc / Monarch Compute Campus / Anthropic",
+  "title": "Monarch construction enters financing-driven managed ramp-down and temporary pause",
+  "source_refs": [
+    "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+    "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "https://www.nscale.com/press-releases/nscale-acquires-american-intelligence-power-corporation",
+    "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+  ],
+  "known_public_by_at": "2026-12-09T22:45:00Z",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY_TIMESTAMPED_VERBATIM_CORPORATE_STATEMENT",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+  "registered_at": "2026-12-10T15:21:37Z",
+  "detected_at": "2026-12-10T15:21:37Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant in this run was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "The company statement was published after the monitoring connection threshold but before the prior 2026-12-10T12:24:20Z completed cutoff and was recovered in the next bounded overlap pass. No matching Monarch financing-pause event key, source URL, causal root or effect was present in the WTF-Viewer registry, legacy registry, open PRs or active Page.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-10T12:24:20Z",
+    "monitoring_overlap_start": "2026-12-09T22:15:00Z"
+  }
+}

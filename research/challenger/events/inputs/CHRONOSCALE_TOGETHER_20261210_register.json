@@ -1,0 +1,30 @@
+{
+  "event_key": "CHRONOSCALE-TOGETHER-AI-3072-H100-72PCT-PRICE-INCREASE-EXTENSION-20261203",
+  "event_date": "2026-12-03",
+  "event_date_basis": "Executed Addendum 7 is dated December 3, 2026 and immediately supersedes the prior addenda governing the same 3,072 deployed H100 GPUs; the extended service term begins March 1, 2027.",
+  "event_date_precision": "EXECUTED_AGREEMENT_DATE_DAY_PRECISION",
+  "priority": "HIGH",
+  "entity": "ChronoScale / Together AI",
+  "title": "3,072 deployed H100s extended 18 months at 72% higher price",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex10-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/form8-k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/0001493152-26-055766-index.htm",
+    "https://ir.chronoscale.com/press-releases"
+  ],
+  "first_public_at": "2026-12-07T13:00:00Z",
+  "availability_basis": "EXACT_ISSUER_IR_TIMESTAMP",
+  "source_precision": "FIRST_PUBLIC_VERIFIED",
+  "publication_proof_url": "https://ir.chronoscale.com/press-releases",
+  "registered_at": "2026-12-10T08:23:16Z",
+  "detected_at": "2026-12-10T08:23:16Z",
+  "discovery_precision": "Recorded bounded-review checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": false,
+  "origin": {
+    "note": "First reviewed in the monitoring window after the 2026-12-05 completed cutoff. No matching ChronoScale/Together AI addendum, entity-project-price root, source URL or effect was present in the PR #16 registry or active Page.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-05T18:50:58Z",
+    "monitoring_overlap_start": "2026-12-05T18:30:00Z"
+  }
+}
+
