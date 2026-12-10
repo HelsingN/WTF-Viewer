@@ -808,6 +808,96 @@
       "title": "Senior notes offering"
     },
     {
+      "availability_basis": "EXACT_SEC_ACCEPTANCE_TIMESTAMP",
+      "backfill": true,
+      "detected_at": "2026-12-10T12:22:00Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant in this run was not separately clocked.",
+      "entity": "XMax / DSH HYPER / kt cloud",
+      "event_date": "2026-10-29",
+      "event_date_basis": "The executed SEC-filed service agreement fixes both service commencement and billing commencement for the initial 60-node / 480-GPU B300 configuration on October 29, 2026; charges accrue from that date without a separate acceptance-testing period.",
+      "event_date_precision": "EXECUTED_AGREEMENT_FIXED_DATE_DAY_PRECISION",
+      "event_key": "XMAX-DSH-KT-480-B300-SERVICE-BILLING-COMMENCEMENT-20261029",
+      "first_public_at": "2026-11-02T13:15:39Z",
+      "id": "EVT-20261029-F7056FAA2F97",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-10T08:00:00Z",
+        "note": "First identified after the monitoring connection threshold. No matching XMax/DSH/KT B300 event key, accession, source URL, causal root or effect was present in the WTF-Viewer or legacy registry, open PRs, or active Page. The event predates connection and is therefore explicitly a recovered BACKFILL, not a same-day alert.",
+        "previous_completed_cutoff": "2026-12-10T08:25:02Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/0001493152-26-049569-index-headers.html",
+      "registered_at": "2026-12-10T12:22:00Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-10T12:22:00Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The service commencement and billing language is issuer-filed and contractually fixed, but XMax does not disclose GPU utilization, external end-customer workloads, recognized revenue at DSH or kt cloud, cash collection or project return. The approximately $122.5m figure is a five-year scheduled charge, not realized revenue. The first $2.1m setup fee was due on 2026-11-06 but its payment is not expressly confirmed. The long-term arrangement required a corporate guarantee and standby letter of credit; the guarantee was executed on 2026-11-17, but the SBLC was still being finalized in the November 23 filing. Only the initial 480 GPUs are treated as live; the 32-GPU expansion remains subject to delivery and acceptance.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/form8-k.htm",
+            "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/ex10-1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/0001493152-26-049569-index-headers.html",
+            "https://www.sec.gov/Archives/edgar/data/1473334/000149315226053780/form8-k.htm"
+          ],
+          "factor": "R6",
+          "first_public_at_verified": "2026-11-02T13:15:39Z",
+          "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/0001493152-26-049569-index-headers.html",
+          "reason": "BACKFILL: XMax's executed SEC-filed agreement fixes service and billing commencement on 2026-10-29 for an initial 60-node configuration containing 480 NVIDIA B300 GPUs and 300 TB of storage. Charges accrue from that date without a separate acceptance-testing period, while the contract states that no recurring service charges accrue before it. A later SEC filing confirms that XMax's board executed the corporate guarantee for monthly billable services on 2026-11-17. This is introduced paid commercial capacity, not proposed GPUs or backlog. SINGLE_VERIFIED_CHANGE -0.5 of R6 cap 4 = -2 points; the smaller tier reflects no disclosed utilization, cash receipt or independently confirmed production workload.",
+          "reopen_only_on": [
+            "Primary disclosure of recognized revenue, cash payment, utilization or production workloads attributable to the initial 480-GPU service",
+            "Primary disclosure that the remaining 32 GPUs passed acceptance and became billable",
+            "Primary disclosure of SBLC issuance, service suspension, credit, payment failure, amendment or termination",
+            "Verified duplicate, source/PIT, configuration or contract-scope correction"
+          ],
+          "reviewed_at": "2026-12-10T12:24:20Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "EXACT_SEC_ACCEPTANCE_TIMESTAMP",
+            "causal_root_id": "XMAX_DSH_KT_B300_GPUAAS_SERVICE_20261028",
+            "confidence": "MEDIUM",
+            "counterevidence": "No primary source quantifies utilization, external workload, recognized provider revenue, cash collected or project return. Scheduled five-year charges are not realized revenue; payment of the initial fee is not expressly confirmed. The SBLC remained unfinished, and the 32-GPU expansion was still conditional, so the result is limited to the initial 480-GPU billable service and the half-step tier.",
+            "effect_id": "INITIAL_480_B300_GPUS_FIXED_BILLING_COMMENCEMENT_20261029",
+            "factor": "R6",
+            "first_public_at": "2026-11-02T13:15:39Z",
+            "id": "EVT-20261029-F7056FAA2F97",
+            "impact": -0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "observable_outcome": {
+              "comparison_basis": "The same executed agreement defines the initial configuration, expressly states no recurring service charges before 2026-10-29, and fixes service and billing commencement on that date. XMax's later 8-K confirms execution of the guarantee supporting monthly billable services.",
+              "direction": "IMPROVEMENT",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct issuer, provider, upstream operator, GPU cluster and fixed billing-start effect from every registered R6 capacity event. It is counted once under R6, not duplicated as the tenant's R5 obligation, future R3 economics or an R7 project-timing event.",
+              "kind": "REVENUE_GENERATING_CAPACITY",
+              "observed_change": "The contract moved the initial 480-GPU configuration into service and fixed billable status from 2026-10-29; charges accrue from that date without a separate acceptance period, whereas recurring charges did not accrue before it.",
+              "scope": "Initial XMax/DSH/kt cloud configuration in Korea: 60 nodes, 480 NVIDIA B300 GPUs and 300 TB of storage.",
+              "uncertainties": "Actual GPU utilization, end-customer workloads, provider revenue recognition, cash collection, service quality and project return are undisclosed. The first fee's payment is not expressly confirmed; the SBLC remained in process, and the final 32-GPU expansion had not yet passed its separate billability condition."
+            },
+            "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/0001493152-26-049569-index-headers.html",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "The executed agreement identifies an initial 480-GPU B300 configuration and fixes both service and billing commencement on 2026-10-29, with charges accruing from that date and no recurring charges before it. The later executed guarantee supports continuation of the billable arrangement. This paid-capacity transition is counted once under R6 only.",
+            "review_by": "2027-02-28T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/ex10-1.htm"
+          }
+        }
+      ],
+      "source_precision": "FIRST_PUBLIC_VERIFIED",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/form8-k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/ex10-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1473334/000149315226049569/0001493152-26-049569-index-headers.html",
+        "https://www.sec.gov/Archives/edgar/data/1473334/000149315226053780/form8-k.htm"
+      ],
+      "title": "BACKFILL: 480 NVIDIA B300 GPUs enter billable service"
+    },
+    {
       "entity": "Meta / S&P Global",
       "event_date": "2026-10-30",
       "event_key": "META-SP-NEGATIVE-OUTLOOK",
