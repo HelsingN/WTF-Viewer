@@ -653,6 +653,22 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261029-F7056FAA2F97_20261210T122420Z_42a8d17a.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-10",
+      "title": "Challenger 2.1 BACKFILL — Nscale Monarch construction pause on financing delay",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_152328Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_152328Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-10T15:23:28Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R7 DETERIORATION +2.0 persistent STATE; aggregate R7 reaches +4.0 cap; LOW_COVERAGE_BOUND_ONLY [11.00,100.00]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261209-646BC4407A64_20261210T152328Z_7848fc5a.json"
+      ]
     }
   ],
   "archive_notes": [
