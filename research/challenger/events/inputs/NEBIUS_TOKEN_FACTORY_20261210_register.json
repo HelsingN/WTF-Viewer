@@ -1,0 +1,29 @@
+{
+  "event_key": "NEBIUS-TOKEN-FACTORY-TF-US1-REDUCED-GPU-CAPACITY-20261125",
+  "event_date": "2026-11-25",
+  "event_date_basis": "Nebius' official incident page states that Token Factory in tf-us1 had reduced GPU capacity when the incident was posted on November 25, 2026 at 18:22 UTC. The operator does not disclose an earlier exact onset time.",
+  "event_date_precision": "OPERATOR_STATUS_POST_TO_MINUTE_NOT_EARLIER_ONSET",
+  "priority": "HIGH",
+  "entity": "Nebius Token Factory / TF-US1",
+  "title": "BACKFILL: unresolved reduced paid GPU capacity in Token Factory tf-us1",
+  "source_refs": [
+    "https://status.nebius.com/incidents/mkpn0850yzck",
+    "https://nebius.com/models/openai/gpt-oss-120b",
+    "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf"
+  ],
+  "known_public_by_at": "2026-11-25T18:22:00Z",
+  "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+  "publication_proof_url": "https://status.nebius.com/incidents/mkpn0850yzck",
+  "registered_at": "2026-12-10T08:23:16Z",
+  "detected_at": "2026-12-05T19:58:57Z",
+  "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+  "backfill": true,
+  "origin": {
+    "note": "Recovered unfinished finding first identified after the monitoring connection threshold at 2026-12-05T19:58:57Z. Nebius added an Identified update on 2026-12-08T17:43:00Z but the incident remains unresolved at registration. No matching Token Factory tf-us1 reduced-capacity key, incident URL, causal root or effect was present in the PR #16 registry or active Page.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-05T18:50:58Z",
+    "monitoring_overlap_start": "2026-12-05T18:30:00Z"
+  }
+}
+

@@ -1,0 +1,52 @@
+{
+  "id": "EVT-20261125-934C6992A957",
+  "decision": "QUALIFIED",
+  "factor": "R6",
+  "reason": "BACKFILL recovered from an interrupted 2026-12-05 review: Nebius' official status page documents reduced Token Factory GPU capacity in tf-us1 from no later than 2026-11-25 18:22 UTC, with some workloads potentially not receiving expected capacity. The 2026-12-08 17:43 UTC update says the issue was identified and a fix is being implemented, but does not report restoration. Nebius' official product page establishes paid dedicated GPU capacity, while its Q3 shareholder letter describes production workloads at a multi-hundred-million revenue run rate. This is a continuing documented interruption of paid commercial capacity. SINGLE_VERIFIED_CHANGE +0.5 of R6 cap 4 = +2 points; the smaller tier reflects unquantified affected scope and no disclosed credits or revenue impact.",
+  "reviewer": "event-monitor / bounded primary-source review",
+  "reviewed_at": "2026-12-10T08:25:02Z",
+  "public_by_verified_at": "2026-11-25T18:22:00Z",
+  "publication_proof_url": "https://status.nebius.com/incidents/mkpn0850yzck",
+  "counterevidence": "The incident is limited to tf-us1 and says only that some workloads may not receive expected capacity. On December 8 Nebius identified the issue and began implementing a fix, which may shorten the remaining duration, but no resolved update is posted. Nebius does not disclose affected GPU count, models, customers, billed minutes, credits, refunds, SLA payments, revenue loss or cash impact. The top-level component remains operational, suggesting partial degradation; other regions remain operational and no independent source establishes wider impact.",
+  "evidence_refs": [
+    "https://status.nebius.com/incidents/mkpn0850yzck",
+    "https://status.nebius.com/",
+    "https://nebius.com/models/openai/gpt-oss-120b",
+    "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf"
+  ],
+  "reopen_only_on": [
+    "Nebius posts restoration, wider impact, cause, affected capacity or economic-remedy details for this incident",
+    "Primary disclosure quantifies service credits, refunds, SLA payments, lost revenue or customer impact",
+    "Verified duplicate, source/PIT, scope or status-page correction"
+  ],
+  "scored_event": {
+    "id": "EVT-20261125-934C6992A957",
+    "factor": "R6",
+    "kind": "STATE",
+    "known_public_by_at": "2026-11-25T18:22:00Z",
+    "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+    "publication_proof_url": "https://status.nebius.com/incidents/mkpn0850yzck",
+    "source_url": "https://status.nebius.com/incidents/mkpn0850yzck",
+    "source_class": "PRIMARY_FACT",
+    "confidence": "MEDIUM",
+    "impact": 0.5,
+    "review_by": "2026-12-17T23:59:59Z",
+    "causal_root_id": "NEBIUS_TOKEN_FACTORY_TF_US1_REDUCED_GPU_CAPACITY_20261125",
+    "effect_id": "PAID_TOKEN_FACTORY_GPU_CAPACITY_REDUCED_FIX_IN_PROGRESS",
+    "independent_of_core": true,
+    "rationale": "Nebius' operator status record documents an ongoing reduction of GPU capacity in tf-us1 that can prevent paid Token Factory workloads from receiving expected capacity; the December 8 update identifies the issue and says a fix is being implemented without declaring restoration. Official pricing and investor materials establish the affected product as a commercially operated, revenue-producing inference service. This distinct service-region interruption is scored once under R6 only.",
+    "counterevidence": "The incident is limited to tf-us1 and says only that some workloads may not receive expected capacity. On December 8 Nebius identified the issue and began implementing a fix, which may shorten the remaining duration, but no resolved update is posted. Nebius does not disclose affected GPU count, models, customers, billed minutes, credits, refunds, SLA payments, revenue loss or cash impact. The top-level component remains operational, suggesting partial degradation; other regions remain operational and no independent source establishes wider impact.",
+    "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+    "observable_outcome": {
+      "kind": "PAID_CAPACITY_INTERRUPTION",
+      "scope": "Nebius Token Factory in service region tf-us1, including commercial dedicated GPU endpoints and production inference workloads.",
+      "observed_change": "Operator status changed from the ordinary operational baseline to reduced GPU capacity in tf-us1; some workloads may not receive expected capacity. A later Identified update says a fix is being implemented but does not declare recovery.",
+      "comparison_basis": "Nebius' normal component baseline lists Token Factory regions as operational; the dedicated incident record posted 2026-11-25 18:22 UTC documents reduced capacity and the 2026-12-08 17:43 UTC update says the issue is identified with a fix in progress, still without a Resolved status at the 2026-12-10 cutoff. Official pricing establishes paid per-token and per-minute dedicated GPU service.",
+      "independent_effect_reason": "Distinct issuer, product, tf-us1 service region and interruption from CoreWeave Forge and US-EAST-15A incidents, AWS Middle East capacity loss, Cerebras/OpenAI credits, Axe/Duos Georgia service commencement and the existing Nebius Q3 earnings context event. The same degradation is counted once under R6, not again as R3, R5 or R7.",
+      "uncertainties": "Exact onset before the first status post is unknown. The December 8 identified/fix-in-progress update does not quantify restoration percentage or expected completion. The operator does not quantify affected GPUs, workload share, customers, billable units, credits, refunds, SLA remedies, recognized revenue or cash effect. Overall component status remains operational and other regions are unaffected.",
+      "impact_basis": "SINGLE_VERIFIED_CHANGE",
+      "direction": "DETERIORATION"
+    }
+  }
+}
+

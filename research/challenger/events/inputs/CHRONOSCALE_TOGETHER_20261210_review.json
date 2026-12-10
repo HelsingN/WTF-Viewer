@@ -1,0 +1,52 @@
+{
+  "id": "EVT-20261203-F9034F26513A",
+  "decision": "QUALIFIED",
+  "factor": "R5",
+  "reason": "ChronoScale and Together AI executed Addendum 7 on 2026-12-03 for the same 3,072 H100 GPUs already deployed and in service. The signed addendum immediately supersedes prior addenda, removes convenience termination during the 18-month extension beginning 2027-03-01, and the dated issuer disclosure quantifies a 72% price increase versus the prior contract. This is an executed change in enforceable customer/provider obligations with a directly comparable price baseline, not backlog or planned capacity. SINGLE_VERIFIED_CHANGE -0.5 of R5 cap 3 = -1.5 points; the smaller tier reflects redacted absolute pricing and no separate independent confirmation.",
+  "reviewer": "event-monitor / bounded primary-source review",
+  "reviewed_at": "2026-12-10T08:25:02Z",
+  "first_public_at_verified": "2026-12-07T13:00:00Z",
+  "publication_proof_url": "https://ir.chronoscale.com/press-releases",
+  "counterevidence": "The new service term does not begin until 2027-03-01 and remains contingent on ChronoScale completing site network upgrades; Together AI may terminate the affected site or reduce its price if upgrades remain incomplete after the contractual cure window. Absolute hourly price, total contract value, sites, margin, cash timing and recognized revenue are redacted. The 72% comparison is issuer-disclosed and not independently confirmed, so this is not scored as realized R3 revenue or R6 capacity and receives only the half-step R5 tier.",
+  "evidence_refs": [
+    "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex10-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/form8-k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/0001493152-26-055766-index.htm",
+    "https://ir.chronoscale.com/press-releases"
+  ],
+  "reopen_only_on": [
+    "Primary disclosure that the March 2027 extension commenced, was amended, terminated, repriced or failed its network-upgrade condition",
+    "Primary disclosure of absolute contract value, realized revenue, margin or cash collection attributable to this addendum",
+    "Verified duplicate, source/PIT, price-comparison or contract-scope correction"
+  ],
+  "scored_event": {
+    "id": "EVT-20261203-F9034F26513A",
+    "factor": "R5",
+    "kind": "STATE",
+    "first_public_at": "2026-12-07T13:00:00Z",
+    "availability_basis": "EXACT_ISSUER_IR_TIMESTAMP",
+    "publication_proof_url": "https://ir.chronoscale.com/press-releases",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex10-1.htm",
+    "source_class": "PRIMARY_FACT",
+    "confidence": "MEDIUM",
+    "impact": -0.5,
+    "review_by": "2027-03-31T23:59:59Z",
+    "causal_root_id": "CHRONOSCALE_TOGETHER_AI_ADDENDUM7_3072_H100_20261203",
+    "effect_id": "EXECUTED_18M_EXTENSION_72PCT_PRICE_INCREASE_3072_H100",
+    "independent_of_core": true,
+    "rationale": "A signed SEC-filed addendum immediately replaces the prior GPU-service addenda for 3,072 H100s already deployed and in service, fixes an 18-month term without convenience termination, and raises price 72% versus the prior contract. The enforceable obligation change is counted once under R5 only.",
+    "counterevidence": "The new service term begins in March 2027 and is conditional on network upgrades; failure permits site termination or a price reduction. Absolute economics and realized revenue are undisclosed, and no independent source confirms the 72% figure. The outcome therefore remains a narrow executed-obligation improvement, not a realized R3 or R6 outcome.",
+    "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+    "observable_outcome": {
+      "kind": "EXECUTED_CONTRACT_AMENDMENT",
+      "scope": "ChronoScale/Together AI Addendum 7 covering 3,072 already-deployed NVIDIA H100 GPUs.",
+      "observed_change": "Prior addenda for the same deployed capacity were superseded by an executed 18-month extension with no convenience termination and pricing 72% above the prior contract.",
+      "comparison_basis": "Same customer, same 3,072 H100 deployed capacity and expressly identified prior contract; issuer's dated release quantifies the price change at +72%, while the SEC-filed signed addendum establishes enforceability and current in-service hardware.",
+      "independent_effect_reason": "Distinct issuer, customer, signed addendum and price/term effect from all PR #16 events. It is counted once under R5 and not duplicated as R3 realized revenue, R6 commissioning or R7 project timing.",
+      "uncertainties": "Absolute hourly price, sites, contract value, margin, cash timing and recognized revenue are redacted. The extended term starts 2027-03-01 and depends on network upgrades; failure can trigger site termination or price reduction. No independent corroborator supports a full tier.",
+      "impact_basis": "SINGLE_VERIFIED_CHANGE",
+      "direction": "IMPROVEMENT"
+    }
+  }
+}
+

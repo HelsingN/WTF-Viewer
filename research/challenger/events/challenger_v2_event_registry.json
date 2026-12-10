@@ -1992,6 +1992,94 @@
     {
       "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
       "backfill": true,
+      "detected_at": "2026-12-05T19:58:57Z",
+      "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "Nebius Token Factory / TF-US1",
+      "event_date": "2026-11-25",
+      "event_date_basis": "Nebius' official incident page states that Token Factory in tf-us1 had reduced GPU capacity when the incident was posted on November 25, 2026 at 18:22 UTC. The operator does not disclose an earlier exact onset time.",
+      "event_date_precision": "OPERATOR_STATUS_POST_TO_MINUTE_NOT_EARLIER_ONSET",
+      "event_key": "NEBIUS-TOKEN-FACTORY-TF-US1-REDUCED-GPU-CAPACITY-20261125",
+      "id": "EVT-20261125-934C6992A957",
+      "known_public_by_at": "2026-11-25T18:22:00Z",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-05T18:30:00Z",
+        "note": "Recovered unfinished finding first identified after the monitoring connection threshold at 2026-12-05T19:58:57Z. Nebius added an Identified update on 2026-12-08T17:43:00Z but the incident remains unresolved at registration. No matching Token Factory tf-us1 reduced-capacity key, incident URL, causal root or effect was present in the PR #16 registry or active Page.",
+        "previous_completed_cutoff": "2026-12-05T18:50:58Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://status.nebius.com/incidents/mkpn0850yzck",
+      "registered_at": "2026-12-10T08:23:16Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-10T08:23:16Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The incident is limited to tf-us1 and says only that some workloads may not receive expected capacity. On December 8 Nebius identified the issue and began implementing a fix, which may shorten the remaining duration, but no resolved update is posted. Nebius does not disclose affected GPU count, models, customers, billed minutes, credits, refunds, SLA payments, revenue loss or cash impact. The top-level component remains operational, suggesting partial degradation; other regions remain operational and no independent source establishes wider impact.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://status.nebius.com/incidents/mkpn0850yzck",
+            "https://status.nebius.com/",
+            "https://nebius.com/models/openai/gpt-oss-120b",
+            "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf"
+          ],
+          "factor": "R6",
+          "public_by_verified_at": "2026-11-25T18:22:00Z",
+          "publication_proof_url": "https://status.nebius.com/incidents/mkpn0850yzck",
+          "reason": "BACKFILL recovered from an interrupted 2026-12-05 review: Nebius' official status page documents reduced Token Factory GPU capacity in tf-us1 from no later than 2026-11-25 18:22 UTC, with some workloads potentially not receiving expected capacity. The 2026-12-08 17:43 UTC update says the issue was identified and a fix is being implemented, but does not report restoration. Nebius' official product page establishes paid dedicated GPU capacity, while its Q3 shareholder letter describes production workloads at a multi-hundred-million revenue run rate. This is a continuing documented interruption of paid commercial capacity. SINGLE_VERIFIED_CHANGE +0.5 of R6 cap 4 = +2 points; the smaller tier reflects unquantified affected scope and no disclosed credits or revenue impact.",
+          "reopen_only_on": [
+            "Nebius posts restoration, wider impact, cause, affected capacity or economic-remedy details for this incident",
+            "Primary disclosure quantifies service credits, refunds, SLA payments, lost revenue or customer impact",
+            "Verified duplicate, source/PIT, scope or status-page correction"
+          ],
+          "reviewed_at": "2026-12-10T08:25:02Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+            "causal_root_id": "NEBIUS_TOKEN_FACTORY_TF_US1_REDUCED_GPU_CAPACITY_20261125",
+            "confidence": "MEDIUM",
+            "counterevidence": "The incident is limited to tf-us1 and says only that some workloads may not receive expected capacity. On December 8 Nebius identified the issue and began implementing a fix, which may shorten the remaining duration, but no resolved update is posted. Nebius does not disclose affected GPU count, models, customers, billed minutes, credits, refunds, SLA payments, revenue loss or cash impact. The top-level component remains operational, suggesting partial degradation; other regions remain operational and no independent source establishes wider impact.",
+            "effect_id": "PAID_TOKEN_FACTORY_GPU_CAPACITY_REDUCED_FIX_IN_PROGRESS",
+            "factor": "R6",
+            "id": "EVT-20261125-934C6992A957",
+            "impact": 0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "known_public_by_at": "2026-11-25T18:22:00Z",
+            "observable_outcome": {
+              "comparison_basis": "Nebius' normal component baseline lists Token Factory regions as operational; the dedicated incident record posted 2026-11-25 18:22 UTC documents reduced capacity and the 2026-12-08 17:43 UTC update says the issue is identified with a fix in progress, still without a Resolved status at the 2026-12-10 cutoff. Official pricing establishes paid per-token and per-minute dedicated GPU service.",
+              "direction": "DETERIORATION",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct issuer, product, tf-us1 service region and interruption from CoreWeave Forge and US-EAST-15A incidents, AWS Middle East capacity loss, Cerebras/OpenAI credits, Axe/Duos Georgia service commencement and the existing Nebius Q3 earnings context event. The same degradation is counted once under R6, not again as R3, R5 or R7.",
+              "kind": "PAID_CAPACITY_INTERRUPTION",
+              "observed_change": "Operator status changed from the ordinary operational baseline to reduced GPU capacity in tf-us1; some workloads may not receive expected capacity. A later Identified update says a fix is being implemented but does not declare recovery.",
+              "scope": "Nebius Token Factory in service region tf-us1, including commercial dedicated GPU endpoints and production inference workloads.",
+              "uncertainties": "Exact onset before the first status post is unknown. The December 8 identified/fix-in-progress update does not quantify restoration percentage or expected completion. The operator does not quantify affected GPUs, workload share, customers, billable units, credits, refunds, SLA remedies, recognized revenue or cash effect. Overall component status remains operational and other regions are unaffected."
+            },
+            "publication_proof_url": "https://status.nebius.com/incidents/mkpn0850yzck",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "Nebius' operator status record documents an ongoing reduction of GPU capacity in tf-us1 that can prevent paid Token Factory workloads from receiving expected capacity; the December 8 update identifies the issue and says a fix is being implemented without declaring restoration. Official pricing and investor materials establish the affected product as a commercially operated, revenue-producing inference service. This distinct service-region interruption is scored once under R6 only.",
+            "review_by": "2026-12-17T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://status.nebius.com/incidents/mkpn0850yzck"
+          }
+        }
+      ],
+      "source_precision": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "source_refs": [
+        "https://status.nebius.com/incidents/mkpn0850yzck",
+        "https://nebius.com/models/openai/gpt-oss-120b",
+        "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf"
+      ],
+      "title": "BACKFILL: unresolved reduced paid GPU capacity in Token Factory tf-us1"
+    },
+    {
+      "availability_basis": "CONSERVATIVE_KNOWN_PUBLIC_BY",
+      "backfill": true,
       "detected_at": "2026-12-05T11:33:16Z",
       "discovery_precision": "Recorded verification checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
       "entity": "CoreWeave Cloud / US-EAST-15A",
@@ -2476,6 +2564,95 @@
         "https://ir.duostechnologies.com/news-events/press-releases/detail/863/duos-technologies-group-to-ring-the-nasdaq-stock-market"
       ],
       "title": "BACKFILL: 2,304 NVIDIA B300 GPUs complete acceptance and begin revenue service"
+    },
+    {
+      "availability_basis": "EXACT_ISSUER_IR_TIMESTAMP",
+      "backfill": false,
+      "detected_at": "2026-12-10T08:23:16Z",
+      "discovery_precision": "Recorded bounded-review checkpoint, seconds precision UTC; exact first search-hit instant was not separately clocked.",
+      "entity": "ChronoScale / Together AI",
+      "event_date": "2026-12-03",
+      "event_date_basis": "Executed Addendum 7 is dated December 3, 2026 and immediately supersedes the prior addenda governing the same 3,072 deployed H100 GPUs; the extended service term begins March 1, 2027.",
+      "event_date_precision": "EXECUTED_AGREEMENT_DATE_DAY_PRECISION",
+      "event_key": "CHRONOSCALE-TOGETHER-AI-3072-H100-72PCT-PRICE-INCREASE-EXTENSION-20261203",
+      "first_public_at": "2026-12-07T13:00:00Z",
+      "id": "EVT-20261203-F9034F26513A",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-05T18:30:00Z",
+        "note": "First reviewed in the monitoring window after the 2026-12-05 completed cutoff. No matching ChronoScale/Together AI addendum, entity-project-price root, source URL or effect was present in the PR #16 registry or active Page.",
+        "previous_completed_cutoff": "2026-12-05T18:50:58Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://ir.chronoscale.com/press-releases",
+      "registered_at": "2026-12-10T08:23:16Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-10T08:23:16Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "The new service term does not begin until 2027-03-01 and remains contingent on ChronoScale completing site network upgrades; Together AI may terminate the affected site or reduce its price if upgrades remain incomplete after the contractual cure window. Absolute hourly price, total contract value, sites, margin, cash timing and recognized revenue are redacted. The 72% comparison is issuer-disclosed and not independently confirmed, so this is not scored as realized R3 revenue or R6 capacity and receives only the half-step R5 tier.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex10-1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/form8-k.htm",
+            "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/0001493152-26-055766-index.htm",
+            "https://ir.chronoscale.com/press-releases"
+          ],
+          "factor": "R5",
+          "first_public_at_verified": "2026-12-07T13:00:00Z",
+          "publication_proof_url": "https://ir.chronoscale.com/press-releases",
+          "reason": "ChronoScale and Together AI executed Addendum 7 on 2026-12-03 for the same 3,072 H100 GPUs already deployed and in service. The signed addendum immediately supersedes prior addenda, removes convenience termination during the 18-month extension beginning 2027-03-01, and the dated issuer disclosure quantifies a 72% price increase versus the prior contract. This is an executed change in enforceable customer/provider obligations with a directly comparable price baseline, not backlog or planned capacity. SINGLE_VERIFIED_CHANGE -0.5 of R5 cap 3 = -1.5 points; the smaller tier reflects redacted absolute pricing and no separate independent confirmation.",
+          "reopen_only_on": [
+            "Primary disclosure that the March 2027 extension commenced, was amended, terminated, repriced or failed its network-upgrade condition",
+            "Primary disclosure of absolute contract value, realized revenue, margin or cash collection attributable to this addendum",
+            "Verified duplicate, source/PIT, price-comparison or contract-scope correction"
+          ],
+          "reviewed_at": "2026-12-10T08:25:02Z",
+          "reviewer": "event-monitor / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "EXACT_ISSUER_IR_TIMESTAMP",
+            "causal_root_id": "CHRONOSCALE_TOGETHER_AI_ADDENDUM7_3072_H100_20261203",
+            "confidence": "MEDIUM",
+            "counterevidence": "The new service term begins in March 2027 and is conditional on network upgrades; failure permits site termination or a price reduction. Absolute economics and realized revenue are undisclosed, and no independent source confirms the 72% figure. The outcome therefore remains a narrow executed-obligation improvement, not a realized R3 or R6 outcome.",
+            "effect_id": "EXECUTED_18M_EXTENSION_72PCT_PRICE_INCREASE_3072_H100",
+            "factor": "R5",
+            "first_public_at": "2026-12-07T13:00:00Z",
+            "id": "EVT-20261203-F9034F26513A",
+            "impact": -0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "observable_outcome": {
+              "comparison_basis": "Same customer, same 3,072 H100 deployed capacity and expressly identified prior contract; issuer's dated release quantifies the price change at +72%, while the SEC-filed signed addendum establishes enforceability and current in-service hardware.",
+              "direction": "IMPROVEMENT",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "Distinct issuer, customer, signed addendum and price/term effect from all PR #16 events. It is counted once under R5 and not duplicated as R3 realized revenue, R6 commissioning or R7 project timing.",
+              "kind": "EXECUTED_CONTRACT_AMENDMENT",
+              "observed_change": "Prior addenda for the same deployed capacity were superseded by an executed 18-month extension with no convenience termination and pricing 72% above the prior contract.",
+              "scope": "ChronoScale/Together AI Addendum 7 covering 3,072 already-deployed NVIDIA H100 GPUs.",
+              "uncertainties": "Absolute hourly price, sites, contract value, margin, cash timing and recognized revenue are redacted. The extended term starts 2027-03-01 and depends on network upgrades; failure can trigger site termination or price reduction. No independent corroborator supports a full tier."
+            },
+            "publication_proof_url": "https://ir.chronoscale.com/press-releases",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "A signed SEC-filed addendum immediately replaces the prior GPU-service addenda for 3,072 H100s already deployed and in service, fixes an 18-month term without convenience termination, and raises price 72% versus the prior contract. The enforceable obligation change is counted once under R5 only.",
+            "review_by": "2027-03-31T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex10-1.htm"
+          }
+        }
+      ],
+      "source_precision": "FIRST_PUBLIC_VERIFIED",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex10-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/form8-k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/0001493152-26-055766-index.htm",
+        "https://ir.chronoscale.com/press-releases"
+      ],
+      "title": "3,072 deployed H100s extended 18 months at 72% higher price"
     }
   ],
   "schema": "ai-capex.challenger-v2.event-registry.v1"

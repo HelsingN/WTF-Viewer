@@ -620,6 +620,23 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261202-AAF1BD9F8D70_20261205T185058Z_96ed38bb.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-10",
+      "title": "Challenger 2.1 — ChronoScale repricing and Nebius Token Factory capacity degradation",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_082502Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-10_082502Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-10T08:25:02Z",
+      "status_text_from_source": "QUALIFIED R5 IMPROVEMENT -1.5 and BACKFILL QUALIFIED R6 DETERIORATION +2; LOW_COVERAGE_BOUND_ONLY [7.50,100.00]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261203-F9034F26513A_20261210T082502Z_6f2f384c.json",
+        "research/challenger/calculations/EVT-20261125-934C6992A957_20261210T082502Z_6f2f384c.json"
+      ]
     }
   ],
   "archive_notes": [
@@ -631,3 +648,4 @@
     }
   ]
 }
+
