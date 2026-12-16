@@ -669,6 +669,41 @@
       "attachments": [
         "research/challenger/calculations/EVT-20261209-646BC4407A64_20261210T152328Z_7848fc5a.json"
       ]
+    },
+    {
+      "kind": "daily_report",
+      "date": "2026-12-16",
+      "title": "Challenger 2.1 BACKFILL — Oracle Abilene revenue-generating capacity",
+      "path": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-16_062000Z.md",
+      "source_path_id": "research/reports/daily/CHALLENGER_EVENT_ALERT_2026-12-16_062000Z.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-16T06:20:00Z",
+      "status_text_from_source": "BACKFILL; QUALIFIED R6 IMPROVEMENT -2.0 persistent STATE; aggregate R6 remains clipped at +4.0; LOW_COVERAGE_BOUND_ONLY [9.50,100.00]; exact=null; UNCALIBRATED; NO_TRADE; pending PR review.",
+      "attachments": [
+        "research/challenger/calculations/EVT-20261214-11D327570376_20261216T062000Z_0ec4503b.json"
+      ]
+    },
+    {
+      "kind": "weekly_report",
+      "date": "2026-12-16",
+      "title": "AI CapEx Weekly Watch — 2026-12-16",
+      "path": "research/reports/weekly/AI_CAPEX_WEEKLY_WATCH_2026-12-16.md",
+      "source_path_id": "research/reports/weekly/AI_CAPEX_WEEKLY_WATCH_2026-12-16.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-16T08:20:00+02:00",
+      "status_text_from_source": "PARTIAL; Challenger v2 LOW_COVERAGE_BOUND_ONLY [22.23,96.77]; category=null; UNCALIBRATED; NO_TRADE; Champion UNKNOWN / NO_TRADE.",
+      "attachments": [
+        "research/reports/attachments/data/research/weekly/weekly_challenger_v2_2026-12-16_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_macro_pain_2026-12-16_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_institutional_2026-12-16_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_coverage_2026-12-16_r1.json"
+      ]
     }
   ],
   "archive_notes": [
@@ -680,4 +715,3 @@
     }
   ]
 }
-
