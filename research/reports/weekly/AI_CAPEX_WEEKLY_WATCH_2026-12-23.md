@@ -55,9 +55,9 @@ This is a fresh PIT recalculation from the frozen cohort and eligible event ledg
 
 | Physical confirmation | State | Evidence |
 |---|---|---|
-| P1 GPU compute | **UNKNOWN / WATCH** | no comparable utilization/renewal update |
-| P2 Memory | **WATCH, WORSENING** | Micron earnings strong; DDR5/DDR4 spot and downstream NAND inventories weak |
-| P3 Semis/networking | **NEUTRAL / MIXED** | strong memory/HBM economics; NVDA and SMH fell on 22-Dec |
+| P1 GPU compute | **UNKNOWN** | no comparable utilization/renewal update |
+| P2 Memory | **WATCH** | Micron earnings strong; DDR5/DDR4 spot and downstream NAND inventories weak |
+| P3 Semis/networking | **NEUTRAL** | strong memory/HBM economics; NVDA and SMH fell on 22-Dec |
 | P4 Market/technical | **CONFIRMED_WEAKNESS** | SMH below both moving averages; VIX curve returned to contango |
 
 **Formal divergence class:** `UNKNOWN`. Challenger remains research-only and cannot change the Champion.
