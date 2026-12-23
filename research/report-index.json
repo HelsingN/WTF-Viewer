@@ -704,6 +704,25 @@
         "research/reports/attachments/data/research/weekly/weekly_institutional_2026-12-16_r1.json",
         "research/reports/attachments/data/research/weekly/weekly_coverage_2026-12-16_r1.json"
       ]
+    },
+    {
+      "kind": "weekly_report",
+      "date": "2026-12-23",
+      "title": "AI CapEx Weekly Watch — 2026-12-23",
+      "path": "research/reports/weekly/AI_CAPEX_WEEKLY_WATCH_2026-12-23.md",
+      "source_path_id": "research/reports/weekly/AI_CAPEX_WEEKLY_WATCH_2026-12-23.md",
+      "source_commit": null,
+      "origin": "MAIN",
+      "source_pr": null,
+      "source_pr_state": null,
+      "cutoff_text_from_source": "2026-12-23T08:43:00+02:00",
+      "status_text_from_source": "PARTIAL; Challenger v2 LOW_COVERAGE_BOUND_ONLY [19.25,93.80]; category=null; UNCALIBRATED; NO_TRADE; Champion UNKNOWN / NO_TRADE.",
+      "attachments": [
+        "research/reports/attachments/data/research/weekly/weekly_challenger_v2_2026-12-23_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_macro_pain_2026-12-23_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_institutional_2026-12-23_r1.json",
+        "research/reports/attachments/data/research/weekly/weekly_coverage_2026-12-23_r1.json"
+      ]
     }
   ],
   "archive_notes": [
