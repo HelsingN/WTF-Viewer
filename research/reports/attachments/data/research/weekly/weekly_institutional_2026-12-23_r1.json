@@ -1,0 +1,95 @@
+{
+  "schema": "ai-capex.institutional-derisking-observation.v1",
+  "report_date": "2026-12-23",
+  "cutoff": "2026-12-23T08:43:00+02:00",
+  "captured_at": "2026-12-23T09:12:00+02:00",
+  "h_state": "H2_DISPERSION",
+  "confidence": "MEDIUM",
+  "weekly_delta": "IMPROVING_RISK_TONE_WITH_PERSISTENT_POSITIONING_CAUTION",
+  "cftc": {
+    "report": "TFF_FUTURES_ONLY_CONSOLIDATED",
+    "category": "LEVERAGED_FUNDS",
+    "positions_as_of": "2026-12-16",
+    "published": "2026-12-18",
+    "calendar_note": "Official row date differs from normal Tuesday cadence; retained exactly as published.",
+    "nasdaq_20974+": {
+      "long": 55003,
+      "short": 47001,
+      "spreading": 26783,
+      "net": 8002,
+      "wow_net": 10970,
+      "four_record_net_change": 11578,
+      "thirteen_record_net_change": 43672
+    },
+    "sp_13874+": {
+      "long": 284082,
+      "short": 441643,
+      "spreading": 227362,
+      "net": -157561,
+      "wow_net": -15318,
+      "four_record_net_change": 59061,
+      "thirteen_record_net_change": 218055
+    }
+  },
+  "prime_broker": {
+    "state": "UNKNOWN",
+    "limitation": "No current public same-method attributable panel"
+  },
+  "lending_security_shorts": "UNKNOWN_NO_COMPARABLE_PUBLIC_AI_BASKET",
+  "forced_deleveraging": {
+    "state": "NO_DIRECT_MARGIN_CALL_OR_HAIRCUT_EVIDENCE",
+    "confidence": "MEDIUM"
+  },
+  "price_positioning_divergence": "MIXED_PRICES_REBOUNDED_NASDAQ_NET_IMPROVED_SP_NET_WORSENED_WOW",
+  "sources": [
+    "https://www.cftc.gov/dea/options/financial_lof.htm",
+    "https://www.cboe.com/markets/us/options/market-statistics/daily",
+    "https://www.cboe.com/data/quotes/skew/metrics",
+    "https://www.cboe.com/tradable-products/vix",
+    "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/"
+  ],
+  "unknowns": [
+    {
+      "field": "CFTC.4W_13W",
+      "reason": "Same consolidated combined historical rows were not retrieved from the official archive; no variant mixing.",
+      "owner": "weekly-research",
+      "next_action": "Backfill only from code 20974+/13874+ combined consolidated rows.",
+      "next_review": "2026-12-30"
+    },
+    {
+      "field": "prime_broker",
+      "reason": "Subscription/private panels and no stable current public methodology.",
+      "owner": "weekly-research",
+      "next_action": "Wait for an attributable comparable release.",
+      "next_review": "2026-12-30"
+    },
+    {
+      "field": "lending_security_shorts",
+      "reason": "No comparable public AI basket with borrow cost and utilization.",
+      "owner": "weekly-research",
+      "next_action": "Check exchange/provider release.",
+      "next_review": "2026-12-30"
+    },
+    {
+      "field": "CBOE.index_put_call_and_SKEW",
+      "reason": "Exact comparable 22-Dec index put/call and SKEW close were not retrieved from the official page; no adjacent-day substitution.",
+      "owner": "weekly-research",
+      "next_action": "Retrieve exact dated official archive only.",
+      "next_review": "2026-12-30"
+    }
+  ],
+  "put_call_2026-12-22": {
+    "total": 0.76,
+    "index": "UNKNOWN_NOT_RETRIEVED_COMPARABLE",
+    "equity": 0.57,
+    "status": "PARTIAL_OFFICIAL"
+  },
+  "skew_2026-12-22": "UNKNOWN_EXACT_PRINT_NOT_RETRIEVED",
+  "vix_2026-12-22": 17.62,
+  "vix_futures_2026-12-22": {
+    "shape": "CONTANGO",
+    "front_settlement": 19.4596,
+    "feb_settlement": 20.2685,
+    "mar_settlement": 20.6881
+  }
+}
