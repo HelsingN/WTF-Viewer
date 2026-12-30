@@ -1,0 +1,97 @@
+{
+  "schema": "ai-capex.weekly-coverage-manifest.v1",
+  "report_date": "2026-12-16",
+  "cutoff": "2026-12-16T08:20:00+02:00",
+  "captured_at": "2026-12-16T08:52:00+02:00",
+  "data_status": "PARTIAL",
+  "legacy_v1_validator_applicable": false,
+  "validator": "python scripts/research/validate_weekly_challenger_v2.py --latest",
+  "unresolved_count": 23,
+  "change_vs_previous": "Oracle Q2 provides the first fresh cohort issuer panel: OCI +146%, Q2 FCF -$24.4bn, >$110bn funding offsets and completed Abilene campus. CoreWeave closes $4.347bn IG DDTL. Nscale Monarch R7 pause entered the registry on 10-Dec. New Oracle Abilene R6 improvement qualifies but R6 stays clipped at +4. Memory physical warning worsens through NAND inventory liquidation and falling DRAM spot; Broadcom demand and Oracle delivery are counterevidence. Challenger is LOW_COVERAGE [22.23,96.77], not a point score.",
+  "blocks": {
+    "champion": {
+      "status": "PARTIAL",
+      "freshness": "market through 15-Dec; Oracle 14-Dec",
+      "unknowns": [
+        "Combined Score",
+        "canonical utilization/renewals",
+        "full Asia panel",
+        "four stale hyperscaler accepted fundamentals"
+      ]
+    },
+    "challenger_v2": {
+      "status": "PARTIAL_LOW_COVERAGE",
+      "freshness": "2026-12-16T08:20:00+02:00",
+      "unknowns": [
+        "R1/AMZN",
+        "R1/GOOGL",
+        "R1/META",
+        "R1/MSFT",
+        "R2/AMZN",
+        "R2/GOOGL",
+        "R2/META",
+        "R2/MSFT",
+        "R4/AMZN",
+        "R4/GOOGL",
+        "R4/IREN",
+        "R4/META",
+        "R4/MSFT"
+      ]
+    },
+    "event_registry": {
+      "status": "PARTIAL",
+      "freshness": "review 16-Dec",
+      "unknowns": [
+        "14-Dec HIGH registration pending a saved Daily Close ledger"
+      ]
+    },
+    "hyperscaler_cash_capex": {
+      "status": "PARTIAL",
+      "freshness": "Oracle 14-Dec; others carried latest quarters",
+      "unknowns": [
+        "No new MSFT/GOOGL/AMZN/META quarter"
+      ]
+    },
+    "gpu_compute": {
+      "status": "PARTIAL",
+      "freshness": "advertised prices week of 7-Dec",
+      "unknowns": [
+        "utilization",
+        "renewals",
+        "negotiated contract duration"
+      ]
+    },
+    "memory_semis_networking": {
+      "status": "PARTIAL",
+      "freshness": "TrendForce 9/15-Dec; market 15-Dec",
+      "unknowns": [
+        "HBM sell-through",
+        "double ordering",
+        "vendor inventory days"
+      ]
+    },
+    "macro_pain": {
+      "status": "PARTIAL",
+      "freshness": "CPI 10-Dec; market 14/15-Dec",
+      "unknowns": [
+        "CRB same-variant 260d mean",
+        "IG 3m change",
+        "stable AI-sector OAS"
+      ]
+    },
+    "institutional": {
+      "status": "PARTIAL",
+      "freshness": "CFTC 8-Dec; Cboe 15-Dec",
+      "unknowns": [
+        "CFTC 4W/13W",
+        "prime broker",
+        "lending"
+      ]
+    }
+  },
+  "revision": {
+    "id": "r1",
+    "supersedes": null,
+    "revised_at": "2026-12-16T08:52:00+02:00"
+  }
+}

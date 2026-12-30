@@ -2833,6 +2833,92 @@
         "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
       ],
       "title": "Monarch construction enters financing-driven managed ramp-down and temporary pause"
+    },
+    {
+      "availability_basis": "FIRST_PUBLIC_VERIFIED_SEC_ACCEPTANCE",
+      "backfill": true,
+      "detected_at": "2026-12-16T06:18:00Z",
+      "discovery_precision": "Scheduled weekly verification cutoff, minute precision UTC.",
+      "entity": "Oracle Corporation / Abilene AI datacenter campus",
+      "event_date": "2026-12-14",
+      "event_date_basis": "Oracle's December 14, 2026 SEC-furnished Q2 FY27 release states that the gigawatt-scale Abilene AI datacenter campus was completed ahead of schedule and that early delivery of capacity, including Abilene, contributed to quarterly cloud revenue growth.",
+      "event_date_precision": "SEC_FILING_ACCEPTED_TIMESTAMP",
+      "event_key": "ORACLE-ABILENE-GIGAWATT-CAMPUS-COMPLETED-REVENUE-CONTRIBUTION-20261214",
+      "first_public_at": "2026-12-14T21:15:02Z",
+      "id": "EVT-20261214-11D327570376",
+      "origin": {
+        "monitoring_connection_at": "2026-11-28T16:03:00Z",
+        "monitoring_overlap_start": "2026-12-10T15:23:28Z",
+        "note": "Recovered in the next scheduled weekly bounded pass after the December 14 filing. The previous completed registry cutoff was 2026-12-10T15:23:28Z. No matching Abilene completion/revenue-contribution causal root was present in the canonical registry.",
+        "previous_completed_cutoff": "2026-12-10T15:23:28Z"
+      },
+      "priority": "HIGH",
+      "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+      "registered_at": "2026-12-16T06:18:00Z",
+      "reviews": [
+        {
+          "decision": "PENDING_REVIEW",
+          "factor": null,
+          "reason": "Needs source/causal-outcome assessment",
+          "reviewed_at": "2026-12-16T06:18:00Z",
+          "reviewer": "event-registry"
+        },
+        {
+          "counterevidence": "Oracle reports negative $24.4bn quarterly free cash flow, $90-95bn FY27 capex guidance and more than $110bn of customer prepayments, customer-provided hardware and vendor financing. The filing does not disclose Abilene utilization, customer concentration by campus, campus revenue, margin, power efficiency or project IRR. The event therefore supports only the narrow R6 delivered-and-monetized capacity outcome; it does not establish economic profitability and is not duplicated into R1, R2, R4 or R3.",
+          "decision": "QUALIFIED",
+          "evidence_refs": [
+            "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+          ],
+          "factor": "R6",
+          "public_by_verified_at": "2026-12-14T21:15:02Z",
+          "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+          "reason": "Oracle's SEC-furnished Q2 FY27 release establishes an observable commercial capacity-conversion outcome: the gigawatt-scale Abilene AI datacenter campus was completed ahead of schedule and early delivery of capacity, including Abilene, contributed to the quarter's cloud revenue growth. This is delivered capacity linked to realized revenue, not announced MW. The release does not isolate Abilene revenue, utilization or margin, so the smaller SINGLE_VERIFIED_CHANGE tier applies: -0.5 of R6 cap 4 = -2 points.",
+          "reopen_only_on": [
+            "A later primary filing disaggregates Abilene revenue, utilization, margin, service credits or project economics",
+            "A primary disclosure reports a material Abilene outage, contract amendment, customer termination or impairment",
+            "A verified duplicate, source/PIT, scope or chronology correction"
+          ],
+          "reviewed_at": "2026-12-16T06:20:00Z",
+          "reviewer": "weekly-watch / bounded primary-source review",
+          "scored_event": {
+            "availability_basis": "FIRST_PUBLIC_VERIFIED",
+            "causal_root_id": "ORACLE_ABILENE_AI_CAMPUS_DELIVERY_2026",
+            "confidence": "MEDIUM",
+            "counterevidence": "No campus-level revenue, utilization, margin or IRR is disclosed, while Oracle's quarterly FCF was negative $24.4bn and funding relies heavily on prepayments, customer hardware and vendor financing. The half-step is limited to capacity conversion and monetization, not profitability.",
+            "effect_id": "ABILENE_GIGAWATT_CAPACITY_COMPLETED_AND_REVENUE_CONTRIBUTION_20261214",
+            "factor": "R6",
+            "first_public_at": "2026-12-14T21:15:02Z",
+            "id": "EVT-20261214-11D327570376",
+            "impact": -0.5,
+            "independent_of_core": true,
+            "kind": "STATE",
+            "observable_outcome": {
+              "comparison_basis": "The prior project state was planned/under construction; the December 14 SEC-furnished earnings release records completed delivery and realized revenue contribution in the reported quarter.",
+              "direction": "IMPROVEMENT",
+              "impact_basis": "SINGLE_VERIFIED_CHANGE",
+              "independent_effect_reason": "The completed and revenue-contributing campus is a narrower physical capacity-conversion outcome distinct from Oracle enterprise revenue/CapEx divergence, cash conversion and financing dependence. It is counted once under R6 only.",
+              "kind": "REVENUE_GENERATING_CAPACITY",
+              "observed_change": "Oracle completed the campus ahead of schedule and reported that early delivery of capacity, including Abilene, contributed to Q2 FY27 cloud revenue growth.",
+              "scope": "Oracle's gigawatt-scale AI datacenter campus in Abilene, Texas.",
+              "uncertainties": "Campus-specific revenue, utilization, renewals, margin, power cost, customer concentration and economic return are not disclosed. Management attribution is furnished in an SEC filing but lacks a separate campus-level financial schedule."
+            },
+            "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+            "qualification_policy": "OBSERVABLE_EVENT_QUALIFICATION_V2_1",
+            "rationale": "The SEC-furnished release identifies a completed gigawatt-scale campus, states that it was delivered ahead of schedule and explicitly links early delivered capacity including Abilene to realized quarterly cloud revenue growth. This meets the observable R6 test for revenue-producing delivered capacity.",
+            "review_by": "2027-03-31T23:59:59Z",
+            "source_class": "PRIMARY_FACT",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+          }
+        }
+      ],
+      "source_precision": "FIRST_PUBLIC_VERIFIED",
+      "source_refs": [
+        "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+      ],
+      "title": "Oracle completes gigawatt-scale Abilene campus and reports revenue contribution"
     }
   ],
   "schema": "ai-capex.challenger-v2.event-registry.v1"

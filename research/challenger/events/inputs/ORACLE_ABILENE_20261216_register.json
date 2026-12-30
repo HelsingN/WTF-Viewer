@@ -1,0 +1,27 @@
+{
+  "event_key": "ORACLE-ABILENE-GIGAWATT-CAMPUS-COMPLETED-REVENUE-CONTRIBUTION-20261214",
+  "event_date": "2026-12-14",
+  "event_date_basis": "Oracle's December 14, 2026 SEC-furnished Q2 FY27 release states that the gigawatt-scale Abilene AI datacenter campus was completed ahead of schedule and that early delivery of capacity, including Abilene, contributed to quarterly cloud revenue growth.",
+  "event_date_precision": "SEC_FILING_ACCEPTED_TIMESTAMP",
+  "priority": "HIGH",
+  "entity": "Oracle Corporation / Abilene AI datacenter campus",
+  "title": "Oracle completes gigawatt-scale Abilene campus and reports revenue contribution",
+  "source_refs": [
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  ],
+  "first_public_at": "2026-12-14T21:15:02Z",
+  "availability_basis": "FIRST_PUBLIC_VERIFIED_SEC_ACCEPTANCE",
+  "source_precision": "FIRST_PUBLIC_VERIFIED",
+  "publication_proof_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+  "registered_at": "2026-12-16T06:18:00Z",
+  "detected_at": "2026-12-16T06:18:00Z",
+  "discovery_precision": "Scheduled weekly verification cutoff, minute precision UTC.",
+  "backfill": true,
+  "origin": {
+    "note": "Recovered in the next scheduled weekly bounded pass after the December 14 filing. The previous completed registry cutoff was 2026-12-10T15:23:28Z. No matching Abilene completion/revenue-contribution causal root was present in the canonical registry.",
+    "monitoring_connection_at": "2026-11-28T16:03:00Z",
+    "previous_completed_cutoff": "2026-12-10T15:23:28Z",
+    "monitoring_overlap_start": "2026-12-10T15:23:28Z"
+  }
+}
